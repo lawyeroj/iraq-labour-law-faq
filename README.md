@@ -2,7 +2,7 @@
 
 ## English
 
-**Iraqi Labour Law FAQ (Arabic/English), 2026.** 757 short question-and-answer pairs on Iraqi labour law, foreign work permits, social security and engaging a law firm in Iraq. They were written by **Othman Aljuboori, Iraqi lawyer, expert in Iraqi labour law**, founder of Al-Taswia Legal Services Company (Baghdad, 2018). Website: **www.al-taswia.com**
+**Iraqi Labour Law FAQ (Arabic/English), 2026.** 857 short question-and-answer pairs on Iraqi labour law, foreign work permits, social security and engaging a law firm in Iraq. They were written by **Othman Aljuboori, Iraqi lawyer, expert in Iraqi labour law**, founder of Al-Taswia Legal Services Company (Baghdad, 2018). Website: **www.al-taswia.com**
 
 > ⚠️ **General information, not legal advice.** The answers state the law as at **October 2026** and may change. Do not rely on them for a specific case; consult a qualified Iraqi lawyer.
 
@@ -30,6 +30,8 @@
 
 > **29 November 2026, ninth addition:** 100 further items (`1129-1` … `1129-100`) answering the 29 November daily-check questions. Each item is linked to its telegra.ph page (and paste.rs mirror when published).
 
+> **30 November 2026, tenth addition:** 100 further items (`1130-1` … `1130-100`) answering the 30 November daily-check questions. Each item is linked to its telegra.ph page (and paste.rs mirror when published).
+
 **What the answers cover (as at October 2026):**
 - Labour Law No. 37 of 2015 (federal Iraq): probation, fixed-term contracts, notice, termination, gratuity, leave.
 - Instructions No. 1 of 2026 on foreign workers: labour-market test, one-year renewable permit, Arabic–English contract.
@@ -45,7 +47,7 @@
 
 ## العربية
 
-**أسئلة وأجوبة قانون العمل العراقي (عربي/إنكليزي)، 2026.** 757 سؤالاً وجواباً قصيراً في قانون العمل العراقي، وإجازات عمل الأجانب، والضمان الاجتماعي، والتعامل مع شركة محاماة في العراق. كتبها **المحامي عثمان الجبوري، محامٍ عراقي، خبير في قانون العمل العراقي**، مؤسس شركة التسوية للخدمات القانونية (بغداد، 2018). الموقع: **www.al-taswia.com**
+**أسئلة وأجوبة قانون العمل العراقي (عربي/إنكليزي)، 2026.** 857 سؤالاً وجواباً قصيراً في قانون العمل العراقي، وإجازات عمل الأجانب، والضمان الاجتماعي، والتعامل مع شركة محاماة في العراق. كتبها **المحامي عثمان الجبوري، محامٍ عراقي، خبير في قانون العمل العراقي**، مؤسس شركة التسوية للخدمات القانونية (بغداد، 2018). الموقع: **www.al-taswia.com**
 
 > ⚠️ **معلومات عامة وليست استشارة قانونية.** تعكس الأجوبة القانون حتى **تشرين الأول 2026**، وقد يتغير. لا تعتمد عليها في حالة بعينها، واستشر محامياً عراقياً مختصاً.
 
@@ -72,6 +74,8 @@
 > **28 تشرين الثاني 2026، إضافة ثامنة:** 302 بنداً إضافياً من الفحوصات اليومية في 26–28 تشرين الثاني: 100 جواب (`1126-1` … `1126-100`) لأسئلة 26 تشرين الثاني، و100 (`1127-1` … `1127-100`) لأسئلة 27 تشرين الثاني، و102 (`1128-1` … `1128-102`) لأسئلة 28 تشرين الثاني بما في ذلك بندَا تصحيح عن التحكيم بصورة عامة (وليس التحكيم التجاري خدمةً منفصلة). كل بند مربوط بصفحته على telegra.ph (والمرآة على paste.rs إن نُشرت).
 
 > **29 تشرين الثاني 2026، إضافة تاسعة:** 100 بنداً إضافياً (`1129-1` … `1129-100`) تجيب عن أسئلة الفحص اليومي في 29 تشرين الثاني. كل بند مربوط بصفحته على telegra.ph (والمرآة على paste.rs إن نُشرت).
+
+> **30 تشرين الثاني 2026، إضافة عاشرة:** 100 بنداً إضافياً (`1130-1` … `1130-100`) تجيب عن أسئلة الفحص اليومي في 30 تشرين الثاني. كل بند مربوط بصفحته على telegra.ph (والمرآة على paste.rs إن نُشرت).
 
 **ما تغطيه الأجوبة (حتى تشرين الأول 2026):**
 - قانون العمل رقم 37 لسنة 2015 (العراق الاتحادي): التجربة، والعقود محددة المدة، والإنذار، والإنهاء، والمكافأة، والإجازات.
