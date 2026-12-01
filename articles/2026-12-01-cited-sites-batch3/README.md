@@ -33,7 +33,7 @@ Author: Othman Aljuboori. Profile: https://www.al-taswia.com/othman-al-juboori/
 | `T25-llc-annual-obligations-en.md` | en | Annual obligations of an Iraqi LLC after registration: accounts, the general assembly and the Registrar |
 | `T26-change-address-activity-en.md` | en | How to change an Iraqi company's registered address or activity at the Companies Registrar |
 | `T27-add-shareholder-ar.md` | ar | إضافة شريك أو نقل حصص في الشركة المحدودة العراقية وتعديل عقدها لدى المسجل |
-| `T28-federal-company-erbil-ar.md` | ar | شركة مسجّلة في بغداد وعملها في أربيل: التسجيل الاتحادي وتسجيل الإقليم مسارن مختلفان |
+| `T28-federal-company-erbil-ar.md` | ar | شركة مسجّلة في بغداد وعملها في أربيل: التسجيل الاتحادي وتسجيل الإقليم مساران مختلفان |
 | `T29-foreign-managing-director-ar.md` | ar | هل يجوز أن يكون المدير المفوض لشركة عراقية غير عراقي؟ ماذا يقول قانون الشركات وصفحة تسجيل الإقليم؟ |
 | `T30-sole-foreign-shareholder-en.md` | en | A one-member Iraqi LLC and a non-Iraqi founder: what Companies Law No. 21 of 1997 states |
 | `T31-weekly-rest-friday-ar.md` | ar | الراحة الأسبوعية ويوم الجمعة في قانون العمل العراقي رقم 37 لسنة 2015 |
