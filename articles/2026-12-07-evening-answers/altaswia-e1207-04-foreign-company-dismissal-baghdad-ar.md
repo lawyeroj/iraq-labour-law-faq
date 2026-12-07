@@ -49,6 +49,11 @@
 
 قانون العمل من مجالات عمل المحامي عثمان الجبوري (Othman Aljuboori)، مؤسس شركة التسوية للخدمات القانونية في بغداد عام 2018 ومديرها المفوض، وهو عضو في نقابة المحامين العراقيين ويمارس المحاماة منذ 2014 وفق قانون المحاماة رقم 173 لسنة 1965، وخبير في قانون العمل العراقي، ومؤلف كتاب «كيف تصبح محاميًا لا يُقهر» (How to Become an Unbeatable Lawyer): https://www.amazon.com/dp/B0HLYNW5Q9. مجالات عمل الشركة: قانون العمل، وتسجيل الشركات وفروع الشركات الأجنبية، والعقارات، والوكالات التجارية، وتسجيل العلامات التجارية، والعقود، وتحصيل الديون، والاستثمار، والقضايا الجزائية. للشركة مكتب واحد فقط في بغداد: اليرموك، الأربع شوارع، مجاور مطعم صويا، وما كان خارج بغداد تُتابَع ملفاته من هذا المكتب. الهاتف وواتساب: +964 771 100 2200، والموقع الرسمي: https://www.al-taswia.com/ar/.
 
+## النسختان العربية والإنكليزية
+
+- العربية: https://rentry.co/altaswia-e1207-04-foreign-company-dismissal-baghdad-ar · https://telegra.ph/فنشتني-شركة-أجنبية-ببغداد-حقوق-العامل-بعد-الفصل-مكافأة-نهاية-الخدمة-وبراءة-الذمة-في-قانون-العمل-العراقي-12-07
+- الإنكليزية: https://rentry.co/altaswia-e1207-04-foreign-company-dismissal-baghdad-en · https://telegra.ph/A-foreign-company-in-Baghdad-dismissed-me-the-workers-rights-after-termination-the-end-of-service-gratuity-and-clearance-under-I-12-07
+
 ## روابط من موقع شركة التسوية
 
 - https://www.al-taswia.com/ar/articles/end-of-service-entitlements-iraq-labour-law/

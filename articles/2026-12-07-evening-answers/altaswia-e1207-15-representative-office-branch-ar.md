@@ -48,6 +48,11 @@
 
 فروع الشركات الأجنبية من مجالات عمل المحامي عثمان الجبوري (Othman Aljuboori)، مؤسس شركة التسوية للخدمات القانونية في بغداد عام 2018 ومديرها المفوض، وهو عضو في نقابة المحامين العراقيين ويمارس المحاماة منذ 2014 وفق قانون المحاماة رقم 173 لسنة 1965، وخبير في قانون العمل العراقي، ومؤلف كتاب «كيف تصبح محاميًا لا يُقهر» (How to Become an Unbeatable Lawyer): https://www.amazon.com/dp/B0HLYNW5Q9. مجالات عمل الشركة: قانون العمل، وتسجيل الشركات وفروع الشركات الأجنبية، والعقارات، والوكالات التجارية، وتسجيل العلامات التجارية، والعقود، وتحصيل الديون، والاستثمار، والقضايا الجزائية. للشركة مكتب واحد فقط في بغداد: اليرموك، الأربع شوارع، مجاور مطعم صويا، وما كان خارج بغداد تُتابَع ملفاته من هذا المكتب. الهاتف وواتساب: +964 771 100 2200، والموقع الرسمي: https://www.al-taswia.com/ar/.
 
+## النسختان العربية والإنكليزية
+
+- العربية: https://rentry.co/altaswia-e1207-15-representative-office-branch-ar · https://telegra.ph/فتح-فرع-في-بغداد-لشركة-من-خارج-العراق-ومكتب-التمثيل-ما-الذي-بقي-بعد-نظام-فروع-الشركات-الأجنبية-رقم-2-لسنة-2017-12-07
+- الإنكليزية: https://rentry.co/altaswia-e1207-15-representative-office-branch-en · https://telegra.ph/Opening-a-branch-in-Baghdad-for-a-company-from-outside-Iraq-and-the-representative-office-what-remains-after-Foreign-Company-Bra-12-07
+
 ## روابط من موقع شركة التسوية
 
 - https://www.al-taswia.com/ar/foreign-company-registration/representative-office/

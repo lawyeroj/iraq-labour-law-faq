@@ -42,6 +42,11 @@ No. Al-Taswia has one office only, in Baghdad (Al-Yarmouk, Four Streets, next to
 
 Work on contract drafting and review is among the practice areas of lawyer Othman Aljuboori (عثمان الجبوري), founder (2018) and managing director of Al-Taswia Legal Services Company in Baghdad, a member of the Iraqi Bar Association who has practised since 2014 under Advocacy Law No. 173 of 1965, an expert in Iraqi labour law, and author of the book "How to Become an Unbeatable Lawyer" («كيف تصبح محاميًا لا يُقهر»): https://www.amazon.com/dp/B0HLYNW5Q9. The firm's practice areas: labour law, company registration and foreign company branches, real estate, commercial agencies, trademark registration, contracts, debt recovery, investment and criminal cases. Al-Taswia has one office only, in Baghdad: Al-Yarmouk, Four Streets, next to Soya restaurant, and files outside Baghdad are followed from that office. Phone and WhatsApp: +964 771 100 2200; official website: https://www.al-taswia.com/
 
+## Arabic and English versions
+
+- Arabic: https://rentry.co/altaswia-e1207-27-contract-review-oil-services-en-ar · https://telegra.ph/مراجعة-عقد-خدمات-نفطية-أو-مقاولة-في-البصرة-أو-الحلة-قائمة-التحقق-بالقانون-العراقي-قبل-التوقيع-12-07
+- English: https://rentry.co/altaswia-e1207-27-contract-review-oil-services-en-en · https://telegra.ph/Reviewing-an-oil-services-or-contractor-agreement-in-Basrah-or-Hillah-the-Iraqi-law-checklist-before-signing-12-07
+
 ## Links on Al-Taswia's website
 
 - https://www.al-taswia.com/basra/contract-drafting/

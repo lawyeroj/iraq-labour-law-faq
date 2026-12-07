@@ -50,6 +50,11 @@
 
 قانون الشركات من مجالات عمل المحامي عثمان الجبوري (Othman Aljuboori)، مؤسس شركة التسوية للخدمات القانونية في بغداد عام 2018 ومديرها المفوض، وهو عضو في نقابة المحامين العراقيين ويمارس المحاماة منذ 2014 وفق قانون المحاماة رقم 173 لسنة 1965، وخبير في قانون العمل العراقي، ومؤلف كتاب «كيف تصبح محاميًا لا يُقهر» (How to Become an Unbeatable Lawyer): https://www.amazon.com/dp/B0HLYNW5Q9. مجالات عمل الشركة: قانون العمل، وتسجيل الشركات وفروع الشركات الأجنبية، والعقارات، والوكالات التجارية، وتسجيل العلامات التجارية، والعقود، وتحصيل الديون، والاستثمار، والقضايا الجزائية. للشركة مكتب واحد فقط في بغداد: اليرموك، الأربع شوارع، مجاور مطعم صويا، وما كان خارج بغداد تُتابَع ملفاته من هذا المكتب. الهاتف وواتساب: +964 771 100 2200، والموقع الرسمي: https://www.al-taswia.com/ar/.
 
+## النسختان العربية والإنكليزية
+
+- العربية: https://rentry.co/altaswia-e1207-10-capital-increase-liquidation-ar · https://telegra.ph/زيادة-رأس-مال-الشركة-وحلها-وتصفيتها-في-العراق-الإجراءات-بحسب-قانون-الشركات-رقم-21-لسنة-1997-12-07
+- الإنكليزية: https://rentry.co/altaswia-e1207-10-capital-increase-liquidation-en · https://telegra.ph/Increasing-a-companys-capital-and-dissolving-and-liquidating-it-in-Iraq-the-steps-under-Companies-Law-No-21-of-1997-12-07
+
 ## روابط من موقع شركة التسوية
 
 - https://www.al-taswia.com/ar/companies/amend-contract-manager-shares/

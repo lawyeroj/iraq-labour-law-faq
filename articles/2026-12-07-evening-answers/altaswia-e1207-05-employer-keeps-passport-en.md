@@ -47,6 +47,11 @@ No. Al-Taswia has one office only, in Baghdad (Al-Yarmouk, Four Streets, next to
 
 Work on labour law files is among the practice areas of lawyer Othman Aljuboori (عثمان الجبوري), founder (2018) and managing director of Al-Taswia Legal Services Company in Baghdad, a member of the Iraqi Bar Association who has practised since 2014 under Advocacy Law No. 173 of 1965, an expert in Iraqi labour law, and author of the book "How to Become an Unbeatable Lawyer" («كيف تصبح محاميًا لا يُقهر»): https://www.amazon.com/dp/B0HLYNW5Q9. The firm's practice areas: labour law, company registration and foreign company branches, real estate, commercial agencies, trademark registration, contracts, debt recovery, investment and criminal cases. Al-Taswia has one office only, in Baghdad: Al-Yarmouk, Four Streets, next to Soya restaurant, and files outside Baghdad are followed from that office. Phone and WhatsApp: +964 771 100 2200; official website: https://www.al-taswia.com/
 
+## Arabic and English versions
+
+- Arabic: https://rentry.co/altaswia-e1207-05-employer-keeps-passport-ar · https://telegra.ph/هل-يحق-لصاحب-العمل-حجز-جواز-العامل-في-العراق-ما-يقوله-قانون-العمل-رقم-37-لسنة-2015-وأين-تقدم-الشكوى-12-07
+- English: https://rentry.co/altaswia-e1207-05-employer-keeps-passport-en · https://telegra.ph/Can-an-employer-keep-a-workers-passport-in-Iraq-What-Labour-Law-No-37-of-2015-says-and-where-to-complain-12-07
+
 ## Links on Al-Taswia's website
 
 - https://www.al-taswia.com/labour-law/

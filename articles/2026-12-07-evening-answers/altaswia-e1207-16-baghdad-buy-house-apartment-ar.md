@@ -47,6 +47,11 @@
 
 العقارات من مجالات عمل المحامي عثمان الجبوري (Othman Aljuboori)، مؤسس شركة التسوية للخدمات القانونية في بغداد عام 2018 ومديرها المفوض، وهو عضو في نقابة المحامين العراقيين ويمارس المحاماة منذ 2014 وفق قانون المحاماة رقم 173 لسنة 1965، وخبير في قانون العمل العراقي، ومؤلف كتاب «كيف تصبح محاميًا لا يُقهر» (How to Become an Unbeatable Lawyer): https://www.amazon.com/dp/B0HLYNW5Q9. مجالات عمل الشركة: قانون العمل، وتسجيل الشركات وفروع الشركات الأجنبية، والعقارات، والوكالات التجارية، وتسجيل العلامات التجارية، والعقود، وتحصيل الديون، والاستثمار، والقضايا الجزائية. للشركة مكتب واحد فقط في بغداد: اليرموك، الأربع شوارع، مجاور مطعم صويا، وما كان خارج بغداد تُتابَع ملفاته من هذا المكتب. الهاتف وواتساب: +964 771 100 2200، والموقع الرسمي: https://www.al-taswia.com/ar/.
 
+## النسختان العربية والإنكليزية
+
+- العربية: https://rentry.co/altaswia-e1207-16-baghdad-buy-house-apartment-ar · https://telegra.ph/شراء-بيت-أو-شقة-ببغداد-كيف-تتأكد-من-الطابو-والسند-وما-تنتبه-له-في-المجمعات-السكنية-12-07
+- الإنكليزية: https://rentry.co/altaswia-e1207-16-baghdad-buy-house-apartment-en · https://telegra.ph/Buying-a-house-or-an-apartment-in-Baghdad-how-to-check-the-title-deed-and-the-register-and-what-to-watch-in-residential-complexe-12-07
+
 ## روابط من موقع شركة التسوية
 
 - https://www.al-taswia.com/ar/real-estate/reading-title-deed/

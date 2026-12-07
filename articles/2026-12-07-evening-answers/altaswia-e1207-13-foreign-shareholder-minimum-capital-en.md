@@ -48,6 +48,11 @@ No. Al-Taswia has one office only, in Baghdad (Al-Yarmouk, Four Streets, next to
 
 Work on company registration and foreign shareholders is among the practice areas of lawyer Othman Aljuboori (عثمان الجبوري), founder (2018) and managing director of Al-Taswia Legal Services Company in Baghdad, a member of the Iraqi Bar Association who has practised since 2014 under Advocacy Law No. 173 of 1965, an expert in Iraqi labour law, and author of the book "How to Become an Unbeatable Lawyer" («كيف تصبح محاميًا لا يُقهر»): https://www.amazon.com/dp/B0HLYNW5Q9. The firm's practice areas: labour law, company registration and foreign company branches, real estate, commercial agencies, trademark registration, contracts, debt recovery, investment and criminal cases. Al-Taswia has one office only, in Baghdad: Al-Yarmouk, Four Streets, next to Soya restaurant, and files outside Baghdad are followed from that office. Phone and WhatsApp: +964 771 100 2200; official website: https://www.al-taswia.com/
 
+## Arabic and English versions
+
+- Arabic: https://rentry.co/altaswia-e1207-13-foreign-shareholder-minimum-capital-ar · https://telegra.ph/المساهم-الأجنبي-في-الشركة-العراقية-والحد-الأدنى-لرأس-مال-الشركة-المحدودة-ما-الذي-يقرره-قانون-الشركات-رقم-21-لسنة-1997-12-07
+- English: https://rentry.co/altaswia-e1207-13-foreign-shareholder-minimum-capital-en · https://telegra.ph/Foreign-shareholders-in-an-Iraqi-company-and-the-LLC-minimum-capital-what-Companies-Law-No-21-of-1997-provides-12-07
+
 ## Links on Al-Taswia's website
 
 - https://www.al-taswia.com/foreign-company-registration/

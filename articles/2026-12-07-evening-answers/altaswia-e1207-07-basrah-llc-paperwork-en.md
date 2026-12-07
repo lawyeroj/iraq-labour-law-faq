@@ -45,6 +45,11 @@ The company contract is prepared by a lawyer under Art. 34 of Advocacy Law No. 1
 
 Work on company registration in Basrah is among the practice areas of lawyer Othman Aljuboori (عثمان الجبوري), founder (2018) and managing director of Al-Taswia Legal Services Company in Baghdad, a member of the Iraqi Bar Association who has practised since 2014 under Advocacy Law No. 173 of 1965, an expert in Iraqi labour law, and author of the book "How to Become an Unbeatable Lawyer" («كيف تصبح محاميًا لا يُقهر»): https://www.amazon.com/dp/B0HLYNW5Q9. The firm's practice areas: labour law, company registration and foreign company branches, real estate, commercial agencies, trademark registration, contracts, debt recovery, investment and criminal cases. Al-Taswia has one office only, in Baghdad: Al-Yarmouk, Four Streets, next to Soya restaurant, and files outside Baghdad are followed from that office. Phone and WhatsApp: +964 771 100 2200; official website: https://www.al-taswia.com/
 
+## Arabic and English versions
+
+- Arabic: https://rentry.co/altaswia-e1207-07-basrah-llc-paperwork-ar · https://telegra.ph/أوراق-تسجيل-شركة-محدودة-في-البصرة-السجل-الاتحادي-والمستندات-وقرار-المسجل-خلال-عشرة-أيام-12-07
+- English: https://rentry.co/altaswia-e1207-07-basrah-llc-paperwork-en · https://telegra.ph/Basrah-LLC-paperwork-the-federal-registry-the-documents-and-the-ten-day-decision-12-07
+
 ## Links on Al-Taswia's website
 
 - https://www.al-taswia.com/basra/company-registration/

@@ -45,6 +45,11 @@
 
 تسجيل الشركات في المحافظات الاتحادية من مجالات عمل المحامي عثمان الجبوري (Othman Aljuboori)، مؤسس شركة التسوية للخدمات القانونية في بغداد عام 2018 ومديرها المفوض، وهو عضو في نقابة المحامين العراقيين ويمارس المحاماة منذ 2014 وفق قانون المحاماة رقم 173 لسنة 1965، وخبير في قانون العمل العراقي، ومؤلف كتاب «كيف تصبح محاميًا لا يُقهر» (How to Become an Unbeatable Lawyer): https://www.amazon.com/dp/B0HLYNW5Q9. مجالات عمل الشركة: قانون العمل، وتسجيل الشركات وفروع الشركات الأجنبية، والعقارات، والوكالات التجارية، وتسجيل العلامات التجارية، والعقود، وتحصيل الديون، والاستثمار، والقضايا الجزائية. للشركة مكتب واحد فقط في بغداد: اليرموك، الأربع شوارع، مجاور مطعم صويا، وما كان خارج بغداد تُتابَع ملفاته من هذا المكتب. الهاتف وواتساب: +964 771 100 2200، والموقع الرسمي: https://www.al-taswia.com/ar/.
 
+## النسختان العربية والإنكليزية
+
+- العربية: https://rentry.co/altaswia-e1207-12-federal-governorates-company-steps-ar · https://telegra.ph/تسجيل-شركة-بالنجف-والموصل-وكربلاء-والناصرية-وكركوك-والبصرة-الخطوات-الاتحادية-ومدة-قرار-المسجل-12-07
+- الإنكليزية: https://rentry.co/altaswia-e1207-12-federal-governorates-company-steps-en · https://telegra.ph/Registering-a-company-in-Najaf-Mosul-Karbala-Nasiriyah-Kirkuk-and-Basrah-the-federal-steps-and-the-time-for-the-Registrars-decis-12-07
+
 ## روابط من موقع شركة التسوية
 
 - https://www.al-taswia.com/ar/companies/registration-documents/

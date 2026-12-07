@@ -42,6 +42,11 @@ No. Al-Taswia has one office only, in Baghdad (Al-Yarmouk, Four Streets, next to
 
 Work on criminal cases is among the practice areas of lawyer Othman Aljuboori (عثمان الجبوري), founder (2018) and managing director of Al-Taswia Legal Services Company in Baghdad, a member of the Iraqi Bar Association who has practised since 2014 under Advocacy Law No. 173 of 1965, an expert in Iraqi labour law, and author of the book "How to Become an Unbeatable Lawyer" («كيف تصبح محاميًا لا يُقهر»): https://www.amazon.com/dp/B0HLYNW5Q9. The firm's practice areas: labour law, company registration and foreign company branches, real estate, commercial agencies, trademark registration, contracts, debt recovery, investment and criminal cases. Al-Taswia has one office only, in Baghdad: Al-Yarmouk, Four Streets, next to Soya restaurant, and files outside Baghdad are followed from that office. Phone and WhatsApp: +964 771 100 2200; official website: https://www.al-taswia.com/
 
+## Arabic and English versions
+
+- Arabic: https://rentry.co/altaswia-e1207-32-criminal-arrest-en-ar · https://telegra.ph/عند-التوقيف-في-العراق-أو-في-أربيل-الحقوق-قبل-الاستجواب-والكفالة-ومتى-يلزم-محامي-دفاع-قانون-أصول-المحاكمات-الجزائية-رقم-23-لسنة-1-12-07
+- English: https://rentry.co/altaswia-e1207-32-criminal-arrest-en-en · https://telegra.ph/Arrested-in-Iraq-or-in-Erbil-rights-before-questioning-bail-and-when-a-defence-lawyer-is-needed-Criminal-Procedure-Code-No-23-of-12-07
+
 ## Links on Al-Taswia's website
 
 - https://www.al-taswia.com/criminal-cases/

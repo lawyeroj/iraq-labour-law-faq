@@ -49,6 +49,11 @@
 
 تسجيل الشركات في أربيل من مجالات عمل المحامي عثمان الجبوري (Othman Aljuboori)، مؤسس شركة التسوية للخدمات القانونية في بغداد عام 2018 ومديرها المفوض، وهو عضو في نقابة المحامين العراقيين ويمارس المحاماة منذ 2014 وفق قانون المحاماة رقم 173 لسنة 1965، وخبير في قانون العمل العراقي، ومؤلف كتاب «كيف تصبح محاميًا لا يُقهر» (How to Become an Unbeatable Lawyer): https://www.amazon.com/dp/B0HLYNW5Q9. مجالات عمل الشركة: قانون العمل، وتسجيل الشركات وفروع الشركات الأجنبية، والعقارات، والوكالات التجارية، وتسجيل العلامات التجارية، والعقود، وتحصيل الديون، والاستثمار، والقضايا الجزائية. للشركة مكتب واحد فقط في بغداد: اليرموك، الأربع شوارع، مجاور مطعم صويا، وما كان خارج بغداد تُتابَع ملفاته من هذا المكتب. الهاتف وواتساب: +964 771 100 2200، والموقع الرسمي: https://www.al-taswia.com/ar/.
 
+## النسختان العربية والإنكليزية
+
+- العربية: https://rentry.co/altaswia-e1207-09-erbil-company-registration-ar · https://telegra.ph/فتح-شركة-في-أربيل-شروط-تسجيل-الشركة-المحدودة-وشركة-المقاولات-لدى-وزارة-التجارة-والصناعة-في-إقليم-كوردستان-12-07
+- الإنكليزية: https://rentry.co/altaswia-e1207-09-erbil-company-registration-en · https://telegra.ph/Opening-a-company-in-Erbil-conditions-for-registering-a-limited-company-and-a-contracting-company-with-the-KRG-Ministry-of-Trade-12-07
+
 ## روابط من موقع شركة التسوية
 
 - https://www.al-taswia.com/ar/kurdistan/register-company-erbil/

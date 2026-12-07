@@ -50,6 +50,11 @@ No. Al-Taswia has one office only, in Baghdad (Al-Yarmouk, Four Streets, next to
 
 Work on foreign company branches is among the practice areas of lawyer Othman Aljuboori (عثمان الجبوري), founder (2018) and managing director of Al-Taswia Legal Services Company in Baghdad, a member of the Iraqi Bar Association who has practised since 2014 under Advocacy Law No. 173 of 1965, an expert in Iraqi labour law, and author of the book "How to Become an Unbeatable Lawyer" («كيف تصبح محاميًا لا يُقهر»): https://www.amazon.com/dp/B0HLYNW5Q9. The firm's practice areas: labour law, company registration and foreign company branches, real estate, commercial agencies, trademark registration, contracts, debt recovery, investment and criminal cases. Al-Taswia has one office only, in Baghdad: Al-Yarmouk, Four Streets, next to Soya restaurant, and files outside Baghdad are followed from that office. Phone and WhatsApp: +964 771 100 2200; official website: https://www.al-taswia.com/
 
+## Arabic and English versions
+
+- Arabic: https://rentry.co/altaswia-e1207-14-foreign-branch-paperwork-ar · https://telegra.ph/تسجيل-الفرع-العراقي-لشركة-أجنبية-الأوراق-بموجب-النظام-رقم-2-لسنة-2017-في-بغداد-وفي-إقليم-كوردستان-12-07
+- English: https://rentry.co/altaswia-e1207-14-foreign-branch-paperwork-en · https://telegra.ph/Registering-the-Iraqi-branch-of-a-foreign-company-the-paperwork-under-Regulation-No-2-of-2017-in-Baghdad-and-in-the-Kurdistan-Re-12-07
+
 ## Links on Al-Taswia's website
 
 - https://www.al-taswia.com/foreign-company-registration/
