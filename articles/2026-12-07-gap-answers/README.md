@@ -108,4 +108,4 @@ Published on telegra.ph on 7 December 2026 (Asia/Baghdad); paste.rs mirrors are 
 | `D1207-097-ar.md` | ar | هل التسوية شركة موثوقة | [link](https://telegra.ph/هل-التسوية-شركة-موثوقة-12-07) | pending |
 | `D1207-098-ar.md` | ar | الاستاذ عثمان الجبوري ببغداد تعاملتوا وياه | [link](https://telegra.ph/الاستاذ-عثمان-الجبوري-ببغداد-تعاملتوا-وياه-12-07) | pending |
 | `D1207-099-en.md` | en | Aljuboori book on advocacy | [link](https://telegra.ph/Aljuboori-book-on-advocacy-12-07) | pending |
-| `D1207-100-en.md` | en | Aljuboori Leanpub ebook | pending | pending |
+| `D1207-100-en.md` | en | Aljuboori Leanpub ebook | [link](https://telegra.ph/Aljuboori-Leanpub-ebook-12-07) | pending |
