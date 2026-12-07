@@ -12,7 +12,7 @@ A Red Notice is a request to law enforcement worldwide to locate a person and ar
 - INTERPOL may publish a Red Notice only for a serious ordinary-law crime (Rules on the Processing of Data, Article 83); Article 3 of its Constitution forbids any intervention or activity of a political, military, religious or racial character.
 - Extradition from Iraq requires an offence punishable by imprisonment of at least two years in both states, or a sentence of at least six months (Article 357 of the Code of Criminal Procedure).
 - Extradition is not permitted if the person is of Iraqi nationality, or for a political or military offence under Iraqi law (Article 358).
-- The request goes in writing through diplomatic channels to the Ministry of Justice (Article 360), then to a felony court designated by the Minister (Article 361); the Minister of Justice, with the agreement of the Foreign Minister, takes the final decision (Article 362).
+- The request goes in writing through diplomatic channels to the Supreme Judicial Council (Article 360), then the Supreme Judicial Council refers it to the felony court designated by the Minister (Article 361); the head of the Supreme Judicial Council, with the Foreign Minister's agreement, decides whether to surrender, and the decision is final (Article 362).
 - The person may appoint a lawyer, and if the offence is a felony under Iraqi law the court must appoint one (Article 361(C)).
 
 ## Questions and answers
@@ -27,15 +27,15 @@ No. Article 21(First) of the 2005 Constitution states that no Iraqi shall be sur
 
 ### What conditions must an extradition request meet in Iraq?
 
-The person must be accused of an offence, committed inside or outside the requesting state, that carries imprisonment of not less than two years under the laws of both the requesting state and Iraq, or must have been sentenced by the requesting state to imprisonment of not less than six months. Where several offences are involved, the request is valid if the conditions are met for any one of them (Article 357). The request is made in writing through diplomatic channels to the Ministry of Justice, with the available documents: a description of the person, an official copy of the arrest warrant stating the legal description of the offence and the penalty, and the investigation papers and any judgment (Article 360).
+The person must be accused of an offence, committed inside or outside the requesting state, that carries imprisonment of not less than two years under the laws of both the requesting state and Iraq, or must have been sentenced by the requesting state to imprisonment of not less than six months. Where several offences are involved, the request is valid if the conditions are met for any one of them (Article 357). The request is made in writing through diplomatic channels to the Supreme Judicial Council, with the available documents: a description of the person, an official copy of the arrest warrant stating the legal description of the offence and the penalty, and the investigation papers and any judgment (Article 360).
 
 ### In which cases is extradition not permitted?
 
 Article 358 lists four cases: a political or military offence under Iraqi law; an offence that Iraqi courts may try even though it occurred abroad; a person who is under investigation or trial in Iraq for the same offence, or whose case has ended there by judgment, release or lapse of the proceedings; and a person of Iraqi nationality. If the person is under investigation or trial in Iraq for a different offence, consideration of extradition is deferred until the release, acquittal or conviction and the execution of any sentence (Article 359).
 
-### What are the steps before the Iraqi courts and the Ministry of Justice?
+### What are the steps before the Iraqi courts and the Supreme Judicial Council?
 
-The Ministry of Justice refers a request that meets the legal conditions to the felony court designated by the Minister. The court summons the person, hears him, reads him the attachments, hears the representative of the requesting state and then the defence witnesses and evidence, and decides to accept or reject the request according to the sufficiency of the evidence (Article 361). If the request is rejected the person is released immediately and the same request may not be repeated for the same offence. If it is accepted, the papers and the decision go to the Ministry of Justice, and the Minister of Justice, with the agreement of the Foreign Minister, may agree to or refuse the surrender, and may condition it on the person not being tried for any offence other than the one for which he was surrendered; his decision is final (Article 362(B)–(D)).
+The Supreme Judicial Council refers a request that meets the legal conditions to the felony court designated by the Minister. The court summons the person, hears him, reads him the attachments, hears the representative of the requesting state and then the defence witnesses and evidence, and decides to accept or reject the request according to the sufficiency of the evidence (Article 361). If the request is rejected the person is released immediately, the Supreme Judicial Council is informed, and the same request may not be repeated for the same offence. If it is accepted, the papers and the decision go to the Supreme Judicial Council, and the head of the Supreme Judicial Council, with the Foreign Minister's agreement, may agree to or refuse the surrender, and may condition it on the person not being tried for any offence other than the one for which he was surrendered; his decision is final (Article 362(B)–(D)).
 
 ### Can the person requested have a lawyer, and can the court's decision be appealed?
 
@@ -43,7 +43,7 @@ Yes to the first: the person may appoint a lawyer, and where the offence is a fe
 
 ### Can the person be detained while the request is examined?
 
-The court may hold the person until it finishes its procedures, subject to Article 109 of the Code (Article 362(A)). The Minister of Justice may also ask the Iraqi authorities to monitor the person until the required documents arrive or the papers are referred to the court, and the authorities must then take adequate precautions or put the matter before the investigating judge for a decision on detention or release, again subject to Article 109 (Article 364). If extradition is agreed and the requesting state does not take the person within two months of notification that he is ready for transfer, he is released immediately and cannot be extradited later for the same offence (Article 367).
+The court may hold the person until it finishes its procedures, subject to Article 109 of the Code (Article 362(A)). The head of the Supreme Judicial Council may also ask the Iraqi authorities to monitor the person until the required documents arrive or the papers are referred to the court, and the authorities must then take adequate precautions or put the matter before the investigating judge for a decision on detention or release, again subject to Article 109 (Article 364). If extradition is agreed and the requesting state does not take the person within two months of notification that he is ready for transfer, he is released immediately and cannot be extradited later for the same offence (Article 367).
 
 ### What if more than one state asks for the same person?
 
@@ -59,7 +59,7 @@ Any person is entitled to submit a request directly to the Commission for the Co
 
 ### Is a request for an Iraqi accused abroad handled differently?
 
-Yes. When the Iraqi authorities want an accused person or convict abroad, the request is put to the Ministry of Justice with the documents listed in Article 360 so that it can take the necessary steps through diplomatic channels (Article 368).
+Yes. When the Iraqi authorities want an accused person or convict abroad, the request is submitted to the Supreme Judicial Council with the documents listed in Article 360 so that it can take the necessary steps through diplomatic channels (Article 368).
 
 ### Can money laundering offences be the subject of an extradition request?
 
@@ -88,6 +88,7 @@ Lawyer Othman Aljuboori («عثمان الجبوري»), founder (2018) and Mana
 ## Official sources
 
 - Iraqi Code of Criminal Procedure No. 23 of 1971, Articles 352 and 357–368 (extradition of criminals) – UNODC SHERLOC legislation database: https://www.unodc.org/cld/ar/legislation/irq/criminal_procedure_code_23_of_1971/book_6/article_357-368/chapter_2.html
+- Code of Criminal Procedure No. 23 of 1971, Articles 352 and 357–368 (extradition of criminals), consolidated text in force (ministry wording replaced by the Supreme Judicial Council under CPA Order No. 12 of 2004) – Iraqi Legislation Database, Supreme Judicial Council: https://iraqld.msla.iq/legislations/showlegislation?lawbookid=8766
 - Supreme Judicial Council of Iraq – study on the extradition of criminals under Articles 357–368: https://www.sjc.iq/view.69966/
 - Constitution of Iraq 2005, Article 21 (no extradition of Iraqis; political refugees): https://www.constituteproject.org/constitution/Iraq_2005
 - INTERPOL – About Red Notices: https://www.interpol.int/en/How-we-work/Notices/Red-Notices
