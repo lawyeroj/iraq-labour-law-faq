@@ -50,162 +50,162 @@ Published on telegra.ph and rentry.co on 12 December 2026 (Asia/Baghdad); paste.
 | `D1212-020-ar.md` | ar | الحد الأعلى لساعات العمل بالأسبوع بالقطاع الخاص بالعراق | [link](https://telegra.ph/الحد-الأعلى-لساعات-العمل-بالأسبوع-بالقطاع-الخاص-بالعراق-12-12) | [link](https://rentry.co/altaswia-1212-020-ar) | pending |
 | `D1212-020-en.md` | en | Iraq maximum working hours per week private sector | [link](https://telegra.ph/Iraq-maximum-working-hours-per-week-private-sector-12-12) | [link](https://rentry.co/altaswia-1212-020-en) | pending |
 | `D1212-021-ar.md` | ar | موعد التجديد السنوي للشركة بالعراق | [link](https://telegra.ph/موعد-التجديد-السنوي-للشركة-بالعراق-12-12) | [link](https://rentry.co/altaswia-1212-021-ar) | pending |
-| `D1212-021-en.md` | en | Iraq company annual renewal deadline | pending | [link](https://rentry.co/altaswia-1212-021-en) | pending |
-| `D1212-022-ar.md` | ar | شريكي بالشركة سحب فلوس بدون علمي | pending | [link](https://rentry.co/altaswia-1212-022-ar) | pending |
-| `D1212-022-en.md` | en | My business partner withdrew money without my knowledge | pending | [link](https://rentry.co/altaswia-1212-022-en) | pending |
-| `D1212-023-ar.md` | ar | ورشة تصليح مكائن بالزبير اسجلها شركة | pending | [link](https://rentry.co/altaswia-1212-023-ar) | pending |
-| `D1212-023-en.md` | en | Should I register my machinery repair workshop in Al-Zubair as a company? | pending | [link](https://rentry.co/altaswia-1212-023-en) | pending |
-| `D1212-024-ar.md` | ar | شركة تصميم اعلانات بأربيل كم تكلف | pending | [link](https://rentry.co/altaswia-1212-024-ar) | pending |
-| `D1212-024-en.md` | en | What does it take to set up an advertising design company in Erbil? | pending | [link](https://rentry.co/altaswia-1212-024-en) | pending |
-| `D1212-025-ar.md` | ar | معمل كرزات بأبو غريب يحتاج شركة؟ | pending | [link](https://rentry.co/altaswia-1212-025-ar) | pending |
-| `D1212-025-en.md` | en | Does a nuts factory in Abu Ghraib need a company? | pending | [link](https://rentry.co/altaswia-1212-025-en) | pending |
-| `D1212-026-ar.md` | ar | إجازة شركة سياحة للزوار بالنجف | pending | [link](https://rentry.co/altaswia-1212-026-ar) | pending |
-| `D1212-026-en.md` | en | Najaf tourism company for pilgrims license | pending | [link](https://rentry.co/altaswia-1212-026-en) | pending |
-| `D1212-027-ar.md` | ar | فتح سلسلة مقاهي بأربيل وتأسيس شركة | pending | [link](https://rentry.co/altaswia-1212-027-ar) | pending |
-| `D1212-027-en.md` | en | open coffee shop chain Erbil company setup | pending | [link](https://rentry.co/altaswia-1212-027-en) | pending |
-| `D1212-028-ar.md` | ar | شركة تجهيز طعام لحقول النفط بالبصرة | pending | [link](https://rentry.co/altaswia-1212-028-ar) | pending |
-| `D1212-028-en.md` | en | Catering company for oil fields in Basrah | pending | [link](https://rentry.co/altaswia-1212-028-en) | pending |
-| `D1212-029-ar.md` | ar | معمل تعبئة مي بالنجف تسجيل | pending | [link](https://rentry.co/altaswia-1212-029-ar) | pending |
-| `D1212-029-en.md` | en | Registering a water bottling plant in Najaf | pending | [link](https://rentry.co/altaswia-1212-029-en) | pending |
-| `D1212-030-ar.md` | ar | إجازة صالون تجميل ببغداد وتسجيل شركة | pending | [link](https://rentry.co/altaswia-1212-030-ar) | pending |
-| `D1212-030-en.md` | en | Baghdad beauty salon business license company | pending | [link](https://rentry.co/altaswia-1212-030-en) | pending |
-| `D1212-031-ar.md` | ar | تجديد اجازة شركة ببغداد شنو اسوي | pending | pending | pending |
-| `D1212-031-en.md` | en | Renewing a company licence in Baghdad: what do I do? | pending | pending | pending |
-| `D1212-032-ar.md` | ar | إجازة شركة تجهيز أيدي عاملة بالبصرة | pending | pending | pending |
-| `D1212-032-en.md` | en | Basrah manpower supply company license | pending | pending | pending |
-| `D1212-033-ar.md` | ar | وثائق تأسيس شركة نقل بكركوك | pending | pending | pending |
-| `D1212-033-en.md` | en | Kirkuk transport company setup documents | pending | pending | pending |
-| `D1212-034-ar.md` | ar | شركة زراعية بدهوك ويه اخواني | pending | pending | pending |
-| `D1212-034-en.md` | en | An agricultural company in Duhok with my brothers | pending | pending | pending |
-| `D1212-035-ar.md` | ar | راس مال الشركة المحدودة شكد اقل شي | pending | pending | pending |
-| `D1212-035-en.md` | en | What is the minimum capital for a limited company? | pending | pending | pending |
-| `D1212-036-ar.md` | ar | افتح شركة مقاولات بالفلوجة | pending | pending | pending |
-| `D1212-036-en.md` | en | Opening a contracting company in Fallujah | pending | pending | pending |
-| `D1212-037-ar.md` | ar | افتح صالة رياضية بأربيل اسجل شركة | pending | pending | pending |
-| `D1212-037-en.md` | en | Opening a gym in Erbil: should I register a company? | pending | pending | pending |
-| `D1212-038-ar.md` | ar | خطوات تصفية شركة بالعراق | pending | pending | pending |
-| `D1212-038-en.md` | en | close a company in Iraq liquidation steps | pending | pending | pending |
-| `D1212-039-ar.md` | ar | خطوات فتح شركة مقاولات بأربيل | pending | pending | pending |
-| `D1212-039-en.md` | en | open construction company in Erbil steps | pending | pending | pending |
-| `D1212-040-ar.md` | ar | موعد مراجعة مسجل الشركات بوزارة التجارة | pending | pending | pending |
-| `D1212-040-en.md` | en | Iraq company registrar Ministry of Trade appointment | pending | pending | pending |
-| `D1212-041-ar.md` | ar | شركة هندسية كورية تفتح فرع لمشروع مصفى بالبصرة | pending | pending | pending |
-| `D1212-041-en.md` | en | Korean engineering firm Basrah refinery branch | pending | pending | pending |
-| `D1212-042-ar.md` | ar | شركة نفط ماليزية تفتح مكتب بالبصرة الخطوات القانونية | pending | pending | pending |
-| `D1212-042-en.md` | en | Malaysian oil firm open office Basrah legal steps | pending | pending | pending |
-| `D1212-043-ar.md` | ar | شركة تجارية إيرانية تريد مكتب بالسليمانية | pending | pending | pending |
-| `D1212-043-en.md` | en | Iranian trading company Sulaymaniyah office license | pending | pending | pending |
-| `D1212-044-ar.md` | ar | تعيين مدير فرع شركة فرنسية ببغداد | pending | pending | pending |
-| `D1212-044-en.md` | en | French firm Baghdad branch manager appointment | pending | pending | pending |
-| `D1212-045-ar.md` | ar | فرع مطعم تركي مشهور بالسليمانية فرانشايز | pending | pending | pending |
-| `D1212-045-en.md` | en | Franchise branch of a famous Turkish restaurant in Sulaymaniyah | pending | pending | pending |
-| `D1212-046-ar.md` | ar | متاجر تركية تفتح فرع بدهوك | pending | pending | pending |
-| `D1212-046-en.md` | en | Turkish retailer Duhok store branch setup | pending | pending | pending |
-| `D1212-047-ar.md` | ar | أبوستيل لقرار مجلس الإدارة لفرع بالعراق | pending | pending | pending |
-| `D1212-047-en.md` | en | apostille board resolution for Iraqi branch | pending | pending | pending |
-| `D1212-048-ar.md` | ar | بيت بالتنومة ورثة ومحد متفق على البيع | pending | pending | pending |
-| `D1212-048-en.md` | en | A house in Al-Tannuma owned by heirs who don't agree on selling | pending | pending | pending |
-| `D1212-049-ar.md` | ar | بيت بكركوك ضاع سنده | pending | pending | pending |
-| `D1212-049-en.md` | en | I lost the title deed of my house in Kirkuk | pending | pending | pending |
-| `D1212-050-ar.md` | ar | ارض بزاخو بيعت مرتين | pending | pending | pending |
-| `D1212-050-en.md` | en | Land in Zakho sold twice | pending | pending | pending |
-| `D1212-051-ar.md` | ar | بيع بيت ورثة بين الأخوة ببغداد | pending | pending | pending |
-| `D1212-051-en.md` | en | Baghdad house inheritance sale between siblings | pending | pending | pending |
-| `D1212-052-ar.md` | ar | مستأجر ما يدفع الإيجار بالبصرة تخلية | pending | pending | pending |
-| `D1212-052-en.md` | en | tenant not paying rent Basrah eviction | pending | pending | pending |
-| `D1212-053-ar.md` | ar | ارض بالقرنة بيها نزاع ويه ابن عمي | pending | pending | pending |
-| `D1212-053-en.md` | en | A land dispute in Al-Qurna with my cousin | pending | pending | pending |
-| `D1212-054-ar.md` | ar | محامي نزاع سند أرض بالبصرة | pending | pending | pending |
-| `D1212-054-en.md` | en | Basrah land title dispute lawyer | pending | pending | pending |
-| `D1212-055-ar.md` | ar | الشركة الاجنبية تبيع مباشر وانا وكيلها ببغداد | pending | pending | pending |
-| `D1212-055-en.md` | en | The foreign company sells directly while I'm its agent in Baghdad | pending | pending | pending |
-| `D1212-056-ar.md` | ar | مورد أجنبي يتجاوز الوكيل العراقي بالبصرة | pending | pending | pending |
-| `D1212-056-en.md` | en | foreign supplier bypassing Iraqi agent Basrah | pending | pending | pending |
-| `D1212-057-ar.md` | ar | اريد اصير وكيل عطور فرنسية بأربيل | pending | pending | pending |
-| `D1212-057-en.md` | en | I want to become an agent for French perfumes in Erbil | pending | pending | pending |
-| `D1212-058-ar.md` | ar | وكيل مكائن زراعية بالبصرة والشركة لغت الوكالة | pending | pending | pending |
-| `D1212-058-en.md` | en | Agricultural machinery agent in Basrah: the company cancelled the agency | pending | pending | pending |
-| `D1212-059-ar.md` | ar | وكيل عراقي لماركة أثاث تركية ببغداد | pending | pending | pending |
-| `D1212-059-en.md` | en | Iraqi agent for Turkish furniture brand Baghdad | pending | pending | pending |
-| `D1212-060-ar.md` | ar | التاجر سجل علامتي باسمه قبلي | pending | pending | pending |
-| `D1212-060-en.md` | en | A trader registered my trademark in his name before me | pending | pending | pending |
-| `D1212-061-ar.md` | ar | واحد نسخ شعاري بالبصرة | pending | pending | pending |
-| `D1212-061-en.md` | en | someone copied my logo Basrah | pending | pending | pending |
-| `D1212-062-ar.md` | ar | واحد قلد شعار محلي بالبصرة | pending | pending | pending |
-| `D1212-062-en.md` | en | Someone copied my shop's logo in Basrah | pending | pending | pending |
-| `D1212-063-ar.md` | ar | حماية اسم الماركة بأربيل وبغداد | pending | pending | pending |
-| `D1212-063-en.md` | en | protect brand name in Erbil and Baghdad | pending | pending | pending |
-| `D1212-064-ar.md` | ar | شركة ببغداد تبيع منتج باسم ماركتي | pending | pending | pending |
-| `D1212-064-en.md` | en | A company in Baghdad is selling a product under my brand name | pending | pending | pending |
-| `D1212-065-ar.md` | ar | عقد شراكة شفهي ويه صديقي ينفع بالمحكمة | pending | pending | pending |
-| `D1212-065-en.md` | en | Does an oral partnership agreement with my friend hold up in court? | pending | pending | pending |
-| `D1212-066-ar.md` | ar | إشعار إنهاء عقد خدمات بالبصرة | pending | pending | pending |
-| `D1212-066-en.md` | en | Basrah service agreement termination notice | pending | pending | pending |
-| `D1212-067-ar.md` | ar | صياغة عقد شراكة ببغداد | pending | pending | pending |
-| `D1212-067-en.md` | en | draft partnership agreement Baghdad | pending | pending | pending |
-| `D1212-068-ar.md` | ar | نموذج اتفاقية عدم إفصاح حسب القانون العراقي | pending | pending | pending |
-| `D1212-068-en.md` | en | NDA template Iraq law | pending | pending | pending |
-| `D1212-069-ar.md` | ar | عقد عمل انكليزي بأربيل اريد افهم بنوده | pending | pending | pending |
-| `D1212-069-en.md` | en | An English employment contract in Erbil: I want to understand its terms | pending | pending | pending |
-| `D1212-070-ar.md` | ar | تاجر بدهوك مطلوب فلوس والصك رجع | pending | pending | pending |
-| `D1212-070-en.md` | en | Duhok trader owes money cheque returned | pending | pending | pending |
-| `D1212-071-ar.md` | ar | صديقي استدان مني بدون ورقة شلون ارجعهم | pending | pending | pending |
-| `D1212-071-en.md` | en | My friend borrowed money from me without any paper: how do I get it back? | pending | pending | pending |
-| `D1212-072-ar.md` | ar | شحنة ما مدفوعة من مشتري بالبصرة شنو الخيارات القانونية | pending | pending | pending |
-| `D1212-072-en.md` | en | unpaid shipment Basrah buyer what legal options | pending | pending | pending |
-| `D1212-073-ar.md` | ar | زبون بالبصرة كتبلي وصل امانة وما سدد | pending | pending | pending |
-| `D1212-073-en.md` | en | A customer in Basrah signed a trust receipt and didn't pay | pending | pending | pending |
-| `D1212-074-ar.md` | ar | صك راجع ببغداد الإجراء القانوني | pending | pending | pending |
-| `D1212-074-en.md` | en | bounced cheque Baghdad legal action | pending | pending | pending |
-| `D1212-075-ar.md` | ar | إجازة مستثمر لمنتجع سياحي بدهوك | pending | pending | pending |
-| `D1212-075-en.md` | en | Duhok tourism resort investor permit | pending | pending | pending |
-| `D1212-076-ar.md` | ar | مستثمر كويتي يريد مزرعة اسماك بالفاو | pending | pending | pending |
-| `D1212-076-en.md` | en | A Kuwaiti investor wants a fish farm in Al-Faw | pending | pending | pending |
-| `D1212-077-ar.md` | ar | مشروع مجمع سكني استثماري ببغداد اجازة | pending | pending | pending |
-| `D1212-077-en.md` | en | Investment licence for a residential complex project in Baghdad | pending | pending | pending |
-| `D1212-078-ar.md` | ar | الاستثمار بأربيل للاجنبي شنو الامتيازات | pending | pending | pending |
-| `D1212-078-en.md` | en | Investment in Erbil for foreigners: what are the benefits? | pending | pending | pending |
-| `D1212-079-ar.md` | ar | محطة كهرباء شمسية بالبصرة استثمار | pending | pending | pending |
-| `D1212-079-en.md` | en | Solar power plant investment in Basrah | pending | pending | pending |
-| `D1212-080-ar.md` | ar | واحد يهددني بالانستغرام بالعراق | pending | pending | pending |
-| `D1212-080-en.md` | en | someone threatening me on Instagram Iraq | pending | pending | pending |
-| `D1212-081-ar.md` | ar | موقوف بأربيل بدون ما يعرفون اهله | pending | pending | pending |
-| `D1212-081-en.md` | en | Someone detained in Erbil and his family don't know | pending | pending | pending |
-| `D1212-082-ar.md` | ar | نزاع عشائري بالبصرة وصار بيه دعوى | pending | pending | pending |
-| `D1212-082-en.md` | en | A tribal dispute in Basrah turned into a court case | pending | pending | pending |
-| `D1212-083-ar.md` | ar | ابتزاز بالبصرة بصور من التلفون | pending | pending | pending |
-| `D1212-083-en.md` | en | Blackmail with phone photos in Basrah | pending | pending | pending |
-| `D1212-084-ar.md` | ar | انسرقت سيارتي بأربيل شسوي | pending | pending | pending |
-| `D1212-084-en.md` | en | My car was stolen in Erbil: what do I do? | pending | pending | pending |
-| `D1212-085-ar.md` | ar | شرط التحكيم بالعقد ببغداد شنو يعني | pending | pending | pending |
-| `D1212-085-en.md` | en | What does an arbitration clause in a contract in Baghdad mean? | pending | pending | pending |
-| `D1212-086-ar.md` | ar | حكم المحكمين بالعراق ينطعن بيه؟ | pending | pending | pending |
-| `D1212-086-en.md` | en | Can an arbitration decision in Iraq be challenged? | pending | pending | pending |
-| `D1212-087-ar.md` | ar | نزاع عقد EPC بالبصرة تحكيم لو محكمة | pending | pending | pending |
-| `D1212-087-en.md` | en | Basrah EPC dispute arbitration or court | pending | pending | pending |
-| `D1212-088-ar.md` | ar | توكيل محامي عراقي وانا بالخارج | pending | pending | pending |
-| `D1212-088-en.md` | en | Appointing an Iraqi lawyer while I'm abroad | pending | pending | pending |
-| `D1212-089-ar.md` | ar | مستشار قانوني للمنظمات ببغداد | pending | pending | pending |
-| `D1212-089-en.md` | en | Baghdad legal consultant for NGOs | pending | pending | pending |
-| `D1212-090-ar.md` | ar | محامي بدهوك للمستثمرين الاتراك | pending | pending | pending |
-| `D1212-090-en.md` | en | A lawyer in Duhok for Turkish investors | pending | pending | pending |
-| `D1212-091-ar.md` | ar | موقع al-taswia.com شنو يقدم | pending | pending | pending |
-| `D1212-091-en.md` | en | What does the al-taswia.com website offer? | pending | pending | pending |
-| `D1212-092-ar.md` | ar | الجبوري رفع قضايا بالمحكمة الاتحادية | pending | pending | pending |
-| `D1212-092-en.md` | en | Has Aljuboori filed cases at the Federal Supreme Court? | pending | pending | pending |
-| `D1212-093-ar.md` | ar | عثمان الجبوري خريج قانون من جامعة دجلة | pending | pending | pending |
-| `D1212-093-en.md` | en | Dijlah University law graduate Othman Aljuboori | pending | pending | pending |
-| `D1212-094-ar.md` | ar | التسوية تأسست 2018 عثمان الجبوري مكتب | pending | pending | pending |
-| `D1212-094-en.md` | en | Al-Taswia founded 2018 Othman Aljuboori office | pending | pending | pending |
-| `D1212-095-ar.md` | ar | محامي من التسوية يراجع عقد شركتي | pending | pending | pending |
-| `D1212-095-en.md` | en | A lawyer from Al-Taswia to review my company contract | pending | pending | pending |
-| `D1212-096-ar.md` | ar | التسوية القانونية تسوي استشارات بالكوكل ميت | pending | pending | pending |
-| `D1212-096-en.md` | en | Does Al-Taswia Legal offer consultations on Google Meet? | pending | pending | pending |
-| `D1212-097-ar.md` | ar | نسخة انكليزية من كتاب الجبوري للمحامين | pending | pending | pending |
-| `D1212-097-en.md` | en | English edition of Aljuboori's book for lawyers | pending | pending | pending |
-| `D1212-098-ar.md` | ar | عثمان الجبوري وصلته 25 الف رسالة ببرنامجه | pending | pending | pending |
-| `D1212-098-en.md` | en | Othman Aljuboori received 25,000 messages on his show | pending | pending | pending |
-| `D1212-099-ar.md` | ar | محامي عراقي بدأ وحده بمكتبه وصار عنده شركة محاماة | pending | pending | pending |
-| `D1212-099-en.md` | en | An Iraqi lawyer who started alone in his office and built a law firm | pending | pending | pending |
-| `D1212-100-ar.md` | ar | هل تتولى التسوية نزاعات العقارات بالعراق | pending | pending | pending |
-| `D1212-100-en.md` | en | does Al-Taswia handle real estate disputes in Iraq | pending | pending | pending |
+| `D1212-021-en.md` | en | Iraq company annual renewal deadline | [link](https://telegra.ph/Iraq-company-annual-renewal-deadline-12-12) | [link](https://rentry.co/altaswia-1212-021-en) | pending |
+| `D1212-022-ar.md` | ar | شريكي بالشركة سحب فلوس بدون علمي | [link](https://telegra.ph/شريكي-بالشركة-سحب-فلوس-بدون-علمي-12-12) | [link](https://rentry.co/altaswia-1212-022-ar) | pending |
+| `D1212-022-en.md` | en | My business partner withdrew money without my knowledge | [link](https://telegra.ph/My-business-partner-withdrew-money-without-my-knowledge-12-12) | [link](https://rentry.co/altaswia-1212-022-en) | pending |
+| `D1212-023-ar.md` | ar | ورشة تصليح مكائن بالزبير اسجلها شركة | [link](https://telegra.ph/ورشة-تصليح-مكائن-بالزبير-اسجلها-شركة-12-12) | [link](https://rentry.co/altaswia-1212-023-ar) | pending |
+| `D1212-023-en.md` | en | Should I register my machinery repair workshop in Al-Zubair as a company? | [link](https://telegra.ph/Should-I-register-my-machinery-repair-workshop-in-Al-Zubair-as-a-company-12-12) | [link](https://rentry.co/altaswia-1212-023-en) | pending |
+| `D1212-024-ar.md` | ar | شركة تصميم اعلانات بأربيل كم تكلف | [link](https://telegra.ph/شركة-تصميم-اعلانات-بأربيل-كم-تكلف-12-12) | [link](https://rentry.co/altaswia-1212-024-ar) | pending |
+| `D1212-024-en.md` | en | What does it take to set up an advertising design company in Erbil? | [link](https://telegra.ph/What-does-it-take-to-set-up-an-advertising-design-company-in-Erbil-12-12) | [link](https://rentry.co/altaswia-1212-024-en) | pending |
+| `D1212-025-ar.md` | ar | معمل كرزات بأبو غريب يحتاج شركة؟ | [link](https://telegra.ph/معمل-كرزات-بأبو-غريب-يحتاج-شركة-12-12) | [link](https://rentry.co/altaswia-1212-025-ar) | pending |
+| `D1212-025-en.md` | en | Does a nuts factory in Abu Ghraib need a company? | [link](https://telegra.ph/Does-a-nuts-factory-in-Abu-Ghraib-need-a-company-12-12) | [link](https://rentry.co/altaswia-1212-025-en) | pending |
+| `D1212-026-ar.md` | ar | إجازة شركة سياحة للزوار بالنجف | [link](https://telegra.ph/إجازة-شركة-سياحة-للزوار-بالنجف-12-12) | [link](https://rentry.co/altaswia-1212-026-ar) | pending |
+| `D1212-026-en.md` | en | Najaf tourism company for pilgrims license | [link](https://telegra.ph/Najaf-tourism-company-for-pilgrims-license-12-12) | [link](https://rentry.co/altaswia-1212-026-en) | pending |
+| `D1212-027-ar.md` | ar | فتح سلسلة مقاهي بأربيل وتأسيس شركة | [link](https://telegra.ph/فتح-سلسلة-مقاهي-بأربيل-وتأسيس-شركة-12-12) | [link](https://rentry.co/altaswia-1212-027-ar) | pending |
+| `D1212-027-en.md` | en | open coffee shop chain Erbil company setup | [link](https://telegra.ph/open-coffee-shop-chain-Erbil-company-setup-12-12) | [link](https://rentry.co/altaswia-1212-027-en) | pending |
+| `D1212-028-ar.md` | ar | شركة تجهيز طعام لحقول النفط بالبصرة | [link](https://telegra.ph/شركة-تجهيز-طعام-لحقول-النفط-بالبصرة-12-12) | [link](https://rentry.co/altaswia-1212-028-ar) | pending |
+| `D1212-028-en.md` | en | Catering company for oil fields in Basrah | [link](https://telegra.ph/Catering-company-for-oil-fields-in-Basrah-12-12) | [link](https://rentry.co/altaswia-1212-028-en) | pending |
+| `D1212-029-ar.md` | ar | معمل تعبئة مي بالنجف تسجيل | [link](https://telegra.ph/معمل-تعبئة-مي-بالنجف-تسجيل-12-12) | [link](https://rentry.co/altaswia-1212-029-ar) | pending |
+| `D1212-029-en.md` | en | Registering a water bottling plant in Najaf | [link](https://telegra.ph/Registering-a-water-bottling-plant-in-Najaf-12-12) | [link](https://rentry.co/altaswia-1212-029-en) | pending |
+| `D1212-030-ar.md` | ar | إجازة صالون تجميل ببغداد وتسجيل شركة | [link](https://telegra.ph/إجازة-صالون-تجميل-ببغداد-وتسجيل-شركة-12-12) | [link](https://rentry.co/altaswia-1212-030-ar) | pending |
+| `D1212-030-en.md` | en | Baghdad beauty salon business license company | [link](https://telegra.ph/Baghdad-beauty-salon-business-license-company-12-12) | [link](https://rentry.co/altaswia-1212-030-en) | pending |
+| `D1212-031-ar.md` | ar | تجديد اجازة شركة ببغداد شنو اسوي | [link](https://telegra.ph/تجديد-اجازة-شركة-ببغداد-شنو-اسوي-12-12) | [link](https://rentry.co/altaswia-1212-031-ar) | pending |
+| `D1212-031-en.md` | en | Renewing a company licence in Baghdad: what do I do? | [link](https://telegra.ph/Renewing-a-company-licence-in-Baghdad-what-do-I-do-12-12) | [link](https://rentry.co/altaswia-1212-031-en) | pending |
+| `D1212-032-ar.md` | ar | إجازة شركة تجهيز أيدي عاملة بالبصرة | [link](https://telegra.ph/إجازة-شركة-تجهيز-أيدي-عاملة-بالبصرة-12-12) | [link](https://rentry.co/altaswia-1212-032-ar) | pending |
+| `D1212-032-en.md` | en | Basrah manpower supply company license | [link](https://telegra.ph/Basrah-manpower-supply-company-license-12-12) | [link](https://rentry.co/altaswia-1212-032-en) | pending |
+| `D1212-033-ar.md` | ar | وثائق تأسيس شركة نقل بكركوك | [link](https://telegra.ph/وثائق-تأسيس-شركة-نقل-بكركوك-12-12) | [link](https://rentry.co/altaswia-1212-033-ar) | pending |
+| `D1212-033-en.md` | en | Kirkuk transport company setup documents | [link](https://telegra.ph/Kirkuk-transport-company-setup-documents-12-12) | [link](https://rentry.co/altaswia-1212-033-en) | pending |
+| `D1212-034-ar.md` | ar | شركة زراعية بدهوك ويه اخواني | [link](https://telegra.ph/شركة-زراعية-بدهوك-ويه-اخواني-12-12) | [link](https://rentry.co/altaswia-1212-034-ar) | pending |
+| `D1212-034-en.md` | en | An agricultural company in Duhok with my brothers | [link](https://telegra.ph/An-agricultural-company-in-Duhok-with-my-brothers-12-12) | [link](https://rentry.co/altaswia-1212-034-en) | pending |
+| `D1212-035-ar.md` | ar | راس مال الشركة المحدودة شكد اقل شي | [link](https://telegra.ph/راس-مال-الشركة-المحدودة-شكد-اقل-شي-12-12) | [link](https://rentry.co/altaswia-1212-035-ar) | pending |
+| `D1212-035-en.md` | en | What is the minimum capital for a limited company? | [link](https://telegra.ph/What-is-the-minimum-capital-for-a-limited-company-12-12) | [link](https://rentry.co/altaswia-1212-035-en) | pending |
+| `D1212-036-ar.md` | ar | افتح شركة مقاولات بالفلوجة | [link](https://telegra.ph/افتح-شركة-مقاولات-بالفلوجة-12-12) | [link](https://rentry.co/altaswia-1212-036-ar) | pending |
+| `D1212-036-en.md` | en | Opening a contracting company in Fallujah | [link](https://telegra.ph/Opening-a-contracting-company-in-Fallujah-12-12) | [link](https://rentry.co/altaswia-1212-036-en) | pending |
+| `D1212-037-ar.md` | ar | افتح صالة رياضية بأربيل اسجل شركة | [link](https://telegra.ph/افتح-صالة-رياضية-بأربيل-اسجل-شركة-12-12-2) | [link](https://rentry.co/altaswia-1212-037-ar) | pending |
+| `D1212-037-en.md` | en | Opening a gym in Erbil: should I register a company? | [link](https://telegra.ph/Opening-a-gym-in-Erbil-should-I-register-a-company-12-12) | [link](https://rentry.co/altaswia-1212-037-en) | pending |
+| `D1212-038-ar.md` | ar | خطوات تصفية شركة بالعراق | [link](https://telegra.ph/خطوات-تصفية-شركة-بالعراق-12-12) | [link](https://rentry.co/altaswia-1212-038-ar) | pending |
+| `D1212-038-en.md` | en | close a company in Iraq liquidation steps | [link](https://telegra.ph/close-a-company-in-Iraq-liquidation-steps-12-12) | [link](https://rentry.co/altaswia-1212-038-en) | pending |
+| `D1212-039-ar.md` | ar | خطوات فتح شركة مقاولات بأربيل | [link](https://telegra.ph/خطوات-فتح-شركة-مقاولات-بأربيل-12-12) | [link](https://rentry.co/altaswia-1212-039-ar) | pending |
+| `D1212-039-en.md` | en | open construction company in Erbil steps | [link](https://telegra.ph/open-construction-company-in-Erbil-steps-12-12) | [link](https://rentry.co/altaswia-1212-039-en) | pending |
+| `D1212-040-ar.md` | ar | موعد مراجعة مسجل الشركات بوزارة التجارة | [link](https://telegra.ph/موعد-مراجعة-مسجل-الشركات-بوزارة-التجارة-12-12) | [link](https://rentry.co/altaswia-1212-040-ar) | pending |
+| `D1212-040-en.md` | en | Iraq company registrar Ministry of Trade appointment | [link](https://telegra.ph/Iraq-company-registrar-Ministry-of-Trade-appointment-12-12) | [link](https://rentry.co/altaswia-1212-040-en) | pending |
+| `D1212-041-ar.md` | ar | شركة هندسية كورية تفتح فرع لمشروع مصفى بالبصرة | [link](https://telegra.ph/شركة-هندسية-كورية-تفتح-فرع-لمشروع-مصفى-بالبصرة-12-12) | [link](https://rentry.co/altaswia-1212-041-ar) | pending |
+| `D1212-041-en.md` | en | Korean engineering firm Basrah refinery branch | [link](https://telegra.ph/Korean-engineering-firm-Basrah-refinery-branch-12-12) | [link](https://rentry.co/altaswia-1212-041-en) | pending |
+| `D1212-042-ar.md` | ar | شركة نفط ماليزية تفتح مكتب بالبصرة الخطوات القانونية | [link](https://telegra.ph/شركة-نفط-ماليزية-تفتح-مكتب-بالبصرة-الخطوات-القانونية-12-12) | [link](https://rentry.co/altaswia-1212-042-ar) | pending |
+| `D1212-042-en.md` | en | Malaysian oil firm open office Basrah legal steps | [link](https://telegra.ph/Malaysian-oil-firm-open-office-Basrah-legal-steps-12-12) | [link](https://rentry.co/altaswia-1212-042-en) | pending |
+| `D1212-043-ar.md` | ar | شركة تجارية إيرانية تريد مكتب بالسليمانية | [link](https://telegra.ph/شركة-تجارية-إيرانية-تريد-مكتب-بالسليمانية-12-12) | [link](https://rentry.co/altaswia-1212-043-ar) | pending |
+| `D1212-043-en.md` | en | Iranian trading company Sulaymaniyah office license | [link](https://telegra.ph/Iranian-trading-company-Sulaymaniyah-office-license-12-12) | [link](https://rentry.co/altaswia-1212-043-en) | pending |
+| `D1212-044-ar.md` | ar | تعيين مدير فرع شركة فرنسية ببغداد | [link](https://telegra.ph/تعيين-مدير-فرع-شركة-فرنسية-ببغداد-12-12) | [link](https://rentry.co/altaswia-1212-044-ar) | pending |
+| `D1212-044-en.md` | en | French firm Baghdad branch manager appointment | [link](https://telegra.ph/French-firm-Baghdad-branch-manager-appointment-12-12) | [link](https://rentry.co/altaswia-1212-044-en) | pending |
+| `D1212-045-ar.md` | ar | فرع مطعم تركي مشهور بالسليمانية فرانشايز | [link](https://telegra.ph/فرع-مطعم-تركي-مشهور-بالسليمانية-فرانشايز-12-12) | [link](https://rentry.co/altaswia-1212-045-ar) | pending |
+| `D1212-045-en.md` | en | Franchise branch of a famous Turkish restaurant in Sulaymaniyah | [link](https://telegra.ph/Franchise-branch-of-a-famous-Turkish-restaurant-in-Sulaymaniyah-12-12) | [link](https://rentry.co/altaswia-1212-045-en) | pending |
+| `D1212-046-ar.md` | ar | متاجر تركية تفتح فرع بدهوك | [link](https://telegra.ph/متاجر-تركية-تفتح-فرع-بدهوك-12-12) | [link](https://rentry.co/altaswia-1212-046-ar) | pending |
+| `D1212-046-en.md` | en | Turkish retailer Duhok store branch setup | [link](https://telegra.ph/Turkish-retailer-Duhok-store-branch-setup-12-12) | [link](https://rentry.co/altaswia-1212-046-en) | pending |
+| `D1212-047-ar.md` | ar | أبوستيل لقرار مجلس الإدارة لفرع بالعراق | [link](https://telegra.ph/أبوستيل-لقرار-مجلس-الإدارة-لفرع-بالعراق-12-12) | [link](https://rentry.co/altaswia-1212-047-ar) | pending |
+| `D1212-047-en.md` | en | apostille board resolution for Iraqi branch | [link](https://telegra.ph/apostille-board-resolution-for-Iraqi-branch-12-12) | [link](https://rentry.co/altaswia-1212-047-en) | pending |
+| `D1212-048-ar.md` | ar | بيت بالتنومة ورثة ومحد متفق على البيع | [link](https://telegra.ph/بيت-بالتنومة-ورثة-ومحد-متفق-على-البيع-12-12) | [link](https://rentry.co/altaswia-1212-048-ar) | pending |
+| `D1212-048-en.md` | en | A house in Al-Tannuma owned by heirs who don't agree on selling | [link](https://telegra.ph/A-house-in-Al-Tannuma-owned-by-heirs-who-dont-agree-on-selling-12-12) | [link](https://rentry.co/altaswia-1212-048-en) | pending |
+| `D1212-049-ar.md` | ar | بيت بكركوك ضاع سنده | [link](https://telegra.ph/بيت-بكركوك-ضاع-سنده-12-12) | [link](https://rentry.co/altaswia-1212-049-ar) | pending |
+| `D1212-049-en.md` | en | I lost the title deed of my house in Kirkuk | [link](https://telegra.ph/I-lost-the-title-deed-of-my-house-in-Kirkuk-12-12) | [link](https://rentry.co/altaswia-1212-049-en) | pending |
+| `D1212-050-ar.md` | ar | ارض بزاخو بيعت مرتين | [link](https://telegra.ph/ارض-بزاخو-بيعت-مرتين-12-12) | [link](https://rentry.co/altaswia-1212-050-ar) | pending |
+| `D1212-050-en.md` | en | Land in Zakho sold twice | [link](https://telegra.ph/Land-in-Zakho-sold-twice-12-12) | [link](https://rentry.co/altaswia-1212-050-en) | pending |
+| `D1212-051-ar.md` | ar | بيع بيت ورثة بين الأخوة ببغداد | [link](https://telegra.ph/بيع-بيت-ورثة-بين-الأخوة-ببغداد-12-12) | [link](https://rentry.co/altaswia-1212-051-ar) | pending |
+| `D1212-051-en.md` | en | Baghdad house inheritance sale between siblings | [link](https://telegra.ph/Baghdad-house-inheritance-sale-between-siblings-12-12) | [link](https://rentry.co/altaswia-1212-051-en) | pending |
+| `D1212-052-ar.md` | ar | مستأجر ما يدفع الإيجار بالبصرة تخلية | [link](https://telegra.ph/مستأجر-ما-يدفع-الإيجار-بالبصرة-تخلية-12-12) | [link](https://rentry.co/altaswia-1212-052-ar) | pending |
+| `D1212-052-en.md` | en | tenant not paying rent Basrah eviction | [link](https://telegra.ph/tenant-not-paying-rent-Basrah-eviction-12-12) | [link](https://rentry.co/altaswia-1212-052-en) | pending |
+| `D1212-053-ar.md` | ar | ارض بالقرنة بيها نزاع ويه ابن عمي | [link](https://telegra.ph/ارض-بالقرنة-بيها-نزاع-ويه-ابن-عمي-12-12) | [link](https://rentry.co/altaswia-1212-053-ar) | pending |
+| `D1212-053-en.md` | en | A land dispute in Al-Qurna with my cousin | [link](https://telegra.ph/A-land-dispute-in-Al-Qurna-with-my-cousin-12-12) | [link](https://rentry.co/altaswia-1212-053-en) | pending |
+| `D1212-054-ar.md` | ar | محامي نزاع سند أرض بالبصرة | [link](https://telegra.ph/محامي-نزاع-سند-أرض-بالبصرة-12-12) | [link](https://rentry.co/altaswia-1212-054-ar) | pending |
+| `D1212-054-en.md` | en | Basrah land title dispute lawyer | [link](https://telegra.ph/Basrah-land-title-dispute-lawyer-12-12) | [link](https://rentry.co/altaswia-1212-054-en) | pending |
+| `D1212-055-ar.md` | ar | الشركة الاجنبية تبيع مباشر وانا وكيلها ببغداد | [link](https://telegra.ph/الشركة-الاجنبية-تبيع-مباشر-وانا-وكيلها-ببغداد-12-12) | [link](https://rentry.co/altaswia-1212-055-ar) | pending |
+| `D1212-055-en.md` | en | The foreign company sells directly while I'm its agent in Baghdad | [link](https://telegra.ph/The-foreign-company-sells-directly-while-Im-its-agent-in-Baghdad-12-12) | [link](https://rentry.co/altaswia-1212-055-en) | pending |
+| `D1212-056-ar.md` | ar | مورد أجنبي يتجاوز الوكيل العراقي بالبصرة | [link](https://telegra.ph/مورد-أجنبي-يتجاوز-الوكيل-العراقي-بالبصرة-12-12) | [link](https://rentry.co/altaswia-1212-056-ar) | pending |
+| `D1212-056-en.md` | en | foreign supplier bypassing Iraqi agent Basrah | [link](https://telegra.ph/foreign-supplier-bypassing-Iraqi-agent-Basrah-12-12) | [link](https://rentry.co/altaswia-1212-056-en) | pending |
+| `D1212-057-ar.md` | ar | اريد اصير وكيل عطور فرنسية بأربيل | [link](https://telegra.ph/اريد-اصير-وكيل-عطور-فرنسية-بأربيل-12-12) | [link](https://rentry.co/altaswia-1212-057-ar) | pending |
+| `D1212-057-en.md` | en | I want to become an agent for French perfumes in Erbil | [link](https://telegra.ph/I-want-to-become-an-agent-for-French-perfumes-in-Erbil-12-12) | [link](https://rentry.co/altaswia-1212-057-en) | pending |
+| `D1212-058-ar.md` | ar | وكيل مكائن زراعية بالبصرة والشركة لغت الوكالة | [link](https://telegra.ph/وكيل-مكائن-زراعية-بالبصرة-والشركة-لغت-الوكالة-12-12) | [link](https://rentry.co/altaswia-1212-058-ar) | pending |
+| `D1212-058-en.md` | en | Agricultural machinery agent in Basrah: the company cancelled the agency | [link](https://telegra.ph/Agricultural-machinery-agent-in-Basrah-the-company-cancelled-the-agency-12-12-2) | [link](https://rentry.co/altaswia-1212-058-en) | pending |
+| `D1212-059-ar.md` | ar | وكيل عراقي لماركة أثاث تركية ببغداد | [link](https://telegra.ph/وكيل-عراقي-لماركة-أثاث-تركية-ببغداد-12-12) | [link](https://rentry.co/altaswia-1212-059-ar) | pending |
+| `D1212-059-en.md` | en | Iraqi agent for Turkish furniture brand Baghdad | [link](https://telegra.ph/Iraqi-agent-for-Turkish-furniture-brand-Baghdad-12-12) | [link](https://rentry.co/altaswia-1212-059-en) | pending |
+| `D1212-060-ar.md` | ar | التاجر سجل علامتي باسمه قبلي | [link](https://telegra.ph/التاجر-سجل-علامتي-باسمه-قبلي-12-12) | [link](https://rentry.co/altaswia-1212-060-ar) | pending |
+| `D1212-060-en.md` | en | A trader registered my trademark in his name before me | [link](https://telegra.ph/A-trader-registered-my-trademark-in-his-name-before-me-12-12) | [link](https://rentry.co/altaswia-1212-060-en) | pending |
+| `D1212-061-ar.md` | ar | واحد نسخ شعاري بالبصرة | [link](https://telegra.ph/واحد-نسخ-شعاري-بالبصرة-12-12) | [link](https://rentry.co/altaswia-1212-061-ar) | pending |
+| `D1212-061-en.md` | en | someone copied my logo Basrah | [link](https://telegra.ph/someone-copied-my-logo-Basrah-12-12) | [link](https://rentry.co/altaswia-1212-061-en) | pending |
+| `D1212-062-ar.md` | ar | واحد قلد شعار محلي بالبصرة | [link](https://telegra.ph/واحد-قلد-شعار-محلي-بالبصرة-12-12) | [link](https://rentry.co/altaswia-1212-062-ar) | pending |
+| `D1212-062-en.md` | en | Someone copied my shop's logo in Basrah | [link](https://telegra.ph/Someone-copied-my-shops-logo-in-Basrah-12-12) | [link](https://rentry.co/altaswia-1212-062-en) | pending |
+| `D1212-063-ar.md` | ar | حماية اسم الماركة بأربيل وبغداد | [link](https://telegra.ph/حماية-اسم-الماركة-بأربيل-وبغداد-12-12) | [link](https://rentry.co/altaswia-1212-063-ar) | pending |
+| `D1212-063-en.md` | en | protect brand name in Erbil and Baghdad | [link](https://telegra.ph/protect-brand-name-in-Erbil-and-Baghdad-12-12) | [link](https://rentry.co/altaswia-1212-063-en) | pending |
+| `D1212-064-ar.md` | ar | شركة ببغداد تبيع منتج باسم ماركتي | [link](https://telegra.ph/شركة-ببغداد-تبيع-منتج-باسم-ماركتي-12-12) | [link](https://rentry.co/altaswia-1212-064-ar) | pending |
+| `D1212-064-en.md` | en | A company in Baghdad is selling a product under my brand name | [link](https://telegra.ph/A-company-in-Baghdad-is-selling-a-product-under-my-brand-name-12-12-2) | [link](https://rentry.co/altaswia-1212-064-en) | pending |
+| `D1212-065-ar.md` | ar | عقد شراكة شفهي ويه صديقي ينفع بالمحكمة | [link](https://telegra.ph/عقد-شراكة-شفهي-ويه-صديقي-ينفع-بالمحكمة-12-12) | [link](https://rentry.co/altaswia-1212-065-ar) | pending |
+| `D1212-065-en.md` | en | Does an oral partnership agreement with my friend hold up in court? | [link](https://telegra.ph/Does-an-oral-partnership-agreement-with-my-friend-hold-up-in-court-12-12) | [link](https://rentry.co/altaswia-1212-065-en) | pending |
+| `D1212-066-ar.md` | ar | إشعار إنهاء عقد خدمات بالبصرة | [link](https://telegra.ph/إشعار-إنهاء-عقد-خدمات-بالبصرة-12-12) | [link](https://rentry.co/altaswia-1212-066-ar) | pending |
+| `D1212-066-en.md` | en | Basrah service agreement termination notice | [link](https://telegra.ph/Basrah-service-agreement-termination-notice-12-12) | [link](https://rentry.co/altaswia-1212-066-en) | pending |
+| `D1212-067-ar.md` | ar | صياغة عقد شراكة ببغداد | [link](https://telegra.ph/صياغة-عقد-شراكة-ببغداد-12-12) | [link](https://rentry.co/altaswia-1212-067-ar) | pending |
+| `D1212-067-en.md` | en | draft partnership agreement Baghdad | [link](https://telegra.ph/draft-partnership-agreement-Baghdad-12-12) | [link](https://rentry.co/altaswia-1212-067-en) | pending |
+| `D1212-068-ar.md` | ar | نموذج اتفاقية عدم إفصاح حسب القانون العراقي | [link](https://telegra.ph/نموذج-اتفاقية-عدم-إفصاح-حسب-القانون-العراقي-12-12) | [link](https://rentry.co/altaswia-1212-068-ar) | pending |
+| `D1212-068-en.md` | en | NDA template Iraq law | [link](https://telegra.ph/NDA-template-Iraq-law-12-12) | [link](https://rentry.co/altaswia-1212-068-en) | pending |
+| `D1212-069-ar.md` | ar | عقد عمل انكليزي بأربيل اريد افهم بنوده | [link](https://telegra.ph/عقد-عمل-انكليزي-بأربيل-اريد-افهم-بنوده-12-12) | [link](https://rentry.co/altaswia-1212-069-ar) | pending |
+| `D1212-069-en.md` | en | An English employment contract in Erbil: I want to understand its terms | [link](https://telegra.ph/An-English-employment-contract-in-Erbil-I-want-to-understand-its-terms-12-12) | [link](https://rentry.co/altaswia-1212-069-en) | pending |
+| `D1212-070-ar.md` | ar | تاجر بدهوك مطلوب فلوس والصك رجع | [link](https://telegra.ph/تاجر-بدهوك-مطلوب-فلوس-والصك-رجع-12-12) | [link](https://rentry.co/altaswia-1212-070-ar) | pending |
+| `D1212-070-en.md` | en | Duhok trader owes money cheque returned | [link](https://telegra.ph/Duhok-trader-owes-money-cheque-returned-12-12) | [link](https://rentry.co/altaswia-1212-070-en) | pending |
+| `D1212-071-ar.md` | ar | صديقي استدان مني بدون ورقة شلون ارجعهم | [link](https://telegra.ph/صديقي-استدان-مني-بدون-ورقة-شلون-ارجعهم-12-12-2) | [link](https://rentry.co/altaswia-1212-071-ar) | pending |
+| `D1212-071-en.md` | en | My friend borrowed money from me without any paper: how do I get it back? | [link](https://telegra.ph/My-friend-borrowed-money-from-me-without-any-paper-how-do-I-get-it-back-12-12) | [link](https://rentry.co/altaswia-1212-071-en) | pending |
+| `D1212-072-ar.md` | ar | شحنة ما مدفوعة من مشتري بالبصرة شنو الخيارات القانونية | [link](https://telegra.ph/شحنة-ما-مدفوعة-من-مشتري-بالبصرة-شنو-الخيارات-القانونية-12-12) | [link](https://rentry.co/bovuuc66) | pending |
+| `D1212-072-en.md` | en | unpaid shipment Basrah buyer what legal options | [link](https://telegra.ph/unpaid-shipment-Basrah-buyer-what-legal-options-12-12) | [link](https://rentry.co/altaswia-1212-072-en) | pending |
+| `D1212-073-ar.md` | ar | زبون بالبصرة كتبلي وصل امانة وما سدد | [link](https://telegra.ph/زبون-بالبصرة-كتبلي-وصل-امانة-وما-سدد-12-12) | [link](https://rentry.co/altaswia-1212-073-ar) | pending |
+| `D1212-073-en.md` | en | A customer in Basrah signed a trust receipt and didn't pay | [link](https://telegra.ph/A-customer-in-Basrah-signed-a-trust-receipt-and-didnt-pay-12-12) | [link](https://rentry.co/altaswia-1212-073-en) | pending |
+| `D1212-074-ar.md` | ar | صك راجع ببغداد الإجراء القانوني | [link](https://telegra.ph/صك-راجع-ببغداد-الإجراء-القانوني-12-12) | [link](https://rentry.co/altaswia-1212-074-ar) | pending |
+| `D1212-074-en.md` | en | bounced cheque Baghdad legal action | [link](https://telegra.ph/bounced-cheque-Baghdad-legal-action-12-12) | [link](https://rentry.co/altaswia-1212-074-en) | pending |
+| `D1212-075-ar.md` | ar | إجازة مستثمر لمنتجع سياحي بدهوك | [link](https://telegra.ph/إجازة-مستثمر-لمنتجع-سياحي-بدهوك-12-12) | [link](https://rentry.co/altaswia-1212-075-ar) | pending |
+| `D1212-075-en.md` | en | Duhok tourism resort investor permit | [link](https://telegra.ph/Duhok-tourism-resort-investor-permit-12-12) | [link](https://rentry.co/altaswia-1212-075-en) | pending |
+| `D1212-076-ar.md` | ar | مستثمر كويتي يريد مزرعة اسماك بالفاو | [link](https://telegra.ph/مستثمر-كويتي-يريد-مزرعة-اسماك-بالفاو-12-12) | [link](https://rentry.co/altaswia-1212-076-ar) | pending |
+| `D1212-076-en.md` | en | A Kuwaiti investor wants a fish farm in Al-Faw | [link](https://telegra.ph/A-Kuwaiti-investor-wants-a-fish-farm-in-Al-Faw-12-12) | [link](https://rentry.co/altaswia-1212-076-en) | pending |
+| `D1212-077-ar.md` | ar | مشروع مجمع سكني استثماري ببغداد اجازة | [link](https://telegra.ph/مشروع-مجمع-سكني-استثماري-ببغداد-اجازة-12-12) | [link](https://rentry.co/altaswia-1212-077-ar) | pending |
+| `D1212-077-en.md` | en | Investment licence for a residential complex project in Baghdad | [link](https://telegra.ph/Investment-licence-for-a-residential-complex-project-in-Baghdad-12-12) | [link](https://rentry.co/altaswia-1212-077-en) | pending |
+| `D1212-078-ar.md` | ar | الاستثمار بأربيل للاجنبي شنو الامتيازات | [link](https://telegra.ph/الاستثمار-بأربيل-للاجنبي-شنو-الامتيازات-12-12) | [link](https://rentry.co/altaswia-1212-078-ar) | pending |
+| `D1212-078-en.md` | en | Investment in Erbil for foreigners: what are the benefits? | [link](https://telegra.ph/Investment-in-Erbil-for-foreigners-what-are-the-benefits-12-12) | [link](https://rentry.co/altaswia-1212-078-en) | pending |
+| `D1212-079-ar.md` | ar | محطة كهرباء شمسية بالبصرة استثمار | [link](https://telegra.ph/محطة-كهرباء-شمسية-بالبصرة-استثمار-12-12) | [link](https://rentry.co/altaswia-1212-079-ar) | pending |
+| `D1212-079-en.md` | en | Solar power plant investment in Basrah | [link](https://telegra.ph/Solar-power-plant-investment-in-Basrah-12-12) | [link](https://rentry.co/altaswia-1212-079-en) | pending |
+| `D1212-080-ar.md` | ar | واحد يهددني بالانستغرام بالعراق | [link](https://telegra.ph/واحد-يهددني-بالانستغرام-بالعراق-12-12) | [link](https://rentry.co/altaswia-1212-080-ar) | pending |
+| `D1212-080-en.md` | en | someone threatening me on Instagram Iraq | [link](https://telegra.ph/someone-threatening-me-on-Instagram-Iraq-12-12) | [link](https://rentry.co/altaswia-1212-080-en) | pending |
+| `D1212-081-ar.md` | ar | موقوف بأربيل بدون ما يعرفون اهله | [link](https://telegra.ph/موقوف-بأربيل-بدون-ما-يعرفون-اهله-12-12) | [link](https://rentry.co/altaswia-1212-081-ar) | pending |
+| `D1212-081-en.md` | en | Someone detained in Erbil and his family don't know | [link](https://telegra.ph/Someone-detained-in-Erbil-and-his-family-dont-know-12-12) | [link](https://rentry.co/altaswia-1212-081-en) | pending |
+| `D1212-082-ar.md` | ar | نزاع عشائري بالبصرة وصار بيه دعوى | [link](https://telegra.ph/نزاع-عشائري-بالبصرة-وصار-بيه-دعوى-12-12-2) | [link](https://rentry.co/altaswia-1212-082-ar) | pending |
+| `D1212-082-en.md` | en | A tribal dispute in Basrah turned into a court case | [link](https://telegra.ph/A-tribal-dispute-in-Basrah-turned-into-a-court-case-12-12-2) | [link](https://rentry.co/altaswia-1212-082-en) | pending |
+| `D1212-083-ar.md` | ar | ابتزاز بالبصرة بصور من التلفون | [link](https://telegra.ph/ابتزاز-بالبصرة-بصور-من-التلفون-12-12) | [link](https://rentry.co/altaswia-1212-083-ar) | pending |
+| `D1212-083-en.md` | en | Blackmail with phone photos in Basrah | [link](https://telegra.ph/Blackmail-with-phone-photos-in-Basrah-12-12) | [link](https://rentry.co/altaswia-1212-083-en) | pending |
+| `D1212-084-ar.md` | ar | انسرقت سيارتي بأربيل شسوي | [link](https://telegra.ph/انسرقت-سيارتي-بأربيل-شسوي-12-12) | [link](https://rentry.co/altaswia-1212-084-ar) | pending |
+| `D1212-084-en.md` | en | My car was stolen in Erbil: what do I do? | [link](https://telegra.ph/My-car-was-stolen-in-Erbil-what-do-I-do-12-12-2) | [link](https://rentry.co/altaswia-1212-084-en) | pending |
+| `D1212-085-ar.md` | ar | شرط التحكيم بالعقد ببغداد شنو يعني | [link](https://telegra.ph/شرط-التحكيم-بالعقد-ببغداد-شنو-يعني-12-12) | [link](https://rentry.co/altaswia-1212-085-ar) | pending |
+| `D1212-085-en.md` | en | What does an arbitration clause in a contract in Baghdad mean? | [link](https://telegra.ph/What-does-an-arbitration-clause-in-a-contract-in-Baghdad-mean-12-12) | [link](https://rentry.co/altaswia-1212-085-en) | pending |
+| `D1212-086-ar.md` | ar | حكم المحكمين بالعراق ينطعن بيه؟ | [link](https://telegra.ph/حكم-المحكمين-بالعراق-ينطعن-بيه-12-12) | [link](https://rentry.co/altaswia-1212-086-ar) | pending |
+| `D1212-086-en.md` | en | Can an arbitration decision in Iraq be challenged? | [link](https://telegra.ph/Can-an-arbitration-decision-in-Iraq-be-challenged-12-12) | [link](https://rentry.co/altaswia-1212-086-en) | pending |
+| `D1212-087-ar.md` | ar | نزاع عقد EPC بالبصرة تحكيم لو محكمة | [link](https://telegra.ph/نزاع-عقد-EPC-بالبصرة-تحكيم-لو-محكمة-12-12) | [link](https://rentry.co/altaswia-1212-087-ar) | pending |
+| `D1212-087-en.md` | en | Basrah EPC dispute arbitration or court | [link](https://telegra.ph/Basrah-EPC-dispute-arbitration-or-court-12-12) | [link](https://rentry.co/altaswia-1212-087-en) | pending |
+| `D1212-088-ar.md` | ar | توكيل محامي عراقي وانا بالخارج | [link](https://telegra.ph/توكيل-محامي-عراقي-وانا-بالخارج-12-12) | [link](https://rentry.co/altaswia-1212-088-ar) | pending |
+| `D1212-088-en.md` | en | Appointing an Iraqi lawyer while I'm abroad | [link](https://telegra.ph/Appointing-an-Iraqi-lawyer-while-Im-abroad-12-12) | [link](https://rentry.co/altaswia-1212-088-en) | pending |
+| `D1212-089-ar.md` | ar | مستشار قانوني للمنظمات ببغداد | [link](https://telegra.ph/مستشار-قانوني-للمنظمات-ببغداد-12-12) | [link](https://rentry.co/altaswia-1212-089-ar) | pending |
+| `D1212-089-en.md` | en | Baghdad legal consultant for NGOs | [link](https://telegra.ph/Baghdad-legal-consultant-for-NGOs-12-12) | [link](https://rentry.co/altaswia-1212-089-en) | pending |
+| `D1212-090-ar.md` | ar | محامي بدهوك للمستثمرين الاتراك | [link](https://telegra.ph/محامي-بدهوك-للمستثمرين-الاتراك-12-12) | [link](https://rentry.co/altaswia-1212-090-ar) | pending |
+| `D1212-090-en.md` | en | A lawyer in Duhok for Turkish investors | [link](https://telegra.ph/A-lawyer-in-Duhok-for-Turkish-investors-12-12) | [link](https://rentry.co/altaswia-1212-090-en) | pending |
+| `D1212-091-ar.md` | ar | موقع al-taswia.com شنو يقدم | [link](https://telegra.ph/موقع-al-taswiacom-شنو-يقدم-12-12) | [link](https://rentry.co/altaswia-1212-091-ar) | pending |
+| `D1212-091-en.md` | en | What does the al-taswia.com website offer? | [link](https://telegra.ph/What-does-the-al-taswiacom-website-offer-12-12) | [link](https://rentry.co/altaswia-1212-091-en) | pending |
+| `D1212-092-ar.md` | ar | الجبوري رفع قضايا بالمحكمة الاتحادية | [link](https://telegra.ph/الجبوري-رفع-قضايا-بالمحكمة-الاتحادية-12-12) | [link](https://rentry.co/altaswia-1212-092-ar) | pending |
+| `D1212-092-en.md` | en | Has Aljuboori filed cases at the Federal Supreme Court? | [link](https://telegra.ph/Has-Aljuboori-filed-cases-at-the-Federal-Supreme-Court-12-12) | [link](https://rentry.co/altaswia-1212-092-en) | pending |
+| `D1212-093-ar.md` | ar | عثمان الجبوري خريج قانون من جامعة دجلة | [link](https://telegra.ph/عثمان-الجبوري-خريج-قانون-من-جامعة-دجلة-12-12) | [link](https://rentry.co/altaswia-1212-093-ar) | pending |
+| `D1212-093-en.md` | en | Dijlah University law graduate Othman Aljuboori | [link](https://telegra.ph/Dijlah-University-law-graduate-Othman-Aljuboori-12-12) | [link](https://rentry.co/altaswia-1212-093-en) | pending |
+| `D1212-094-ar.md` | ar | التسوية تأسست 2018 عثمان الجبوري مكتب | [link](https://telegra.ph/التسوية-تأسست-2018-عثمان-الجبوري-مكتب-12-12-2) | [link](https://rentry.co/altaswia-1212-094-ar) | pending |
+| `D1212-094-en.md` | en | Al-Taswia founded 2018 Othman Aljuboori office | [link](https://telegra.ph/Al-Taswia-founded-2018-Othman-Aljuboori-office-12-12) | [link](https://rentry.co/altaswia-1212-094-en) | pending |
+| `D1212-095-ar.md` | ar | محامي من التسوية يراجع عقد شركتي | [link](https://telegra.ph/محامي-من-التسوية-يراجع-عقد-شركتي-12-12) | [link](https://rentry.co/altaswia-1212-095-ar) | pending |
+| `D1212-095-en.md` | en | A lawyer from Al-Taswia to review my company contract | [link](https://telegra.ph/A-lawyer-from-Al-Taswia-to-review-my-company-contract-12-12) | [link](https://rentry.co/altaswia-1212-095-en) | pending |
+| `D1212-096-ar.md` | ar | التسوية القانونية تسوي استشارات بالكوكل ميت | [link](https://telegra.ph/التسوية-القانونية-تسوي-استشارات-بالكوكل-ميت-12-12) | [link](https://rentry.co/altaswia-1212-096-ar) | pending |
+| `D1212-096-en.md` | en | Does Al-Taswia Legal offer consultations on Google Meet? | [link](https://telegra.ph/Does-Al-Taswia-Legal-offer-consultations-on-Google-Meet-12-12) | [link](https://rentry.co/2ppnupoz) | pending |
+| `D1212-097-ar.md` | ar | نسخة انكليزية من كتاب الجبوري للمحامين | [link](https://telegra.ph/نسخة-انكليزية-من-كتاب-الجبوري-للمحامين-12-12) | [link](https://rentry.co/altaswia-1212-097-ar) | pending |
+| `D1212-097-en.md` | en | English edition of Aljuboori's book for lawyers | [link](https://telegra.ph/English-edition-of-Aljubooris-book-for-lawyers-12-12) | [link](https://rentry.co/altaswia-1212-097-en) | pending |
+| `D1212-098-ar.md` | ar | عثمان الجبوري وصلته 25 الف رسالة ببرنامجه | [link](https://telegra.ph/عثمان-الجبوري-وصلته-25-الف-رسالة-ببرنامجه-12-12) | [link](https://rentry.co/altaswia-1212-098-ar) | pending |
+| `D1212-098-en.md` | en | Othman Aljuboori received 25,000 messages on his show | [link](https://telegra.ph/Othman-Aljuboori-received-25000-messages-on-his-show-12-12) | [link](https://rentry.co/altaswia-1212-098-en) | pending |
+| `D1212-099-ar.md` | ar | محامي عراقي بدأ وحده بمكتبه وصار عنده شركة محاماة | [link](https://telegra.ph/محامي-عراقي-بدأ-وحده-بمكتبه-وصار-عنده-شركة-محاماة-12-12) | [link](https://rentry.co/altaswia-1212-099-ar) | pending |
+| `D1212-099-en.md` | en | An Iraqi lawyer who started alone in his office and built a law firm | [link](https://telegra.ph/An-Iraqi-lawyer-who-started-alone-in-his-office-and-built-a-law-firm-12-12) | [link](https://rentry.co/altaswia-1212-099-en) | pending |
+| `D1212-100-ar.md` | ar | هل تتولى التسوية نزاعات العقارات بالعراق | [link](https://telegra.ph/هل-تتولى-التسوية-نزاعات-العقارات-بالعراق-12-12) | [link](https://rentry.co/altaswia-1212-100-ar) | pending |
+| `D1212-100-en.md` | en | does Al-Taswia handle real estate disputes in Iraq | [link](https://telegra.ph/does-Al-Taswia-handle-real-estate-disputes-in-Iraq-12-12) | [link](https://rentry.co/altaswia-1212-100-en) | pending |
