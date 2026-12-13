@@ -52,102 +52,102 @@ Published on telegra.ph and rentry.co on 13 December 2026 (Asia/Baghdad); paste.
 | `D1213-021-ar.md` | ar | شركة استيراد أجهزة طبية ببغداد شنو الإجازة | [link](https://telegra.ph/شركة-استيراد-أجهزة-طبية-ببغداد-شنو-الإجازة-12-13) | [link](https://rentry.co/altaswia-1213-021-ar) | pending |
 | `D1213-021-en.md` | en | medical equipment import company Baghdad license | [link](https://telegra.ph/medical-equipment-import-company-Baghdad-license-12-13) | [link](https://rentry.co/altaswia-1213-021-en) | pending |
 | `D1213-022-ar.md` | ar | أسس شركة إطعام لكامبات النفط بالبصرة | [link](https://telegra.ph/أسس-شركة-إطعام-لكامبات-النفط-بالبصرة-12-13) | [link](https://rentry.co/altaswia-1213-022-ar) | pending |
-| `D1213-022-en.md` | en | set up catering firm for Basrah oil camps | pending | [link](https://rentry.co/altaswia-1213-022-en) | pending |
-| `D1213-023-ar.md` | ar | تأسيس شركة محدودة لوكالة تسويق بالسليمانية | pending | [link](https://rentry.co/altaswia-1213-023-ar) | pending |
-| `D1213-023-en.md` | en | Sulaymaniyah marketing agency LLC setup | pending | [link](https://rentry.co/altaswia-1213-023-en) | pending |
-| `D1213-024-ar.md` | ar | محطة وقود اهلية بكركوك تحتاج شركة | pending | [link](https://rentry.co/altaswia-1213-024-ar) | pending |
-| `D1213-024-en.md` | en | A private fuel station in Kirkuk: does it need a company? | pending | [link](https://rentry.co/altaswia-1213-024-en) | pending |
-| `D1213-025-ar.md` | ar | شركة استيراد مواد غذائية بدهوك من تركيا | pending | [link](https://rentry.co/altaswia-1213-025-ar) | pending |
-| `D1213-025-en.md` | en | A food import company in Duhok bringing goods from Turkey | pending | [link](https://rentry.co/altaswia-1213-025-en) | pending |
-| `D1213-026-ar.md` | ar | معرض اثاث بالحارثية اسجله شركة لو بس اجازة | pending | [link](https://rentry.co/altaswia-1213-026-ar) | pending |
-| `D1213-026-en.md` | en | A furniture showroom in Al-Harithiya: register a company or just a licence? | pending | [link](https://rentry.co/altaswia-1213-026-en) | pending |
-| `D1213-027-ar.md` | ar | أوراق تسجيل مطبعة شركة بأربيل | pending | [link](https://rentry.co/altaswia-1213-027-ar) | pending |
-| `D1213-027-en.md` | en | Erbil printing house company paperwork | pending | [link](https://rentry.co/altaswia-1213-027-en) | pending |
-| `D1213-028-ar.md` | ar | تصفية شركة متوقفة من سنين | pending | [link](https://rentry.co/altaswia-1213-028-ar) | pending |
-| `D1213-028-en.md` | en | Liquidating a company that has been idle for years | pending | [link](https://rentry.co/altaswia-1213-028-en) | pending |
-| `D1213-029-ar.md` | ar | مطبعة بشارع المتنبي اسجلها شركة | pending | [link](https://rentry.co/altaswia-1213-029-ar) | pending |
-| `D1213-029-en.md` | en | Registering a printing press on Al-Mutanabbi Street as a company | pending | [link](https://rentry.co/altaswia-1213-029-en) | pending |
-| `D1213-030-ar.md` | ar | شركة اعادة تدوير بلاستك بالموصل | pending | [link](https://rentry.co/altaswia-1213-030-ar) | pending |
-| `D1213-030-en.md` | en | A plastic recycling company in Mosul | pending | [link](https://rentry.co/altaswia-1213-030-en) | pending |
-| `D1213-031-ar.md` | ar | تأسيس شركة تنصيب ألواح شمسية ببغداد | pending | pending | pending |
-| `D1213-031-en.md` | en | Baghdad solar panel installation company setup | pending | pending | pending |
-| `D1213-032-ar.md` | ar | شركة شحن من ايران للسليمانية تسجيل | pending | pending | pending |
-| `D1213-032-en.md` | en | Registering a shipping company from Iran to Sulaymaniyah | pending | pending | pending |
-| `D1213-033-ar.md` | ar | اريد اسوي شركة صناعة منظفات بالزعفرانية | pending | pending | pending |
-| `D1213-033-en.md` | en | I want to set up a detergent factory company in Al-Zafaraniya | pending | pending | pending |
-| `D1213-034-ar.md` | ar | شركة خدمات نفطية صغيرة بالبصرة شلون ابديها | pending | pending | pending |
-| `D1213-034-en.md` | en | How do I start a small oil services company in Basrah? | pending | pending | pending |
-| `D1213-035-ar.md` | ar | شنو الفرق بين شركة تضامنية ومحدودة | pending | pending | pending |
-| `D1213-035-en.md` | en | What is the difference between a joint partnership and a limited company? | pending | pending | pending |
-| `D1213-036-ar.md` | ar | شركة تصدير تمور بالنجف | pending | pending | pending |
-| `D1213-036-en.md` | en | A dates export company in Najaf | pending | pending | pending |
-| `D1213-037-ar.md` | ar | يكدر الأجنبي يملك شركة محدودة عراقية بالكامل؟ | pending | pending | pending |
-| `D1213-037-en.md` | en | can a foreigner own 100% of Iraqi LLC | pending | pending | pending |
-| `D1213-038-ar.md` | ar | معمل بلوك بالحلة اسجله | pending | pending | pending |
-| `D1213-038-en.md` | en | Registering a concrete block factory in Hilla | pending | pending | pending |
-| `D1213-039-ar.md` | ar | شنو عقوبات الشركة المتوقفة بالعراق | pending | pending | pending |
-| `D1213-039-en.md` | en | company dormant status Iraq penalties | pending | pending | pending |
-| `D1213-040-ar.md` | ar | اكدر اكون مدير مفوض وانا موظف حكومي؟ | pending | pending | pending |
-| `D1213-040-en.md` | en | Can I be a company's managing director while I'm a government employee? | pending | pending | pending |
-| `D1213-041-ar.md` | ar | شركة صينية للكهرباء تفتح مكتب بالبصرة | pending | pending | pending |
-| `D1213-041-en.md` | en | A Chinese electricity company opening an office in Basrah | pending | pending | pending |
-| `D1213-042-ar.md` | ar | أوراق فرع مقاول اتصالات صيني ببغداد | pending | pending | pending |
-| `D1213-042-en.md` | en | Chinese telecom contractor Baghdad branch paperwork | pending | pending | pending |
-| `D1213-043-ar.md` | ar | فرع شركة لوجستيات خليجية بميناء البصرة | pending | pending | pending |
-| `D1213-043-en.md` | en | Emirati logistics firm branch Basrah port | pending | pending | pending |
-| `D1213-044-ar.md` | ar | فرع مجموعة مستشفيات تركية بالسليمانية | pending | pending | pending |
-| `D1213-044-en.md` | en | Turkish hospital group branch Sulaymaniyah | pending | pending | pending |
-| `D1213-045-ar.md` | ar | فرع مقاول سعودي بالبصرة بوزارة التجارة | pending | pending | pending |
-| `D1213-045-en.md` | en | Saudi contractor Basrah branch Ministry of Trade | pending | pending | pending |
-| `D1213-046-ar.md` | ar | مكتب فرع لشركة مكائن ألمانية بدهوك | pending | pending | pending |
-| `D1213-046-en.md` | en | Duhok branch office for German machinery firm | pending | pending | pending |
-| `D1213-047-ar.md` | ar | فرع شركة ايرانية للسيراميك بأربيل | pending | pending | pending |
-| `D1213-047-en.md` | en | Branch of an Iranian ceramics company in Erbil | pending | pending | pending |
-| `D1213-048-ar.md` | ar | بيت بالدورة بيه مشتمل والمستأجر رافض يطلع | pending | pending | pending |
-| `D1213-048-en.md` | en | A house in Al-Dora with an annex: the tenant refuses to leave | pending | pending | pending |
-| `D1213-049-ar.md` | ar | معاملة نقل الطابو ببغداد شلون | pending | pending | pending |
-| `D1213-049-en.md` | en | Baghdad tapu transfer process | pending | pending | pending |
-| `D1213-050-ar.md` | ar | شقة على الخارطة بالبصرة والمطور متأخر | pending | pending | pending |
-| `D1213-050-en.md` | en | Basrah apartment off-plan developer delay | pending | pending | pending |
-| `D1213-051-ar.md` | ar | ارض مشاع شلون اطلع حصتي | pending | pending | pending |
-| `D1213-051-en.md` | en | Undivided land: how do I get my share out? | pending | pending | pending |
-| `D1213-052-ar.md` | ar | بيتنا بالموصل القديمة تهدم وسنده ضايع | pending | pending | pending |
-| `D1213-052-en.md` | en | Our house in Mosul's Old City was destroyed and its deed is lost | pending | pending | pending |
-| `D1213-053-ar.md` | ar | عقد إيجار بيت بدهوك وتخلية المستأجر | pending | pending | pending |
-| `D1213-053-en.md` | en | Duhok house rent contract eviction | pending | pending | pending |
-| `D1213-054-ar.md` | ar | مستأجر بالعشار ما يطلع من البيت | pending | pending | pending |
-| `D1213-054-en.md` | en | A tenant in Al-Ashar won't leave the house | pending | pending | pending |
-| `D1213-055-ar.md` | ar | انتهاء عقد الوكالة التجارية بالعراق ومدة الإنذار | pending | pending | pending |
-| `D1213-055-en.md` | en | agency contract expiry Iraq notice period | pending | pending | pending |
-| `D1213-056-ar.md` | ar | عقد وكيل لماركة إلكترونيات كورية ببغداد | pending | pending | pending |
-| `D1213-056-en.md` | en | Korean electronics dealer Baghdad agreement | pending | pending | pending |
-| `D1213-057-ar.md` | ar | عقد وكيل ماركة أثاث إيطالية بأربيل | pending | pending | pending |
-| `D1213-057-en.md` | en | Italian furniture brand agent Erbil contract | pending | pending | pending |
-| `D1213-058-ar.md` | ar | تسجيل وكالة معدات بحرية بالبصرة | pending | pending | pending |
-| `D1213-058-en.md` | en | marine equipment agency Basrah registration | pending | pending | pending |
-| `D1213-059-ar.md` | ar | اصير موزع معتمد بالسليمانية شنو احتاج | pending | pending | pending |
-| `D1213-059-en.md` | en | What do I need to become an authorised distributor in Sulaymaniyah? | pending | pending | pending |
-| `D1213-060-ar.md` | ar | اسم كوفي شوب ببغداد سجله غيري | pending | pending | pending |
-| `D1213-060-en.md` | en | Someone else registered my Baghdad coffee shop's name | pending | pending | pending |
-| `D1213-061-ar.md` | ar | واحد فاتح محل ببغداد بأسم براندي | pending | pending | pending |
-| `D1213-061-en.md` | en | Someone opened a shop in Baghdad under my brand name | pending | pending | pending |
-| `D1213-062-ar.md` | ar | شعار مطعم شاورما بالبصرة انسرق | pending | pending | pending |
-| `D1213-062-en.md` | en | A shawarma restaurant's logo in Basrah was stolen | pending | pending | pending |
-| `D1213-063-ar.md` | ar | اسم الكافيه مالتي انقلد بأربيل | pending | pending | pending |
-| `D1213-063-en.md` | en | my cafe name copied in Erbil | pending | pending | pending |
-| `D1213-064-ar.md` | ar | اسجل لوكو مشروعي شنو احتاج | pending | pending | pending |
-| `D1213-064-en.md` | en | What do I need to register my project's logo? | pending | pending | pending |
-| `D1213-065-ar.md` | ar | عقد تصميم موقع ويه شركة ببغداد ما سلموه | pending | pending | pending |
-| `D1213-065-en.md` | en | A website design contract with a company in Baghdad: they never delivered | pending | pending | pending |
-| `D1213-066-ar.md` | ar | عقد بيع سيارة ينفع بدون كاتب عدل | pending | pending | pending |
-| `D1213-066-en.md` | en | Is a car sale contract valid without a notary? | pending | pending | pending |
-| `D1213-067-ar.md` | ar | مراجعة قانونية لعقد فرنشايز ببغداد | pending | pending | pending |
-| `D1213-067-en.md` | en | Baghdad franchise agreement legal review | pending | pending | pending |
-| `D1213-068-ar.md` | ar | عقد تجهيز خضرة لمطعم بالبصرة شلون اكتبه | pending | pending | pending |
-| `D1213-068-en.md` | en | How do I write a vegetable supply contract for a restaurant in Basrah? | pending | pending | pending |
-| `D1213-069-ar.md` | ar | محامي لاتفاقية مشروع مشترك بأربيل | pending | pending | pending |
-| `D1213-069-en.md` | en | Erbil joint venture agreement lawyer | pending | pending | pending |
-| `D1213-070-ar.md` | ar | مدة تقادم الدين بالعراق | pending | pending | pending |
+| `D1213-022-en.md` | en | set up catering firm for Basrah oil camps | [link](https://telegra.ph/set-up-catering-firm-for-Basrah-oil-camps-12-13) | [link](https://rentry.co/altaswia-1213-022-en) | pending |
+| `D1213-023-ar.md` | ar | تأسيس شركة محدودة لوكالة تسويق بالسليمانية | [link](https://telegra.ph/تأسيس-شركة-محدودة-لوكالة-تسويق-بالسليمانية-12-13) | [link](https://rentry.co/altaswia-1213-023-ar) | pending |
+| `D1213-023-en.md` | en | Sulaymaniyah marketing agency LLC setup | [link](https://telegra.ph/Sulaymaniyah-marketing-agency-LLC-setup-12-13) | [link](https://rentry.co/altaswia-1213-023-en) | pending |
+| `D1213-024-ar.md` | ar | محطة وقود اهلية بكركوك تحتاج شركة | [link](https://telegra.ph/محطة-وقود-اهلية-بكركوك-تحتاج-شركة-12-13) | [link](https://rentry.co/altaswia-1213-024-ar) | pending |
+| `D1213-024-en.md` | en | A private fuel station in Kirkuk: does it need a company? | [link](https://telegra.ph/A-private-fuel-station-in-Kirkuk-does-it-need-a-company-12-13) | [link](https://rentry.co/altaswia-1213-024-en) | pending |
+| `D1213-025-ar.md` | ar | شركة استيراد مواد غذائية بدهوك من تركيا | [link](https://telegra.ph/شركة-استيراد-مواد-غذائية-بدهوك-من-تركيا-12-13) | [link](https://rentry.co/altaswia-1213-025-ar) | pending |
+| `D1213-025-en.md` | en | A food import company in Duhok bringing goods from Turkey | [link](https://telegra.ph/A-food-import-company-in-Duhok-bringing-goods-from-Turkey-12-13) | [link](https://rentry.co/altaswia-1213-025-en) | pending |
+| `D1213-026-ar.md` | ar | معرض اثاث بالحارثية اسجله شركة لو بس اجازة | [link](https://telegra.ph/معرض-اثاث-بالحارثية-اسجله-شركة-لو-بس-اجازة-12-13) | [link](https://rentry.co/altaswia-1213-026-ar) | pending |
+| `D1213-026-en.md` | en | A furniture showroom in Al-Harithiya: register a company or just a licence? | [link](https://telegra.ph/A-furniture-showroom-in-Al-Harithiya-register-a-company-or-just-a-licence-12-13) | [link](https://rentry.co/altaswia-1213-026-en) | pending |
+| `D1213-027-ar.md` | ar | أوراق تسجيل مطبعة شركة بأربيل | [link](https://telegra.ph/أوراق-تسجيل-مطبعة-شركة-بأربيل-12-13) | [link](https://rentry.co/altaswia-1213-027-ar) | pending |
+| `D1213-027-en.md` | en | Erbil printing house company paperwork | [link](https://telegra.ph/Erbil-printing-house-company-paperwork-12-13) | [link](https://rentry.co/altaswia-1213-027-en) | pending |
+| `D1213-028-ar.md` | ar | تصفية شركة متوقفة من سنين | [link](https://telegra.ph/تصفية-شركة-متوقفة-من-سنين-12-13) | [link](https://rentry.co/altaswia-1213-028-ar) | pending |
+| `D1213-028-en.md` | en | Liquidating a company that has been idle for years | [link](https://telegra.ph/Liquidating-a-company-that-has-been-idle-for-years-12-13) | [link](https://rentry.co/altaswia-1213-028-en) | pending |
+| `D1213-029-ar.md` | ar | مطبعة بشارع المتنبي اسجلها شركة | [link](https://telegra.ph/مطبعة-بشارع-المتنبي-اسجلها-شركة-12-13) | [link](https://rentry.co/altaswia-1213-029-ar) | pending |
+| `D1213-029-en.md` | en | Registering a printing press on Al-Mutanabbi Street as a company | [link](https://telegra.ph/Registering-a-printing-press-on-Al-Mutanabbi-Street-as-a-company-12-13) | [link](https://rentry.co/altaswia-1213-029-en) | pending |
+| `D1213-030-ar.md` | ar | شركة اعادة تدوير بلاستك بالموصل | [link](https://telegra.ph/شركة-اعادة-تدوير-بلاستك-بالموصل-12-13) | [link](https://rentry.co/altaswia-1213-030-ar) | pending |
+| `D1213-030-en.md` | en | A plastic recycling company in Mosul | [link](https://telegra.ph/A-plastic-recycling-company-in-Mosul-12-13) | [link](https://rentry.co/altaswia-1213-030-en) | pending |
+| `D1213-031-ar.md` | ar | تأسيس شركة تنصيب ألواح شمسية ببغداد | [link](https://telegra.ph/تأسيس-شركة-تنصيب-ألواح-شمسية-ببغداد-12-13) | [link](https://rentry.co/altaswia-1213-031-ar) | pending |
+| `D1213-031-en.md` | en | Baghdad solar panel installation company setup | [link](https://telegra.ph/Baghdad-solar-panel-installation-company-setup-12-13) | [link](https://rentry.co/altaswia-1213-031-en) | pending |
+| `D1213-032-ar.md` | ar | شركة شحن من ايران للسليمانية تسجيل | [link](https://telegra.ph/شركة-شحن-من-ايران-للسليمانية-تسجيل-12-13) | [link](https://rentry.co/altaswia-1213-032-ar) | pending |
+| `D1213-032-en.md` | en | Registering a shipping company from Iran to Sulaymaniyah | [link](https://telegra.ph/Registering-a-shipping-company-from-Iran-to-Sulaymaniyah-12-13) | [link](https://rentry.co/altaswia-1213-032-en) | pending |
+| `D1213-033-ar.md` | ar | اريد اسوي شركة صناعة منظفات بالزعفرانية | [link](https://telegra.ph/اريد-اسوي-شركة-صناعة-منظفات-بالزعفرانية-12-13) | [link](https://rentry.co/altaswia-1213-033-ar) | pending |
+| `D1213-033-en.md` | en | I want to set up a detergent factory company in Al-Zafaraniya | [link](https://telegra.ph/I-want-to-set-up-a-detergent-factory-company-in-Al-Zafaraniya-12-13) | [link](https://rentry.co/altaswia-1213-033-en) | pending |
+| `D1213-034-ar.md` | ar | شركة خدمات نفطية صغيرة بالبصرة شلون ابديها | [link](https://telegra.ph/شركة-خدمات-نفطية-صغيرة-بالبصرة-شلون-ابديها-12-13) | [link](https://rentry.co/altaswia-1213-034-ar) | pending |
+| `D1213-034-en.md` | en | How do I start a small oil services company in Basrah? | [link](https://telegra.ph/How-do-I-start-a-small-oil-services-company-in-Basrah-12-13-2) | [link](https://rentry.co/altaswia-1213-034-en) | pending |
+| `D1213-035-ar.md` | ar | شنو الفرق بين شركة تضامنية ومحدودة | [link](https://telegra.ph/شنو-الفرق-بين-شركة-تضامنية-ومحدودة-12-13) | [link](https://rentry.co/altaswia-1213-035-ar) | pending |
+| `D1213-035-en.md` | en | What is the difference between a joint partnership and a limited company? | [link](https://telegra.ph/What-is-the-difference-between-a-joint-partnership-and-a-limited-company-12-13) | [link](https://rentry.co/altaswia-1213-035-en) | pending |
+| `D1213-036-ar.md` | ar | شركة تصدير تمور بالنجف | [link](https://telegra.ph/شركة-تصدير-تمور-بالنجف-12-13) | [link](https://rentry.co/altaswia-1213-036-ar) | pending |
+| `D1213-036-en.md` | en | A dates export company in Najaf | [link](https://telegra.ph/A-dates-export-company-in-Najaf-12-13) | [link](https://rentry.co/altaswia-1213-036-en) | pending |
+| `D1213-037-ar.md` | ar | يكدر الأجنبي يملك شركة محدودة عراقية بالكامل؟ | [link](https://telegra.ph/يكدر-الأجنبي-يملك-شركة-محدودة-عراقية-بالكامل-12-13) | [link](https://rentry.co/altaswia-1213-037-ar) | pending |
+| `D1213-037-en.md` | en | can a foreigner own 100% of Iraqi LLC | [link](https://telegra.ph/can-a-foreigner-own-100-of-Iraqi-LLC-12-13) | [link](https://rentry.co/altaswia-1213-037-en) | pending |
+| `D1213-038-ar.md` | ar | معمل بلوك بالحلة اسجله | [link](https://telegra.ph/معمل-بلوك-بالحلة-اسجله-12-13) | [link](https://rentry.co/altaswia-1213-038-ar) | pending |
+| `D1213-038-en.md` | en | Registering a concrete block factory in Hilla | [link](https://telegra.ph/Registering-a-concrete-block-factory-in-Hilla-12-13) | [link](https://rentry.co/altaswia-1213-038-en) | pending |
+| `D1213-039-ar.md` | ar | شنو عقوبات الشركة المتوقفة بالعراق | [link](https://telegra.ph/شنو-عقوبات-الشركة-المتوقفة-بالعراق-12-13) | [link](https://rentry.co/altaswia-1213-039-ar) | pending |
+| `D1213-039-en.md` | en | company dormant status Iraq penalties | [link](https://telegra.ph/company-dormant-status-Iraq-penalties-12-13) | [link](https://rentry.co/altaswia-1213-039-en) | pending |
+| `D1213-040-ar.md` | ar | اكدر اكون مدير مفوض وانا موظف حكومي؟ | pending | [link](https://rentry.co/altaswia-1213-040-ar) | pending |
+| `D1213-040-en.md` | en | Can I be a company's managing director while I'm a government employee? | pending | [link](https://rentry.co/altaswia-1213-040-en) | pending |
+| `D1213-041-ar.md` | ar | شركة صينية للكهرباء تفتح مكتب بالبصرة | pending | [link](https://rentry.co/altaswia-1213-041-ar) | pending |
+| `D1213-041-en.md` | en | A Chinese electricity company opening an office in Basrah | pending | [link](https://rentry.co/altaswia-1213-041-en) | pending |
+| `D1213-042-ar.md` | ar | أوراق فرع مقاول اتصالات صيني ببغداد | pending | [link](https://rentry.co/altaswia-1213-042-ar) | pending |
+| `D1213-042-en.md` | en | Chinese telecom contractor Baghdad branch paperwork | pending | [link](https://rentry.co/altaswia-1213-042-en) | pending |
+| `D1213-043-ar.md` | ar | فرع شركة لوجستيات خليجية بميناء البصرة | pending | [link](https://rentry.co/altaswia-1213-043-ar) | pending |
+| `D1213-043-en.md` | en | Emirati logistics firm branch Basrah port | pending | [link](https://rentry.co/altaswia-1213-043-en) | pending |
+| `D1213-044-ar.md` | ar | فرع مجموعة مستشفيات تركية بالسليمانية | pending | [link](https://rentry.co/altaswia-1213-044-ar) | pending |
+| `D1213-044-en.md` | en | Turkish hospital group branch Sulaymaniyah | pending | [link](https://rentry.co/altaswia-1213-044-en) | pending |
+| `D1213-045-ar.md` | ar | فرع مقاول سعودي بالبصرة بوزارة التجارة | pending | [link](https://rentry.co/altaswia-1213-045-ar) | pending |
+| `D1213-045-en.md` | en | Saudi contractor Basrah branch Ministry of Trade | pending | [link](https://rentry.co/altaswia-1213-045-en) | pending |
+| `D1213-046-ar.md` | ar | مكتب فرع لشركة مكائن ألمانية بدهوك | pending | [link](https://rentry.co/altaswia-1213-046-ar) | pending |
+| `D1213-046-en.md` | en | Duhok branch office for German machinery firm | pending | [link](https://rentry.co/altaswia-1213-046-en) | pending |
+| `D1213-047-ar.md` | ar | فرع شركة ايرانية للسيراميك بأربيل | pending | [link](https://rentry.co/altaswia-1213-047-ar) | pending |
+| `D1213-047-en.md` | en | Branch of an Iranian ceramics company in Erbil | pending | [link](https://rentry.co/altaswia-1213-047-en) | pending |
+| `D1213-048-ar.md` | ar | بيت بالدورة بيه مشتمل والمستأجر رافض يطلع | pending | [link](https://rentry.co/altaswia-1213-048-ar) | pending |
+| `D1213-048-en.md` | en | A house in Al-Dora with an annex: the tenant refuses to leave | pending | [link](https://rentry.co/altaswia-1213-048-en) | pending |
+| `D1213-049-ar.md` | ar | معاملة نقل الطابو ببغداد شلون | pending | [link](https://rentry.co/altaswia-1213-049-ar) | pending |
+| `D1213-049-en.md` | en | Baghdad tapu transfer process | pending | [link](https://rentry.co/altaswia-1213-049-en) | pending |
+| `D1213-050-ar.md` | ar | شقة على الخارطة بالبصرة والمطور متأخر | pending | [link](https://rentry.co/altaswia-1213-050-ar) | pending |
+| `D1213-050-en.md` | en | Basrah apartment off-plan developer delay | pending | [link](https://rentry.co/altaswia-1213-050-en) | pending |
+| `D1213-051-ar.md` | ar | ارض مشاع شلون اطلع حصتي | pending | [link](https://rentry.co/altaswia-1213-051-ar) | pending |
+| `D1213-051-en.md` | en | Undivided land: how do I get my share out? | pending | [link](https://rentry.co/altaswia-1213-051-en) | pending |
+| `D1213-052-ar.md` | ar | بيتنا بالموصل القديمة تهدم وسنده ضايع | pending | [link](https://rentry.co/altaswia-1213-052-ar) | pending |
+| `D1213-052-en.md` | en | Our house in Mosul's Old City was destroyed and its deed is lost | pending | [link](https://rentry.co/altaswia-1213-052-en) | pending |
+| `D1213-053-ar.md` | ar | عقد إيجار بيت بدهوك وتخلية المستأجر | pending | [link](https://rentry.co/altaswia-1213-053-ar) | pending |
+| `D1213-053-en.md` | en | Duhok house rent contract eviction | pending | [link](https://rentry.co/altaswia-1213-053-en) | pending |
+| `D1213-054-ar.md` | ar | مستأجر بالعشار ما يطلع من البيت | pending | [link](https://rentry.co/altaswia-1213-054-ar) | pending |
+| `D1213-054-en.md` | en | A tenant in Al-Ashar won't leave the house | pending | [link](https://rentry.co/altaswia-1213-054-en) | pending |
+| `D1213-055-ar.md` | ar | انتهاء عقد الوكالة التجارية بالعراق ومدة الإنذار | pending | [link](https://rentry.co/altaswia-1213-055-ar) | pending |
+| `D1213-055-en.md` | en | agency contract expiry Iraq notice period | pending | [link](https://rentry.co/altaswia-1213-055-en) | pending |
+| `D1213-056-ar.md` | ar | عقد وكيل لماركة إلكترونيات كورية ببغداد | pending | [link](https://rentry.co/altaswia-1213-056-ar) | pending |
+| `D1213-056-en.md` | en | Korean electronics dealer Baghdad agreement | pending | [link](https://rentry.co/altaswia-1213-056-en) | pending |
+| `D1213-057-ar.md` | ar | عقد وكيل ماركة أثاث إيطالية بأربيل | pending | [link](https://rentry.co/altaswia-1213-057-ar) | pending |
+| `D1213-057-en.md` | en | Italian furniture brand agent Erbil contract | pending | [link](https://rentry.co/altaswia-1213-057-en) | pending |
+| `D1213-058-ar.md` | ar | تسجيل وكالة معدات بحرية بالبصرة | pending | [link](https://rentry.co/altaswia-1213-058-ar) | pending |
+| `D1213-058-en.md` | en | marine equipment agency Basrah registration | pending | [link](https://rentry.co/altaswia-1213-058-en) | pending |
+| `D1213-059-ar.md` | ar | اصير موزع معتمد بالسليمانية شنو احتاج | pending | [link](https://rentry.co/altaswia-1213-059-ar) | pending |
+| `D1213-059-en.md` | en | What do I need to become an authorised distributor in Sulaymaniyah? | pending | [link](https://rentry.co/altaswia-1213-059-en) | pending |
+| `D1213-060-ar.md` | ar | اسم كوفي شوب ببغداد سجله غيري | pending | [link](https://rentry.co/altaswia-1213-060-ar) | pending |
+| `D1213-060-en.md` | en | Someone else registered my Baghdad coffee shop's name | pending | [link](https://rentry.co/altaswia-1213-060-en) | pending |
+| `D1213-061-ar.md` | ar | واحد فاتح محل ببغداد بأسم براندي | pending | [link](https://rentry.co/altaswia-1213-061-ar) | pending |
+| `D1213-061-en.md` | en | Someone opened a shop in Baghdad under my brand name | pending | [link](https://rentry.co/altaswia-1213-061-en) | pending |
+| `D1213-062-ar.md` | ar | شعار مطعم شاورما بالبصرة انسرق | pending | [link](https://rentry.co/altaswia-1213-062-ar) | pending |
+| `D1213-062-en.md` | en | A shawarma restaurant's logo in Basrah was stolen | pending | [link](https://rentry.co/altaswia-1213-062-en) | pending |
+| `D1213-063-ar.md` | ar | اسم الكافيه مالتي انقلد بأربيل | pending | [link](https://rentry.co/altaswia-1213-063-ar) | pending |
+| `D1213-063-en.md` | en | my cafe name copied in Erbil | pending | [link](https://rentry.co/altaswia-1213-063-en) | pending |
+| `D1213-064-ar.md` | ar | اسجل لوكو مشروعي شنو احتاج | pending | [link](https://rentry.co/altaswia-1213-064-ar) | pending |
+| `D1213-064-en.md` | en | What do I need to register my project's logo? | pending | [link](https://rentry.co/altaswia-1213-064-en) | pending |
+| `D1213-065-ar.md` | ar | عقد تصميم موقع ويه شركة ببغداد ما سلموه | pending | [link](https://rentry.co/altaswia-1213-065-ar) | pending |
+| `D1213-065-en.md` | en | A website design contract with a company in Baghdad: they never delivered | pending | [link](https://rentry.co/altaswia-1213-065-en) | pending |
+| `D1213-066-ar.md` | ar | عقد بيع سيارة ينفع بدون كاتب عدل | pending | [link](https://rentry.co/altaswia-1213-066-ar) | pending |
+| `D1213-066-en.md` | en | Is a car sale contract valid without a notary? | pending | [link](https://rentry.co/altaswia-1213-066-en) | pending |
+| `D1213-067-ar.md` | ar | مراجعة قانونية لعقد فرنشايز ببغداد | pending | [link](https://rentry.co/altaswia-1213-067-ar) | pending |
+| `D1213-067-en.md` | en | Baghdad franchise agreement legal review | pending | [link](https://rentry.co/altaswia-1213-067-en) | pending |
+| `D1213-068-ar.md` | ar | عقد تجهيز خضرة لمطعم بالبصرة شلون اكتبه | pending | [link](https://rentry.co/altaswia-1213-068-ar) | pending |
+| `D1213-068-en.md` | en | How do I write a vegetable supply contract for a restaurant in Basrah? | pending | [link](https://rentry.co/altaswia-1213-068-en) | pending |
+| `D1213-069-ar.md` | ar | محامي لاتفاقية مشروع مشترك بأربيل | pending | [link](https://rentry.co/altaswia-1213-069-ar) | pending |
+| `D1213-069-en.md` | en | Erbil joint venture agreement lawyer | pending | [link](https://rentry.co/altaswia-1213-069-en) | pending |
+| `D1213-070-ar.md` | ar | مدة تقادم الدين بالعراق | pending | [link](https://rentry.co/altaswia-1213-070-ar) | pending |
 | `D1213-070-en.md` | en | statute of limitations debt Iraq | pending | pending | pending |
 | `D1213-071-ar.md` | ar | دين قديم من 5 سنين ينطالب بيه؟ | pending | pending | pending |
 | `D1213-071-en.md` | en | Can a 5-year-old debt still be claimed? | pending | pending | pending |
