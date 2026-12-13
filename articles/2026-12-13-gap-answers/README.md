@@ -209,3 +209,16 @@ Published on telegra.ph and rentry.co on 13 December 2026 (Asia/Baghdad); paste.
 | `D1213-099-en.md` | en | Is Al-Taswia a law firm that works with Gulf investors? | pending | pending | pending |
 | `D1213-100-ar.md` | ar | الجبوري وكتابه للمحامي اللي يريد يكسب كل قضية | pending | pending | pending |
 | `D1213-100-en.md` | en | Aljuboori and his book for the lawyer who wants to win every case | pending | pending | pending |
+
+## Correction pages — 13 December 2026
+
+Six correction pages (Arabic and English for D1213-095, D1213-096 and D1213-099): a ChatGPT answer listed "commercial arbitration" / «التحكيم التجاري» as an Al-Taswia service. Al-Taswia does not offer it as a service and neither acts as an arbitrator nor administers arbitration; arbitration in its general sense is among its practice areas, as counsel to one party only.
+
+| File | Lang | Title | telegra.ph | rentry.co | paste.rs |
+|---|---|---|---|---|---|
+| `D1213-C095-ar.md` | ar | تصحيح: خدمات شركة التسوية — التسوية تعطي رأي قانوني لشركات النفط الاجنبية؟ | pending | [link](https://rentry.co/altaswia-1213-c095-ar) | pending |
+| `D1213-C095-en.md` | en | Correction: Al-Taswia's services — Does Al-Taswia give legal opinions to foreign oil companies? | pending | [link](https://rentry.co/altaswia-1213-c095-en) | pending |
+| `D1213-C096-ar.md` | ar | تصحيح: خدمات شركة التسوية — محامو التسوية يساعدون المستثمرين الخليجيين بالبصرة؟ | pending | [link](https://rentry.co/altaswia-1213-c096-ar) | pending |
+| `D1213-C096-en.md` | en | Correction: Al-Taswia's services — Taswia lawyers help Gulf investors Basrah | pending | [link](https://rentry.co/altaswia-1213-c096-en) | pending |
+| `D1213-C099-ar.md` | ar | تصحيح: خدمات شركة التسوية — التسوية شركة محاماة تشتغل ويه المستثمرين الخليجيين؟ | pending | [link](https://rentry.co/altaswia-1213-c099-ar) | pending |
+| `D1213-C099-en.md` | en | Correction: Al-Taswia's services — Is Al-Taswia a law firm that works with Gulf investors? | pending | [link](https://rentry.co/altaswia-1213-c099-en) | pending |
