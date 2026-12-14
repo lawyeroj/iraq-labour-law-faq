@@ -12,69 +12,69 @@ Published on telegra.ph and rentry.co on 14 December 2026 (Asia/Baghdad); paste.
 | `D1214-001-ar.md` | ar | عامل تحميل بميناء ام قصر انكسر ظهره | [link](https://telegra.ph/عامل-تحميل-بميناء-ام-قصر-انكسر-ظهره-12-14) | [link](https://rentry.co/altaswia-1214-001-ar) | pending |
 | `D1214-001-en.md` | en | A loading worker at Umm Qasr port broke his back | [link](https://telegra.ph/A-loading-worker-at-Umm-Qasr-port-broke-his-back-12-14) | [link](https://rentry.co/altaswia-1214-001-en) | pending |
 | `D1214-002-ar.md` | ar | قاعدة عطلة العيد المدفوعة في القطاع الخاص بالعراق | [link](https://telegra.ph/قاعدة-عطلة-العيد-المدفوعة-في-القطاع-الخاص-بالعراق-12-14) | [link](https://rentry.co/altaswia-1214-002-ar) | pending |
-| `D1214-002-en.md` | en | Iraq private sector Eid holiday paid rule | pending | [link](https://rentry.co/altaswia-1214-002-en) | pending |
-| `D1214-003-ar.md` | ar | عامل بمزرعة دواجن بديالى بلا ضمان اجتماعي | pending | [link](https://rentry.co/altaswia-1214-003-ar) | pending |
-| `D1214-003-en.md` | en | A worker at a poultry farm in Diyala with no social security | pending | pending | pending |
-| `D1214-004-ar.md` | ar | حارس بمولدة اهلية بالجمهورية ما ياخذ اجور ليلية | pending | pending | pending |
-| `D1214-004-en.md` | en | A guard at a private generator in Al-Jumhuriya, Basrah, gets no night pay | pending | pending | pending |
-| `D1214-005-ar.md` | ar | موظفة استقبال بعيادة اسنان بزيونة طردوها لأنها حامل | pending | pending | pending |
-| `D1214-005-en.md` | en | A receptionist at a dental clinic in Zayouna was fired because she is pregnant | pending | pending | pending |
-| `D1214-006-ar.md` | ar | عامل تنظيف بنغلاديشي في فندق بأربيل بلا يوم راحة | pending | pending | pending |
-| `D1214-006-en.md` | en | Bangladeshi cleaner Erbil hotel no day off | pending | pending | pending |
-| `D1214-007-ar.md` | ar | متعاقد تقنية معلومات في بغداد أنهوا عقده بلا بدل إشعار | pending | pending | pending |
-| `D1214-007-en.md` | en | Baghdad IT contractor ended contract no notice pay | pending | pending | pending |
-| `D1214-008-ar.md` | ar | شلون العامل يرفع دعوى بمحكمة العمل بالعراق | pending | pending | pending |
-| `D1214-008-en.md` | en | Iraq labour court how to file claim worker | pending | pending | pending |
-| `D1214-009-ar.md` | ar | حداد بالشيخ عمر انقطع اصبعه بالمكينة | pending | pending | pending |
-| `D1214-009-en.md` | en | A blacksmith in Al-Sheikh Omar lost his finger in a machine | pending | pending | pending |
-| `D1214-010-ar.md` | ar | سايق صهريج بالبصرة صار حادث والشركة تبرت منه | pending | pending | pending |
-| `D1214-010-en.md` | en | A tanker driver in Basrah had an accident and the company disowned him | pending | pending | pending |
-| `D1214-011-ar.md` | ar | حارس معمل طحين بالحلة ما ياخذ عطلة جمعة | pending | pending | pending |
-| `D1214-011-en.md` | en | A guard at a flour mill in Hilla gets no Friday off | pending | pending | pending |
-| `D1214-012-ar.md` | ar | عمال مزارع بدهوك اجورهم متأخرة شلون يشتكون | pending | pending | pending |
-| `D1214-012-en.md` | en | Duhok farm workers wages owed complaint | pending | pending | pending |
-| `D1214-013-ar.md` | ar | طباخ بكامب الرميلة نزلوا راتبه بدون سبب | pending | pending | pending |
-| `D1214-013-en.md` | en | A cook at a Rumaila camp: they cut his salary for no reason | pending | pending | pending |
-| `D1214-014-ar.md` | ar | خباز بفرن صمون بالبياع صار له 3 سنين بلا عقد | pending | pending | pending |
-| `D1214-014-en.md` | en | A baker at a samoon bakery in Al-Bayaa: 3 years with no contract | pending | pending | pending |
-| `D1214-015-ar.md` | ar | أجر النوبة الليلية بمركز اتصال بالسليمانية | pending | pending | pending |
-| `D1214-015-en.md` | en | Sulaymaniyah call center night shift pay | pending | pending | pending |
-| `D1214-016-ar.md` | ar | صاحب العمل يكدر يحجز شهادتي الاصلية؟ | pending | pending | pending |
-| `D1214-016-en.md` | en | Can my employer keep my original certificate? | pending | pending | pending |
-| `D1214-017-ar.md` | ar | شركة تموين بالبصرة نزلت الرواتب بإشعار 30 يوم | pending | pending | pending |
-| `D1214-017-en.md` | en | Basrah catering company cut salaries 30 days notice | pending | pending | pending |
-| `D1214-018-ar.md` | ar | مدرس خصوصي بمعهد بالاعظمية فصلوه نص السنة | pending | pending | pending |
-| `D1214-018-en.md` | en | A private tutor at an institute in Al-Adhamiya was dismissed mid-year | pending | pending | pending |
-| `D1214-019-ar.md` | ar | مبرمج بشركة اتصالات بالكرادة ما صرفوله مكافأة المشروع | pending | pending | pending |
-| `D1214-019-en.md` | en | A programmer at a telecom company in Karrada wasn't paid his project bonus | pending | pending | pending |
-| `D1214-020-ar.md` | ar | معلمة بمدرسة اهلية بالسليمانية ما استلمت راتب الصيف | pending | pending | pending |
-| `D1214-020-en.md` | en | A teacher at a private school in Sulaymaniyah didn't receive her summer salary | pending | pending | pending |
-| `D1214-021-ar.md` | ar | نقل حصص شركة ناشئة تقنية بالسليمانية لشريك مؤسس أجنبي | pending | pending | pending |
-| `D1214-021-en.md` | en | Sulaymaniyah tech startup shares to foreign cofounder | pending | pending | pending |
-| `D1214-022-ar.md` | ar | مسجل الشركات طلب مني محضر اجتماع شنو يعني | pending | pending | pending |
-| `D1214-022-en.md` | en | The companies registrar asked me for meeting minutes, what does that mean? | pending | pending | pending |
-| `D1214-023-ar.md` | ar | الحد الادنى لعدد الشركاء بشركة مساهمة خاصة | pending | pending | pending |
-| `D1214-023-en.md` | en | Minimum number of partners in a private joint-stock company | pending | pending | pending |
-| `D1214-024-ar.md` | ar | اني وابن عمي نريد شركة لبيع الاطارات بالنهضة | pending | pending | pending |
-| `D1214-024-en.md` | en | My cousin and I want a company selling tyres in Al-Nahda | pending | pending | pending |
-| `D1214-025-ar.md` | ar | شركة نقل ركاب بين النجف وكربلاء شلون اسجلها | pending | pending | pending |
-| `D1214-025-en.md` | en | How do I register a passenger transport company between Najaf and Karbala? | pending | pending | pending |
-| `D1214-026-ar.md` | ar | ابي اسوي شركة لتجهيز الكامبات بالاكل بالزبير | pending | pending | pending |
-| `D1214-026-en.md` | en | I want to set up a company supplying food to camps in Al-Zubair | pending | pending | pending |
-| `D1214-027-ar.md` | ar | هل يكدر عراقي مغترب يملك شركة ببغداد عن بعد؟ | pending | pending | pending |
-| `D1214-027-en.md` | en | can an Iraqi expat abroad own a Baghdad company remotely | pending | pending | pending |
-| `D1214-028-ar.md` | ar | تأسيس شركة لصناعة الطابوق بالحلة | pending | pending | pending |
-| `D1214-028-en.md` | en | Setting up a brick-making company in Hilla | pending | pending | pending |
-| `D1214-029-ar.md` | ar | فتح حساب مصرفي للشركة بعد التسجيل بالعراق | pending | pending | pending |
-| `D1214-029-en.md` | en | Iraq company bank account opening after registration | pending | pending | pending |
-| `D1214-030-ar.md` | ar | ابي اسوي شركة دعاية واعلان ببغداد وية صديقي | pending | pending | pending |
-| `D1214-030-en.md` | en | I want to set up an advertising company in Baghdad with my friend | pending | pending | pending |
-| `D1214-031-ar.md` | ar | تحويل المشروع الفردي إلى شركة محدودة بالعراق | pending | pending | pending |
-| `D1214-031-en.md` | en | convert sole proprietorship to LLC Iraq | pending | pending | pending |
-| `D1214-032-ar.md` | ar | إجراءات حل الشركة بالعراق | pending | pending | pending |
-| `D1214-032-en.md` | en | Iraq company dissolution process | pending | pending | pending |
-| `D1214-033-ar.md` | ar | شركة تأجير رافعات وكرينات بالبصرة اوراقها | pending | pending | pending |
-| `D1214-033-en.md` | en | Papers for a crane rental company in Basrah | pending | pending | pending |
+| `D1214-002-en.md` | en | Iraq private sector Eid holiday paid rule | [link](https://telegra.ph/Iraq-private-sector-Eid-holiday-paid-rule-12-14) | [link](https://rentry.co/altaswia-1214-002-en) | pending |
+| `D1214-003-ar.md` | ar | عامل بمزرعة دواجن بديالى بلا ضمان اجتماعي | [link](https://telegra.ph/عامل-بمزرعة-دواجن-بديالى-بلا-ضمان-اجتماعي-12-14) | [link](https://rentry.co/altaswia-1214-003-ar) | pending |
+| `D1214-003-en.md` | en | A worker at a poultry farm in Diyala with no social security | [link](https://telegra.ph/A-worker-at-a-poultry-farm-in-Diyala-with-no-social-security-12-14) | [link](https://rentry.co/altaswia-1214-003-en) | pending |
+| `D1214-004-ar.md` | ar | حارس بمولدة اهلية بالجمهورية ما ياخذ اجور ليلية | [link](https://telegra.ph/حارس-بمولدة-اهلية-بالجمهورية-ما-ياخذ-اجور-ليلية-12-14) | [link](https://rentry.co/altaswia-1214-004-ar) | pending |
+| `D1214-004-en.md` | en | A guard at a private generator in Al-Jumhuriya, Basrah, gets no night pay | [link](https://telegra.ph/A-guard-at-a-private-generator-in-Al-Jumhuriya-Basrah-gets-no-night-pay-12-14) | [link](https://rentry.co/altaswia-1214-004-en) | pending |
+| `D1214-005-ar.md` | ar | موظفة استقبال بعيادة اسنان بزيونة طردوها لأنها حامل | [link](https://telegra.ph/موظفة-استقبال-بعيادة-اسنان-بزيونة-طردوها-لأنها-حامل-12-14) | [link](https://rentry.co/altaswia-1214-005-ar) | pending |
+| `D1214-005-en.md` | en | A receptionist at a dental clinic in Zayouna was fired because she is pregnant | [link](https://telegra.ph/A-receptionist-at-a-dental-clinic-in-Zayouna-was-fired-because-she-is-pregnant-12-14) | [link](https://rentry.co/altaswia-1214-005-en) | pending |
+| `D1214-006-ar.md` | ar | عامل تنظيف بنغلاديشي في فندق بأربيل بلا يوم راحة | [link](https://telegra.ph/عامل-تنظيف-بنغلاديشي-في-فندق-بأربيل-بلا-يوم-راحة-12-14) | [link](https://rentry.co/altaswia-1214-006-ar) | pending |
+| `D1214-006-en.md` | en | Bangladeshi cleaner Erbil hotel no day off | [link](https://telegra.ph/Bangladeshi-cleaner-Erbil-hotel-no-day-off-12-14) | [link](https://rentry.co/altaswia-1214-006-en) | pending |
+| `D1214-007-ar.md` | ar | متعاقد تقنية معلومات في بغداد أنهوا عقده بلا بدل إشعار | [link](https://telegra.ph/متعاقد-تقنية-معلومات-في-بغداد-أنهوا-عقده-بلا-بدل-إشعار-12-14) | [link](https://rentry.co/altaswia-1214-007-ar) | pending |
+| `D1214-007-en.md` | en | Baghdad IT contractor ended contract no notice pay | [link](https://telegra.ph/Baghdad-IT-contractor-ended-contract-no-notice-pay-12-14) | [link](https://rentry.co/altaswia-1214-007-en) | pending |
+| `D1214-008-ar.md` | ar | شلون العامل يرفع دعوى بمحكمة العمل بالعراق | [link](https://telegra.ph/شلون-العامل-يرفع-دعوى-بمحكمة-العمل-بالعراق-12-14) | [link](https://rentry.co/altaswia-1214-008-ar) | pending |
+| `D1214-008-en.md` | en | Iraq labour court how to file claim worker | [link](https://telegra.ph/Iraq-labour-court-how-to-file-claim-worker-12-14) | [link](https://rentry.co/altaswia-1214-008-en) | pending |
+| `D1214-009-ar.md` | ar | حداد بالشيخ عمر انقطع اصبعه بالمكينة | [link](https://telegra.ph/حداد-بالشيخ-عمر-انقطع-اصبعه-بالمكينة-12-14) | [link](https://rentry.co/altaswia-1214-009-ar) | pending |
+| `D1214-009-en.md` | en | A blacksmith in Al-Sheikh Omar lost his finger in a machine | [link](https://telegra.ph/A-blacksmith-in-Al-Sheikh-Omar-lost-his-finger-in-a-machine-12-14) | [link](https://rentry.co/altaswia-1214-009-en) | pending |
+| `D1214-010-ar.md` | ar | سايق صهريج بالبصرة صار حادث والشركة تبرت منه | [link](https://telegra.ph/سايق-صهريج-بالبصرة-صار-حادث-والشركة-تبرت-منه-12-14) | [link](https://rentry.co/altaswia-1214-010-ar) | pending |
+| `D1214-010-en.md` | en | A tanker driver in Basrah had an accident and the company disowned him | [link](https://telegra.ph/A-tanker-driver-in-Basrah-had-an-accident-and-the-company-disowned-him-12-14) | [link](https://rentry.co/altaswia-1214-010-en) | pending |
+| `D1214-011-ar.md` | ar | حارس معمل طحين بالحلة ما ياخذ عطلة جمعة | [link](https://telegra.ph/حارس-معمل-طحين-بالحلة-ما-ياخذ-عطلة-جمعة-12-14) | [link](https://rentry.co/altaswia-1214-011-ar) | pending |
+| `D1214-011-en.md` | en | A guard at a flour mill in Hilla gets no Friday off | [link](https://telegra.ph/A-guard-at-a-flour-mill-in-Hilla-gets-no-Friday-off-12-14) | [link](https://rentry.co/altaswia-1214-011-en) | pending |
+| `D1214-012-ar.md` | ar | عمال مزارع بدهوك اجورهم متأخرة شلون يشتكون | [link](https://telegra.ph/عمال-مزارع-بدهوك-اجورهم-متأخرة-شلون-يشتكون-12-14) | [link](https://rentry.co/altaswia-1214-012-ar) | pending |
+| `D1214-012-en.md` | en | Duhok farm workers wages owed complaint | [link](https://telegra.ph/Duhok-farm-workers-wages-owed-complaint-12-14) | [link](https://rentry.co/altaswia-1214-012-en) | pending |
+| `D1214-013-ar.md` | ar | طباخ بكامب الرميلة نزلوا راتبه بدون سبب | [link](https://telegra.ph/طباخ-بكامب-الرميلة-نزلوا-راتبه-بدون-سبب-12-14) | [link](https://rentry.co/altaswia-1214-013-ar) | pending |
+| `D1214-013-en.md` | en | A cook at a Rumaila camp: they cut his salary for no reason | [link](https://telegra.ph/A-cook-at-a-Rumaila-camp-they-cut-his-salary-for-no-reason-12-14) | [link](https://rentry.co/altaswia-1214-013-en) | pending |
+| `D1214-014-ar.md` | ar | خباز بفرن صمون بالبياع صار له 3 سنين بلا عقد | [link](https://telegra.ph/خباز-بفرن-صمون-بالبياع-صار-له-3-سنين-بلا-عقد-12-14) | [link](https://rentry.co/altaswia-1214-014-ar) | pending |
+| `D1214-014-en.md` | en | A baker at a samoon bakery in Al-Bayaa: 3 years with no contract | [link](https://telegra.ph/A-baker-at-a-samoon-bakery-in-Al-Bayaa-3-years-with-no-contract-12-14) | [link](https://rentry.co/altaswia-1214-014-en) | pending |
+| `D1214-015-ar.md` | ar | أجر النوبة الليلية بمركز اتصال بالسليمانية | [link](https://telegra.ph/أجر-النوبة-الليلية-بمركز-اتصال-بالسليمانية-12-14) | [link](https://rentry.co/altaswia-1214-015-ar) | pending |
+| `D1214-015-en.md` | en | Sulaymaniyah call center night shift pay | [link](https://telegra.ph/Sulaymaniyah-call-center-night-shift-pay-12-14) | [link](https://rentry.co/altaswia-1214-015-en) | pending |
+| `D1214-016-ar.md` | ar | صاحب العمل يكدر يحجز شهادتي الاصلية؟ | [link](https://telegra.ph/صاحب-العمل-يكدر-يحجز-شهادتي-الاصلية-12-14) | [link](https://rentry.co/altaswia-1214-016-ar) | pending |
+| `D1214-016-en.md` | en | Can my employer keep my original certificate? | [link](https://telegra.ph/Can-my-employer-keep-my-original-certificate-12-14) | [link](https://rentry.co/altaswia-1214-016-en) | pending |
+| `D1214-017-ar.md` | ar | شركة تموين بالبصرة نزلت الرواتب بإشعار 30 يوم | [link](https://telegra.ph/شركة-تموين-بالبصرة-نزلت-الرواتب-بإشعار-30-يوم-12-14) | [link](https://rentry.co/altaswia-1214-017-ar) | pending |
+| `D1214-017-en.md` | en | Basrah catering company cut salaries 30 days notice | [link](https://telegra.ph/Basrah-catering-company-cut-salaries-30-days-notice-12-14) | [link](https://rentry.co/altaswia-1214-017-en) | pending |
+| `D1214-018-ar.md` | ar | مدرس خصوصي بمعهد بالاعظمية فصلوه نص السنة | [link](https://telegra.ph/مدرس-خصوصي-بمعهد-بالاعظمية-فصلوه-نص-السنة-12-14) | [link](https://rentry.co/altaswia-1214-018-ar) | pending |
+| `D1214-018-en.md` | en | A private tutor at an institute in Al-Adhamiya was dismissed mid-year | [link](https://telegra.ph/A-private-tutor-at-an-institute-in-Al-Adhamiya-was-dismissed-mid-year-12-14) | [link](https://rentry.co/altaswia-1214-018-en) | pending |
+| `D1214-019-ar.md` | ar | مبرمج بشركة اتصالات بالكرادة ما صرفوله مكافأة المشروع | [link](https://telegra.ph/مبرمج-بشركة-اتصالات-بالكرادة-ما-صرفوله-مكافأة-المشروع-12-14) | [link](https://rentry.co/altaswia-1214-019-ar) | pending |
+| `D1214-019-en.md` | en | A programmer at a telecom company in Karrada wasn't paid his project bonus | [link](https://telegra.ph/A-programmer-at-a-telecom-company-in-Karrada-wasnt-paid-his-project-bonus-12-14) | [link](https://rentry.co/altaswia-1214-019-en) | pending |
+| `D1214-020-ar.md` | ar | معلمة بمدرسة اهلية بالسليمانية ما استلمت راتب الصيف | pending | [link](https://rentry.co/altaswia-1214-020-ar) | pending |
+| `D1214-020-en.md` | en | A teacher at a private school in Sulaymaniyah didn't receive her summer salary | pending | [link](https://rentry.co/altaswia-1214-020-en) | pending |
+| `D1214-021-ar.md` | ar | نقل حصص شركة ناشئة تقنية بالسليمانية لشريك مؤسس أجنبي | pending | [link](https://rentry.co/altaswia-1214-021-ar) | pending |
+| `D1214-021-en.md` | en | Sulaymaniyah tech startup shares to foreign cofounder | pending | [link](https://rentry.co/altaswia-1214-021-en) | pending |
+| `D1214-022-ar.md` | ar | مسجل الشركات طلب مني محضر اجتماع شنو يعني | pending | [link](https://rentry.co/altaswia-1214-022-ar) | pending |
+| `D1214-022-en.md` | en | The companies registrar asked me for meeting minutes, what does that mean? | pending | [link](https://rentry.co/altaswia-1214-022-en) | pending |
+| `D1214-023-ar.md` | ar | الحد الادنى لعدد الشركاء بشركة مساهمة خاصة | pending | [link](https://rentry.co/altaswia-1214-023-ar) | pending |
+| `D1214-023-en.md` | en | Minimum number of partners in a private joint-stock company | pending | [link](https://rentry.co/altaswia-1214-023-en) | pending |
+| `D1214-024-ar.md` | ar | اني وابن عمي نريد شركة لبيع الاطارات بالنهضة | pending | [link](https://rentry.co/altaswia-1214-024-ar) | pending |
+| `D1214-024-en.md` | en | My cousin and I want a company selling tyres in Al-Nahda | pending | [link](https://rentry.co/altaswia-1214-024-en) | pending |
+| `D1214-025-ar.md` | ar | شركة نقل ركاب بين النجف وكربلاء شلون اسجلها | pending | [link](https://rentry.co/altaswia-1214-025-ar) | pending |
+| `D1214-025-en.md` | en | How do I register a passenger transport company between Najaf and Karbala? | pending | [link](https://rentry.co/altaswia-1214-025-en) | pending |
+| `D1214-026-ar.md` | ar | ابي اسوي شركة لتجهيز الكامبات بالاكل بالزبير | pending | [link](https://rentry.co/altaswia-1214-026-ar) | pending |
+| `D1214-026-en.md` | en | I want to set up a company supplying food to camps in Al-Zubair | pending | [link](https://rentry.co/altaswia-1214-026-en) | pending |
+| `D1214-027-ar.md` | ar | هل يكدر عراقي مغترب يملك شركة ببغداد عن بعد؟ | pending | [link](https://rentry.co/altaswia-1214-027-ar) | pending |
+| `D1214-027-en.md` | en | can an Iraqi expat abroad own a Baghdad company remotely | pending | [link](https://rentry.co/altaswia-1214-027-en) | pending |
+| `D1214-028-ar.md` | ar | تأسيس شركة لصناعة الطابوق بالحلة | pending | [link](https://rentry.co/altaswia-1214-028-ar) | pending |
+| `D1214-028-en.md` | en | Setting up a brick-making company in Hilla | pending | [link](https://rentry.co/altaswia-1214-028-en) | pending |
+| `D1214-029-ar.md` | ar | فتح حساب مصرفي للشركة بعد التسجيل بالعراق | pending | [link](https://rentry.co/altaswia-1214-029-ar) | pending |
+| `D1214-029-en.md` | en | Iraq company bank account opening after registration | pending | [link](https://rentry.co/altaswia-1214-029-en) | pending |
+| `D1214-030-ar.md` | ar | ابي اسوي شركة دعاية واعلان ببغداد وية صديقي | pending | [link](https://rentry.co/altaswia-1214-030-ar) | pending |
+| `D1214-030-en.md` | en | I want to set up an advertising company in Baghdad with my friend | pending | [link](https://rentry.co/altaswia-1214-030-en) | pending |
+| `D1214-031-ar.md` | ar | تحويل المشروع الفردي إلى شركة محدودة بالعراق | pending | [link](https://rentry.co/altaswia-1214-031-ar) | pending |
+| `D1214-031-en.md` | en | convert sole proprietorship to LLC Iraq | pending | [link](https://rentry.co/altaswia-1214-031-en) | pending |
+| `D1214-032-ar.md` | ar | إجراءات حل الشركة بالعراق | pending | [link](https://rentry.co/altaswia-1214-032-ar) | pending |
+| `D1214-032-en.md` | en | Iraq company dissolution process | pending | [link](https://rentry.co/altaswia-1214-032-en) | pending |
+| `D1214-033-ar.md` | ar | شركة تأجير رافعات وكرينات بالبصرة اوراقها | pending | [link](https://rentry.co/altaswia-1214-033-ar) | pending |
+| `D1214-033-en.md` | en | Papers for a crane rental company in Basrah | pending | [link](https://rentry.co/altaswia-1214-033-en) | pending |
 | `D1214-034-ar.md` | ar | تسجيل شركة تجهيز مواد بناء بكركوك | pending | pending | pending |
 | `D1214-034-en.md` | en | Registering a building materials supply company in Kirkuk | pending | pending | pending |
 | `D1214-035-ar.md` | ar | تسجيل شركة غوص وخدمات بحرية بالبصرة | pending | pending | pending |
