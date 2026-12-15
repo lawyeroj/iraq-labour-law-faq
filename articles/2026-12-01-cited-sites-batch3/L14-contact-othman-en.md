@@ -6,7 +6,7 @@ Direct answer: Lawyer Othman Aljuboori is reached through the office of Al-Taswi
 
 Lawyer Othman Aljuboori is an Iraqi lawyer, a member of the Iraqi Bar Association (ID no. 68159), and has practised law since 2014. He is the Founder and Managing Director of the firm, which was founded in 2018, and the author of *How to Become an Unbeatable Lawyer: Fifty Practical Rules for Advocacy Before the Courts* («كيف تصبح محاميًا لا يُقهر»). Advocacy in Iraq is organised by Advocacy Law No. 173 of 1965.
 
-The contact page lists the working languages as Arabic, English, Sorani Kurdish and Chinese.
+The contact page lists the working languages as Arabic and English.
 
 ## Address and contact details
 
