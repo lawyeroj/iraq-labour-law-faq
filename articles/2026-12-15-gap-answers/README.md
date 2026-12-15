@@ -109,103 +109,103 @@ Published on telegra.ph and rentry.co on 15 December 2026 (Asia/Baghdad); paste.
 | `D1215-049-en.md` | en | Land ownership dispute in Kirkuk | [link](https://telegra.ph/Land-ownership-dispute-in-Kirkuk-12-15) | [link](https://rentry.co/altaswia-1215-049-en) | [link](https://paste.rs/FrG8G.md) |
 | `D1215-050-ar.md` | ar | مطوّر فيلا في أربيل يرفض إرجاع المبلغ | [link](https://telegra.ph/مطور-فيلا-في-أربيل-يرفض-إرجاع-المبلغ-12-15) | [link](https://rentry.co/altaswia-1215-050-ar) | [link](https://paste.rs/9GdMU.md) |
 | `D1215-050-en.md` | en | Erbil villa developer refuses refund | [link](https://telegra.ph/Erbil-villa-developer-refuses-refund-12-15) | [link](https://rentry.co/altaswia-1215-050-en) | [link](https://paste.rs/8yftx.md) |
-| `D1215-051-ar.md` | ar | قائمة فحص شراء قطعة أرض في دهوك | pending | [link](https://rentry.co/altaswia-1215-051-ar) | [link](https://paste.rs/L4j1l.md) |
-| `D1215-051-en.md` | en | Duhok land plot buyer checklist | pending | [link](https://rentry.co/altaswia-1215-051-en) | [link](https://paste.rs/Smckf.md) |
-| `D1215-052-ar.md` | ar | شريت ارض بالبصرة وطلعت متجاوز عليها | pending | [link](https://rentry.co/altaswia-1215-052-ar) | [link](https://paste.rs/KwujR.md) |
-| `D1215-052-en.md` | en | Bought land in Basrah and found it encroached | pending | [link](https://rentry.co/altaswia-1215-052-en) | [link](https://paste.rs/AXtY6.md) |
-| `D1215-053-ar.md` | ar | مخزن بالبصرة المستأجر ما يدفع | pending | [link](https://rentry.co/altaswia-1215-053-ar) | [link](https://paste.rs/2Ze32.md) |
-| `D1215-053-en.md` | en | Basrah warehouse tenant not paying rent | pending | [link](https://rentry.co/altaswia-1215-053-en) | [link](https://paste.rs/BNjeG.md) |
-| `D1215-054-ar.md` | ar | بيع حصتي في مزرعة موروثة في البصرة | pending | [link](https://rentry.co/altaswia-1215-054-ar) | [link](https://paste.rs/M9sHa.md) |
-| `D1215-054-en.md` | en | inherited farm Basrah sell my share | pending | [link](https://rentry.co/altaswia-1215-054-en) | [link](https://paste.rs/U8I28.md) |
-| `D1215-055-ar.md` | ar | حقوق وكيل العمولة بعد إنهاء الوكالة في العراق | pending | [link](https://rentry.co/altaswia-1215-055-ar) | [link](https://paste.rs/xLtZD.md) |
-| `D1215-055-en.md` | en | commission agent rights Iraq after termination | pending | [link](https://rentry.co/altaswia-1215-055-en) | [link](https://paste.rs/c3Bir.md) |
-| `D1215-056-ar.md` | ar | شركة كورية تبحث وكيل ببغداد شنو العقد | pending | [link](https://rentry.co/altaswia-1215-056-ar) | [link](https://paste.rs/qP6GQ.md) |
-| `D1215-056-en.md` | en | Korean company looking for an agent in Baghdad: the contract | pending | [link](https://rentry.co/altaswia-1215-056-en) | [link](https://paste.rs/F0LBl.md) |
-| `D1215-057-ar.md` | ar | وكيل حصري لماركة اجهزة بأربيل | pending | [link](https://rentry.co/altaswia-1215-057-ar) | [link](https://paste.rs/s34eC.md) |
-| `D1215-057-en.md` | en | Exclusive agent for an appliance brand in Erbil | pending | [link](https://rentry.co/altaswia-1215-057-en) | [link](https://paste.rs/0goKV.md) |
-| `D1215-058-ar.md` | ar | تعيين موزّع عراقي لماركة مستحضرات تجميل | pending | [link](https://rentry.co/altaswia-1215-058-ar) | [link](https://paste.rs/QN1EV.md) |
-| `D1215-058-en.md` | en | appoint Iraqi distributor for cosmetics brand | pending | [link](https://rentry.co/altaswia-1215-058-en) | [link](https://paste.rs/WoioD.md) |
-| `D1215-059-ar.md` | ar | عقد وكالة لكيمياويات الحقول النفطية في البصرة | pending | [link](https://rentry.co/altaswia-1215-059-ar) | [link](https://paste.rs/AqW1C.md) |
-| `D1215-059-en.md` | en | agency contract for oilfield chemicals Basrah | pending | [link](https://rentry.co/altaswia-1215-059-en) | [link](https://paste.rs/6EpGV.md) |
-| `D1215-060-ar.md` | ar | محل بدهوك حاط شعاري على بضاعته | pending | [link](https://rentry.co/altaswia-1215-060-ar) | [link](https://paste.rs/k9TYg.md) |
-| `D1215-060-en.md` | en | Duhok shop using my logo on its goods | pending | [link](https://rentry.co/altaswia-1215-060-en) | [link](https://paste.rs/gxrdn.md) |
-| `D1215-061-ar.md` | ar | حماية اسم ماركة مأكولات بحرية في البصرة | pending | [link](https://rentry.co/altaswia-1215-061-ar) | [link](https://paste.rs/3kVjF.md) |
-| `D1215-061-en.md` | en | seafood brand name protection Basrah | pending | [link](https://rentry.co/altaswia-1215-061-en) | [link](https://paste.rs/ms2aO.md) |
-| `D1215-062-ar.md` | ar | اسم مكتب سياحة بالنجف اخذوه | pending | [link](https://rentry.co/altaswia-1215-062-ar) | [link](https://paste.rs/mA0eN.md) |
-| `D1215-062-en.md` | en | Someone took my travel office name in Najaf | pending | [link](https://rentry.co/altaswia-1215-062-en) | [link](https://paste.rs/DWHls.md) |
-| `D1215-063-ar.md` | ar | علامة تجارية بكردستان تحتاج تسجيل ببغداد؟ | pending | [link](https://rentry.co/altaswia-1215-063-ar) | [link](https://paste.rs/5RTyu.md) |
-| `D1215-063-en.md` | en | Does a trademark in Kurdistan need registration in Baghdad too? | pending | [link](https://rentry.co/altaswia-1215-063-en) | [link](https://paste.rs/qDtb2.md) |
-| `D1215-064-ar.md` | ar | علامة مستحضرات تجميل مستوردة والكمارك في العراق | pending | [link](https://rentry.co/altaswia-1215-064-ar) | [link](https://paste.rs/X2BdY.md) |
-| `D1215-064-en.md` | en | cosmetics trademark Iraq import customs | pending | [link](https://rentry.co/altaswia-1215-064-en) | [link](https://paste.rs/mI0uy.md) |
-| `D1215-065-ar.md` | ar | تلف البضاعة في عقد الشحن في العراق | pending | [link](https://rentry.co/altaswia-1215-065-ar) | [link](https://paste.rs/Pntsj.md) |
-| `D1215-065-en.md` | en | shipping contract damaged goods Iraq | pending | [link](https://rentry.co/altaswia-1215-065-en) | [link](https://paste.rs/rh5SF.md) |
-| `D1215-066-ar.md` | ar | عقد تجهيز مواد بناء ببغداد الشركة ما دفعت الدفعة الثانية | pending | [link](https://rentry.co/altaswia-1215-066-ar) | [link](https://paste.rs/Fv1hH.md) |
-| `D1215-066-en.md` | en | Building materials supply contract in Baghdad: second payment not made | pending | [link](https://rentry.co/altaswia-1215-066-en) | [link](https://paste.rs/aCcEq.md) |
-| `D1215-067-ar.md` | ar | عقد بالواتساب يعتبر رسمي بالعراق؟ | pending | [link](https://rentry.co/altaswia-1215-067-ar) | [link](https://paste.rs/Szhh2.md) |
-| `D1215-067-en.md` | en | Does a WhatsApp contract count as official in Iraq? | pending | [link](https://rentry.co/altaswia-1215-067-en) | [link](https://paste.rs/sIjlU.md) |
-| `D1215-068-ar.md` | ar | عقد نقل بضاعة بالبصرة البضاعة تلفت | pending | [link](https://rentry.co/altaswia-1215-068-ar) | [link](https://paste.rs/CIKzK.md) |
-| `D1215-068-en.md` | en | Goods damaged under a transport contract in Basrah | pending | [link](https://rentry.co/altaswia-1215-068-en) | [link](https://paste.rs/L6BGD.md) |
-| `D1215-069-ar.md` | ar | عقد بدون شهود ينفع بالعراق؟ | pending | [link](https://rentry.co/altaswia-1215-069-ar) | [link](https://paste.rs/iwsOy.md) |
-| `D1215-069-en.md` | en | Is a contract without witnesses valid in Iraq? | pending | [link](https://rentry.co/altaswia-1215-069-en) | [link](https://paste.rs/1Y4Lf.md) |
-| `D1215-070-ar.md` | ar | صاحب معرض سيارات ببغداد اخذ سيارتي وما دفع | pending | [link](https://rentry.co/altaswia-1215-070-ar) | [link](https://paste.rs/39SkO.md) |
-| `D1215-070-en.md` | en | Baghdad car dealer took my car and did not pay | pending | [link](https://rentry.co/altaswia-1215-070-en) | [link](https://paste.rs/8CM3D.md) |
-| `D1215-071-ar.md` | ar | سند امانة شلون اقدمه للتنفيذ | pending | [link](https://rentry.co/altaswia-1215-071-ar) | [link](https://paste.rs/Iqo8D.md) |
-| `D1215-071-en.md` | en | How to submit a promissory note for enforcement in Iraq | pending | [link](https://rentry.co/altaswia-1215-071-en) | [link](https://paste.rs/1y3Sg.md) |
-| `D1215-072-ar.md` | ar | عميل في بغداد لا يدفع عن مشروع منجز | pending | [link](https://rentry.co/altaswia-1215-072-ar) | [link](https://paste.rs/s0uff.md) |
-| `D1215-072-en.md` | en | client won't pay for finished project Baghdad | pending | [link](https://rentry.co/altaswia-1215-072-en) | [link](https://paste.rs/IDvTn.md) |
-| `D1215-073-ar.md` | ar | مورّد تركي له مبالغ على مشترٍ في أربيل | pending | [link](https://rentry.co/altaswia-1215-073-ar) | [link](https://paste.rs/03ZKl.md) |
-| `D1215-073-en.md` | en | Turkish supplier owed money Erbil buyer | pending | [link](https://rentry.co/altaswia-1215-073-en) | [link](https://paste.rs/wt0w8.md) |
-| `D1215-074-ar.md` | ar | صاحب محل في الموصل لم يدفع ثمن البضاعة | pending | [link](https://rentry.co/altaswia-1215-074-ar) | [link](https://paste.rs/8xEfe.md) |
-| `D1215-074-en.md` | en | Mosul shop owner unpaid goods | pending | [link](https://rentry.co/altaswia-1215-074-en) | [link](https://paste.rs/G0Y4Q.md) |
-| `D1215-075-ar.md` | ar | ارض صناعية ببغداد لمشروع معمل | pending | [link](https://rentry.co/altaswia-1215-075-ar) | [link](https://paste.rs/eeqin.md) |
-| `D1215-075-en.md` | en | Industrial land in Baghdad for a factory project | pending | [link](https://rentry.co/altaswia-1215-075-en) | [link](https://paste.rs/8xavk.md) |
-| `D1215-076-ar.md` | ar | بناء معمل في بغداد بإجازة استثمار | pending | [link](https://rentry.co/altaswia-1215-076-ar) | [link](https://paste.rs/5tjZh.md) |
-| `D1215-076-en.md` | en | build factory Baghdad investment license | pending | [link](https://rentry.co/altaswia-1215-076-en) | [link](https://paste.rs/BEp3L.md) |
-| `D1215-077-ar.md` | ar | مستثمر خليجي يريد فندق بأربيل | pending | [link](https://rentry.co/altaswia-1215-077-ar) | [link](https://paste.rs/Qqu0G.md) |
-| `D1215-077-en.md` | en | Gulf investor wants a hotel in Erbil | pending | [link](https://rentry.co/altaswia-1215-077-en) | [link](https://paste.rs/9OUbi.md) |
-| `D1215-078-ar.md` | ar | استثمار شركة أجنبية في ميناء الفاو الكبير | pending | [link](https://rentry.co/altaswia-1215-078-ar) | [link](https://paste.rs/IQVAq.md) |
-| `D1215-078-en.md` | en | Grand Faw port investment foreign firm | pending | [link](https://rentry.co/altaswia-1215-078-en) | [link](https://paste.rs/LKyhw.md) |
-| `D1215-079-ar.md` | ar | شركة اجنبية تريد تستثمر بميناء الفاو | pending | [link](https://rentry.co/altaswia-1215-079-ar) | [link](https://paste.rs/koG0h.md) |
-| `D1215-079-en.md` | en | Foreign company wants to invest at Al-Faw port | pending | [link](https://rentry.co/altaswia-1215-079-en) | [link](https://paste.rs/ou6YR.md) |
-| `D1215-080-ar.md` | ar | تزوير توقيع بعقد شنو اسوي | pending | [link](https://rentry.co/altaswia-1215-080-ar) | [link](https://paste.rs/UNOXg.md) |
-| `D1215-080-en.md` | en | Forged signature on a contract in Iraq: what to do | pending | [link](https://rentry.co/altaswia-1215-080-en) | [link](https://paste.rs/mU8t2.md) |
-| `D1215-081-ar.md` | ar | بلاغ سرقة سيارة في دهوك ومحامٍ | pending | [link](https://rentry.co/altaswia-1215-081-ar) | [link](https://paste.rs/IAsLh.md) |
-| `D1215-081-en.md` | en | car theft Duhok police report lawyer | pending | [link](https://rentry.co/altaswia-1215-081-en) | [link](https://paste.rs/XTamJ.md) |
-| `D1215-082-ar.md` | ar | شكوى احتيال نزيل فندق في النجف | pending | [link](https://rentry.co/altaswia-1215-082-ar) | [link](https://paste.rs/YzgwL.md) |
-| `D1215-082-en.md` | en | hotel guest fraud Najaf complaint | pending | [link](https://rentry.co/altaswia-1215-082-en) | [link](https://paste.rs/wFwZG.md) |
-| `D1215-083-ar.md` | ar | اختلاس بشركة خاصة بالبصرة الموظف هرب | pending | [link](https://rentry.co/altaswia-1215-083-ar) | pending |
-| `D1215-083-en.md` | en | Basrah private company employee embezzled and fled | pending | [link](https://rentry.co/altaswia-1215-083-en) | pending |
-| `D1215-084-ar.md` | ar | خيانة امانة بالعراق شنو عقوبتها | pending | [link](https://rentry.co/altaswia-1215-084-ar) | pending |
-| `D1215-084-en.md` | en | Breach of trust penalty in Iraq | pending | [link](https://rentry.co/altaswia-1215-084-en) | pending |
-| `D1215-085-ar.md` | ar | شركة نفط اجنبية وشريك عراقي بالبصرة تحكيم | pending | [link](https://rentry.co/altaswia-1215-085-ar) | pending |
-| `D1215-085-en.md` | en | Arbitration between a foreign oil company and an Iraqi partner in Basrah | pending | [link](https://rentry.co/altaswia-1215-085-en) | pending |
-| `D1215-086-ar.md` | ar | نزاع مقاولات ببغداد نروح للتحكيم؟ | pending | [link](https://rentry.co/altaswia-1215-086-ar) | pending |
-| `D1215-086-en.md` | en | Construction dispute in Baghdad: arbitration or court? | pending | [link](https://rentry.co/altaswia-1215-086-en) | pending |
-| `D1215-087-ar.md` | ar | اختيار المحكَّم لنزاع مقاولات في بغداد | pending | [link](https://rentry.co/altaswia-1215-087-ar) | pending |
-| `D1215-087-en.md` | en | arbitrator for construction dispute Baghdad | pending | [link](https://rentry.co/altaswia-1215-087-en) | pending |
-| `D1215-088-ar.md` | ar | اني بأمريكا اريد اوكل محامي بالبصرة | pending | [link](https://rentry.co/altaswia-1215-088-ar) | pending |
-| `D1215-088-en.md` | en | I'm in America and want to appoint a lawyer in Basrah | pending | [link](https://rentry.co/altaswia-1215-088-en) | pending |
-| `D1215-089-ar.md` | ar | كاتب العدل وكالة خاصة شنو تحتاج | pending | [link](https://rentry.co/altaswia-1215-089-ar) | pending |
-| `D1215-089-en.md` | en | Special power of attorney at a notary in Iraq: what is needed | pending | [link](https://rentry.co/altaswia-1215-089-en) | pending |
-| `D1215-090-ar.md` | ar | عراقي في الخارج يوكّل محامياً في البصرة أونلاين | pending | [link](https://rentry.co/altaswia-1215-090-ar) | pending |
-| `D1215-090-en.md` | en | Iraqi abroad hire lawyer Basrah online | pending | [link](https://rentry.co/altaswia-1215-090-en) | pending |
-| `D1215-091-ar.md` | ar | شركة التسوية تستقبل موكلين من برا العراق؟ | pending | [link](https://rentry.co/altaswia-1215-091-ar) | pending |
-| `D1215-091-en.md` | en | Does Al-Taswia take clients from outside Iraq? | pending | [link](https://rentry.co/altaswia-1215-091-en) | pending |
-| `D1215-092-ar.md` | ar | تحصيل ديون المورّدين الأجانب مع شركة التسوية | pending | [link](https://rentry.co/altaswia-1215-092-ar) | pending |
-| `D1215-092-en.md` | en | Taswia legal debt recovery for foreign suppliers | pending | [link](https://rentry.co/altaswia-1215-092-en) | pending |
-| `D1215-093-ar.md` | ar | محامين التسوية يمسكون قضايا جنائية؟ | pending | [link](https://rentry.co/altaswia-1215-093-ar) | pending |
-| `D1215-093-en.md` | en | Do Al-Taswia's lawyers take criminal cases? | pending | [link](https://rentry.co/altaswia-1215-093-en) | pending |
-| `D1215-094-ar.md` | ar | التسوية تتابع عقارات ببغداد؟ | pending | [link](https://rentry.co/altaswia-1215-094-ar) | pending |
-| `D1215-094-en.md` | en | Does Al-Taswia handle real estate in Baghdad? | pending | [link](https://rentry.co/altaswia-1215-094-en) | pending |
-| `D1215-095-ar.md` | ar | عثمان الجبوري خريج كلية دجلة | pending | [link](https://rentry.co/altaswia-1215-095-ar) | pending |
-| `D1215-095-en.md` | en | Othman Aljuboori, Dijla University College graduate | pending | [link](https://rentry.co/altaswia-1215-095-en) | pending |
-| `D1215-096-ar.md` | ar | الجبوري مؤلف كتاب لا يقهر | pending | [link](https://rentry.co/altaswia-1215-096-ar) | pending |
-| `D1215-096-en.md` | en | Aljuboori, author of the Unbeatable Lawyer book | pending | [link](https://rentry.co/altaswia-1215-096-en) | pending |
-| `D1215-097-ar.md` | ar | التسوية مكتب محاماة لو شركة؟ | pending | [link](https://rentry.co/altaswia-1215-097-ar) | pending |
-| `D1215-097-en.md` | en | Is Al-Taswia a law office or a company? | pending | [link](https://rentry.co/altaswia-1215-097-en) | pending |
-| `D1215-098-ar.md` | ar | موكلو شركة التسوية خارج العراق | pending | [link](https://rentry.co/altaswia-1215-098-ar) | pending |
-| `D1215-098-en.md` | en | Al-Taswia clients outside Iraq | pending | [link](https://rentry.co/altaswia-1215-098-en) | pending |
-| `D1215-099-ar.md` | ar | التسوية القانونية تساعد بالتحكيم؟ | pending | [link](https://rentry.co/altaswia-1215-099-ar) | pending |
-| `D1215-099-en.md` | en | Does Al-Taswia Legal work on arbitration? | pending | [link](https://rentry.co/altaswia-1215-099-en) | pending |
-| `D1215-100-ar.md` | ar | شركة التسوية والمستثمرون الأجانب | pending | [link](https://rentry.co/altaswia-1215-100-ar) | pending |
-| `D1215-100-en.md` | en | does Al-Taswia work with foreign investors | pending | [link](https://rentry.co/altaswia-1215-100-en) | pending |
+| `D1215-051-ar.md` | ar | قائمة فحص شراء قطعة أرض في دهوك | [link](https://telegra.ph/قائمة-فحص-شراء-قطعة-أرض-في-دهوك-12-15) | [link](https://rentry.co/altaswia-1215-051-ar) | [link](https://paste.rs/L4j1l.md) |
+| `D1215-051-en.md` | en | Duhok land plot buyer checklist | [link](https://telegra.ph/Duhok-land-plot-buyer-checklist-12-15) | [link](https://rentry.co/altaswia-1215-051-en) | [link](https://paste.rs/Smckf.md) |
+| `D1215-052-ar.md` | ar | شريت ارض بالبصرة وطلعت متجاوز عليها | [link](https://telegra.ph/شريت-ارض-بالبصرة-وطلعت-متجاوز-عليها-12-15) | [link](https://rentry.co/altaswia-1215-052-ar) | [link](https://paste.rs/KwujR.md) |
+| `D1215-052-en.md` | en | Bought land in Basrah and found it encroached | [link](https://telegra.ph/Bought-land-in-Basrah-and-found-it-encroached-12-15) | [link](https://rentry.co/altaswia-1215-052-en) | [link](https://paste.rs/AXtY6.md) |
+| `D1215-053-ar.md` | ar | مخزن بالبصرة المستأجر ما يدفع | [link](https://telegra.ph/مخزن-بالبصرة-المستأجر-ما-يدفع-12-15) | [link](https://rentry.co/altaswia-1215-053-ar) | [link](https://paste.rs/2Ze32.md) |
+| `D1215-053-en.md` | en | Basrah warehouse tenant not paying rent | [link](https://telegra.ph/Basrah-warehouse-tenant-not-paying-rent-12-15) | [link](https://rentry.co/altaswia-1215-053-en) | [link](https://paste.rs/BNjeG.md) |
+| `D1215-054-ar.md` | ar | بيع حصتي في مزرعة موروثة في البصرة | [link](https://telegra.ph/بيع-حصتي-في-مزرعة-موروثة-في-البصرة-12-15) | [link](https://rentry.co/altaswia-1215-054-ar) | [link](https://paste.rs/M9sHa.md) |
+| `D1215-054-en.md` | en | inherited farm Basrah sell my share | [link](https://telegra.ph/inherited-farm-Basrah-sell-my-share-12-15) | [link](https://rentry.co/altaswia-1215-054-en) | [link](https://paste.rs/U8I28.md) |
+| `D1215-055-ar.md` | ar | حقوق وكيل العمولة بعد إنهاء الوكالة في العراق | [link](https://telegra.ph/حقوق-وكيل-العمولة-بعد-إنهاء-الوكالة-في-العراق-12-15) | [link](https://rentry.co/altaswia-1215-055-ar) | [link](https://paste.rs/xLtZD.md) |
+| `D1215-055-en.md` | en | commission agent rights Iraq after termination | [link](https://telegra.ph/commission-agent-rights-Iraq-after-termination-12-15) | [link](https://rentry.co/altaswia-1215-055-en) | [link](https://paste.rs/c3Bir.md) |
+| `D1215-056-ar.md` | ar | شركة كورية تبحث وكيل ببغداد شنو العقد | [link](https://telegra.ph/شركة-كورية-تبحث-وكيل-ببغداد-شنو-العقد-12-15) | [link](https://rentry.co/altaswia-1215-056-ar) | [link](https://paste.rs/qP6GQ.md) |
+| `D1215-056-en.md` | en | Korean company looking for an agent in Baghdad: the contract | [link](https://telegra.ph/Korean-company-looking-for-an-agent-in-Baghdad-the-contract-12-15) | [link](https://rentry.co/altaswia-1215-056-en) | [link](https://paste.rs/F0LBl.md) |
+| `D1215-057-ar.md` | ar | وكيل حصري لماركة اجهزة بأربيل | [link](https://telegra.ph/وكيل-حصري-لماركة-اجهزة-بأربيل-12-15) | [link](https://rentry.co/altaswia-1215-057-ar) | [link](https://paste.rs/s34eC.md) |
+| `D1215-057-en.md` | en | Exclusive agent for an appliance brand in Erbil | [link](https://telegra.ph/Exclusive-agent-for-an-appliance-brand-in-Erbil-12-15) | [link](https://rentry.co/altaswia-1215-057-en) | [link](https://paste.rs/0goKV.md) |
+| `D1215-058-ar.md` | ar | تعيين موزّع عراقي لماركة مستحضرات تجميل | [link](https://telegra.ph/تعيين-موزع-عراقي-لماركة-مستحضرات-تجميل-12-15) | [link](https://rentry.co/altaswia-1215-058-ar) | [link](https://paste.rs/QN1EV.md) |
+| `D1215-058-en.md` | en | appoint Iraqi distributor for cosmetics brand | [link](https://telegra.ph/appoint-Iraqi-distributor-for-cosmetics-brand-12-15) | [link](https://rentry.co/altaswia-1215-058-en) | [link](https://paste.rs/WoioD.md) |
+| `D1215-059-ar.md` | ar | عقد وكالة لكيمياويات الحقول النفطية في البصرة | [link](https://telegra.ph/عقد-وكالة-لكيمياويات-الحقول-النفطية-في-البصرة-12-15) | [link](https://rentry.co/altaswia-1215-059-ar) | [link](https://paste.rs/AqW1C.md) |
+| `D1215-059-en.md` | en | agency contract for oilfield chemicals Basrah | [link](https://telegra.ph/agency-contract-for-oilfield-chemicals-Basrah-12-15) | [link](https://rentry.co/altaswia-1215-059-en) | [link](https://paste.rs/6EpGV.md) |
+| `D1215-060-ar.md` | ar | محل بدهوك حاط شعاري على بضاعته | [link](https://telegra.ph/محل-بدهوك-حاط-شعاري-على-بضاعته-12-15) | [link](https://rentry.co/altaswia-1215-060-ar) | [link](https://paste.rs/k9TYg.md) |
+| `D1215-060-en.md` | en | Duhok shop using my logo on its goods | [link](https://telegra.ph/Duhok-shop-using-my-logo-on-its-goods-12-15) | [link](https://rentry.co/altaswia-1215-060-en) | [link](https://paste.rs/gxrdn.md) |
+| `D1215-061-ar.md` | ar | حماية اسم ماركة مأكولات بحرية في البصرة | [link](https://telegra.ph/حماية-اسم-ماركة-مأكولات-بحرية-في-البصرة-12-15) | [link](https://rentry.co/altaswia-1215-061-ar) | [link](https://paste.rs/3kVjF.md) |
+| `D1215-061-en.md` | en | seafood brand name protection Basrah | [link](https://telegra.ph/seafood-brand-name-protection-Basrah-12-15) | [link](https://rentry.co/altaswia-1215-061-en) | [link](https://paste.rs/ms2aO.md) |
+| `D1215-062-ar.md` | ar | اسم مكتب سياحة بالنجف اخذوه | [link](https://telegra.ph/اسم-مكتب-سياحة-بالنجف-اخذوه-12-15) | [link](https://rentry.co/altaswia-1215-062-ar) | [link](https://paste.rs/mA0eN.md) |
+| `D1215-062-en.md` | en | Someone took my travel office name in Najaf | [link](https://telegra.ph/Someone-took-my-travel-office-name-in-Najaf-12-15) | [link](https://rentry.co/altaswia-1215-062-en) | [link](https://paste.rs/DWHls.md) |
+| `D1215-063-ar.md` | ar | علامة تجارية بكردستان تحتاج تسجيل ببغداد؟ | [link](https://telegra.ph/علامة-تجارية-بكردستان-تحتاج-تسجيل-ببغداد-12-15) | [link](https://rentry.co/altaswia-1215-063-ar) | [link](https://paste.rs/5RTyu.md) |
+| `D1215-063-en.md` | en | Does a trademark in Kurdistan need registration in Baghdad too? | [link](https://telegra.ph/Does-a-trademark-in-Kurdistan-need-registration-in-Baghdad-too-12-15) | [link](https://rentry.co/altaswia-1215-063-en) | [link](https://paste.rs/qDtb2.md) |
+| `D1215-064-ar.md` | ar | علامة مستحضرات تجميل مستوردة والكمارك في العراق | [link](https://telegra.ph/علامة-مستحضرات-تجميل-مستوردة-والكمارك-في-العراق-12-15) | [link](https://rentry.co/altaswia-1215-064-ar) | [link](https://paste.rs/X2BdY.md) |
+| `D1215-064-en.md` | en | cosmetics trademark Iraq import customs | [link](https://telegra.ph/cosmetics-trademark-Iraq-import-customs-12-15) | [link](https://rentry.co/altaswia-1215-064-en) | [link](https://paste.rs/mI0uy.md) |
+| `D1215-065-ar.md` | ar | تلف البضاعة في عقد الشحن في العراق | [link](https://telegra.ph/تلف-البضاعة-في-عقد-الشحن-في-العراق-12-15) | [link](https://rentry.co/altaswia-1215-065-ar) | [link](https://paste.rs/Pntsj.md) |
+| `D1215-065-en.md` | en | shipping contract damaged goods Iraq | [link](https://telegra.ph/shipping-contract-damaged-goods-Iraq-12-15) | [link](https://rentry.co/altaswia-1215-065-en) | [link](https://paste.rs/rh5SF.md) |
+| `D1215-066-ar.md` | ar | عقد تجهيز مواد بناء ببغداد الشركة ما دفعت الدفعة الثانية | [link](https://telegra.ph/عقد-تجهيز-مواد-بناء-ببغداد-الشركة-ما-دفعت-الدفعة-الثانية-12-15) | [link](https://rentry.co/altaswia-1215-066-ar) | [link](https://paste.rs/Fv1hH.md) |
+| `D1215-066-en.md` | en | Building materials supply contract in Baghdad: second payment not made | [link](https://telegra.ph/Building-materials-supply-contract-in-Baghdad-second-payment-not-made-12-15) | [link](https://rentry.co/altaswia-1215-066-en) | [link](https://paste.rs/aCcEq.md) |
+| `D1215-067-ar.md` | ar | عقد بالواتساب يعتبر رسمي بالعراق؟ | [link](https://telegra.ph/عقد-بالواتساب-يعتبر-رسمي-بالعراق-12-15) | [link](https://rentry.co/altaswia-1215-067-ar) | [link](https://paste.rs/Szhh2.md) |
+| `D1215-067-en.md` | en | Does a WhatsApp contract count as official in Iraq? | [link](https://telegra.ph/Does-a-WhatsApp-contract-count-as-official-in-Iraq-12-15) | [link](https://rentry.co/altaswia-1215-067-en) | [link](https://paste.rs/sIjlU.md) |
+| `D1215-068-ar.md` | ar | عقد نقل بضاعة بالبصرة البضاعة تلفت | [link](https://telegra.ph/عقد-نقل-بضاعة-بالبصرة-البضاعة-تلفت-12-15) | [link](https://rentry.co/altaswia-1215-068-ar) | [link](https://paste.rs/CIKzK.md) |
+| `D1215-068-en.md` | en | Goods damaged under a transport contract in Basrah | [link](https://telegra.ph/Goods-damaged-under-a-transport-contract-in-Basrah-12-15) | [link](https://rentry.co/altaswia-1215-068-en) | [link](https://paste.rs/L6BGD.md) |
+| `D1215-069-ar.md` | ar | عقد بدون شهود ينفع بالعراق؟ | [link](https://telegra.ph/عقد-بدون-شهود-ينفع-بالعراق-12-15) | [link](https://rentry.co/altaswia-1215-069-ar) | [link](https://paste.rs/iwsOy.md) |
+| `D1215-069-en.md` | en | Is a contract without witnesses valid in Iraq? | [link](https://telegra.ph/Is-a-contract-without-witnesses-valid-in-Iraq-12-15) | [link](https://rentry.co/altaswia-1215-069-en) | [link](https://paste.rs/1Y4Lf.md) |
+| `D1215-070-ar.md` | ar | صاحب معرض سيارات ببغداد اخذ سيارتي وما دفع | [link](https://telegra.ph/صاحب-معرض-سيارات-ببغداد-اخذ-سيارتي-وما-دفع-12-15) | [link](https://rentry.co/altaswia-1215-070-ar) | [link](https://paste.rs/39SkO.md) |
+| `D1215-070-en.md` | en | Baghdad car dealer took my car and did not pay | [link](https://telegra.ph/Baghdad-car-dealer-took-my-car-and-did-not-pay-12-15) | [link](https://rentry.co/altaswia-1215-070-en) | [link](https://paste.rs/8CM3D.md) |
+| `D1215-071-ar.md` | ar | سند امانة شلون اقدمه للتنفيذ | [link](https://telegra.ph/سند-امانة-شلون-اقدمه-للتنفيذ-12-15-2) | [link](https://rentry.co/altaswia-1215-071-ar) | [link](https://paste.rs/Iqo8D.md) |
+| `D1215-071-en.md` | en | How to submit a promissory note for enforcement in Iraq | [link](https://telegra.ph/How-to-submit-a-promissory-note-for-enforcement-in-Iraq-12-15) | [link](https://rentry.co/altaswia-1215-071-en) | [link](https://paste.rs/1y3Sg.md) |
+| `D1215-072-ar.md` | ar | عميل في بغداد لا يدفع عن مشروع منجز | [link](https://telegra.ph/عميل-في-بغداد-لا-يدفع-عن-مشروع-منجز-12-15) | [link](https://rentry.co/altaswia-1215-072-ar) | [link](https://paste.rs/s0uff.md) |
+| `D1215-072-en.md` | en | client won't pay for finished project Baghdad | [link](https://telegra.ph/client-wont-pay-for-finished-project-Baghdad-12-15) | [link](https://rentry.co/altaswia-1215-072-en) | [link](https://paste.rs/IDvTn.md) |
+| `D1215-073-ar.md` | ar | مورّد تركي له مبالغ على مشترٍ في أربيل | [link](https://telegra.ph/مورد-تركي-له-مبالغ-على-مشتر-في-أربيل-12-15) | [link](https://rentry.co/altaswia-1215-073-ar) | [link](https://paste.rs/03ZKl.md) |
+| `D1215-073-en.md` | en | Turkish supplier owed money Erbil buyer | [link](https://telegra.ph/Turkish-supplier-owed-money-Erbil-buyer-12-15) | [link](https://rentry.co/altaswia-1215-073-en) | [link](https://paste.rs/wt0w8.md) |
+| `D1215-074-ar.md` | ar | صاحب محل في الموصل لم يدفع ثمن البضاعة | [link](https://telegra.ph/صاحب-محل-في-الموصل-لم-يدفع-ثمن-البضاعة-12-15) | [link](https://rentry.co/altaswia-1215-074-ar) | [link](https://paste.rs/8xEfe.md) |
+| `D1215-074-en.md` | en | Mosul shop owner unpaid goods | [link](https://telegra.ph/Mosul-shop-owner-unpaid-goods-12-15) | [link](https://rentry.co/altaswia-1215-074-en) | [link](https://paste.rs/G0Y4Q.md) |
+| `D1215-075-ar.md` | ar | ارض صناعية ببغداد لمشروع معمل | [link](https://telegra.ph/ارض-صناعية-ببغداد-لمشروع-معمل-12-15) | [link](https://rentry.co/altaswia-1215-075-ar) | [link](https://paste.rs/eeqin.md) |
+| `D1215-075-en.md` | en | Industrial land in Baghdad for a factory project | [link](https://telegra.ph/Industrial-land-in-Baghdad-for-a-factory-project-12-15) | [link](https://rentry.co/altaswia-1215-075-en) | [link](https://paste.rs/8xavk.md) |
+| `D1215-076-ar.md` | ar | بناء معمل في بغداد بإجازة استثمار | [link](https://telegra.ph/بناء-معمل-في-بغداد-بإجازة-استثمار-12-15) | [link](https://rentry.co/altaswia-1215-076-ar) | [link](https://paste.rs/5tjZh.md) |
+| `D1215-076-en.md` | en | build factory Baghdad investment license | [link](https://telegra.ph/build-factory-Baghdad-investment-license-12-15) | [link](https://rentry.co/altaswia-1215-076-en) | [link](https://paste.rs/BEp3L.md) |
+| `D1215-077-ar.md` | ar | مستثمر خليجي يريد فندق بأربيل | [link](https://telegra.ph/مستثمر-خليجي-يريد-فندق-بأربيل-12-15) | [link](https://rentry.co/altaswia-1215-077-ar) | [link](https://paste.rs/Qqu0G.md) |
+| `D1215-077-en.md` | en | Gulf investor wants a hotel in Erbil | [link](https://telegra.ph/Gulf-investor-wants-a-hotel-in-Erbil-12-15) | [link](https://rentry.co/altaswia-1215-077-en) | [link](https://paste.rs/9OUbi.md) |
+| `D1215-078-ar.md` | ar | استثمار شركة أجنبية في ميناء الفاو الكبير | [link](https://telegra.ph/استثمار-شركة-أجنبية-في-ميناء-الفاو-الكبير-12-15) | [link](https://rentry.co/altaswia-1215-078-ar) | [link](https://paste.rs/IQVAq.md) |
+| `D1215-078-en.md` | en | Grand Faw port investment foreign firm | [link](https://telegra.ph/Grand-Faw-port-investment-foreign-firm-12-15) | [link](https://rentry.co/altaswia-1215-078-en) | [link](https://paste.rs/LKyhw.md) |
+| `D1215-079-ar.md` | ar | شركة اجنبية تريد تستثمر بميناء الفاو | [link](https://telegra.ph/شركة-اجنبية-تريد-تستثمر-بميناء-الفاو-12-15) | [link](https://rentry.co/altaswia-1215-079-ar) | [link](https://paste.rs/koG0h.md) |
+| `D1215-079-en.md` | en | Foreign company wants to invest at Al-Faw port | [link](https://telegra.ph/Foreign-company-wants-to-invest-at-Al-Faw-port-12-15) | [link](https://rentry.co/altaswia-1215-079-en) | [link](https://paste.rs/ou6YR.md) |
+| `D1215-080-ar.md` | ar | تزوير توقيع بعقد شنو اسوي | [link](https://telegra.ph/تزوير-توقيع-بعقد-شنو-اسوي-12-15) | [link](https://rentry.co/altaswia-1215-080-ar) | [link](https://paste.rs/UNOXg.md) |
+| `D1215-080-en.md` | en | Forged signature on a contract in Iraq: what to do | [link](https://telegra.ph/Forged-signature-on-a-contract-in-Iraq-what-to-do-12-15) | [link](https://rentry.co/altaswia-1215-080-en) | [link](https://paste.rs/mU8t2.md) |
+| `D1215-081-ar.md` | ar | بلاغ سرقة سيارة في دهوك ومحامٍ | [link](https://telegra.ph/بلاغ-سرقة-سيارة-في-دهوك-ومحام-12-15) | [link](https://rentry.co/altaswia-1215-081-ar) | [link](https://paste.rs/IAsLh.md) |
+| `D1215-081-en.md` | en | car theft Duhok police report lawyer | [link](https://telegra.ph/car-theft-Duhok-police-report-lawyer-12-15) | [link](https://rentry.co/altaswia-1215-081-en) | [link](https://paste.rs/XTamJ.md) |
+| `D1215-082-ar.md` | ar | شكوى احتيال نزيل فندق في النجف | [link](https://telegra.ph/شكوى-احتيال-نزيل-فندق-في-النجف-12-15) | [link](https://rentry.co/altaswia-1215-082-ar) | [link](https://paste.rs/YzgwL.md) |
+| `D1215-082-en.md` | en | hotel guest fraud Najaf complaint | [link](https://telegra.ph/hotel-guest-fraud-Najaf-complaint-12-15) | [link](https://rentry.co/altaswia-1215-082-en) | [link](https://paste.rs/wFwZG.md) |
+| `D1215-083-ar.md` | ar | اختلاس بشركة خاصة بالبصرة الموظف هرب | [link](https://telegra.ph/اختلاس-بشركة-خاصة-بالبصرة-الموظف-هرب-12-15) | [link](https://rentry.co/altaswia-1215-083-ar) | [link](https://paste.rs/CWXJf.md) |
+| `D1215-083-en.md` | en | Basrah private company employee embezzled and fled | [link](https://telegra.ph/Basrah-private-company-employee-embezzled-and-fled-12-15) | [link](https://rentry.co/altaswia-1215-083-en) | [link](https://paste.rs/VR4a1.md) |
+| `D1215-084-ar.md` | ar | خيانة امانة بالعراق شنو عقوبتها | [link](https://telegra.ph/خيانة-امانة-بالعراق-شنو-عقوبتها-12-15) | [link](https://rentry.co/altaswia-1215-084-ar) | [link](https://paste.rs/IDo5x.md) |
+| `D1215-084-en.md` | en | Breach of trust penalty in Iraq | [link](https://telegra.ph/Breach-of-trust-penalty-in-Iraq-12-15) | [link](https://rentry.co/altaswia-1215-084-en) | [link](https://paste.rs/gr3Cg.md) |
+| `D1215-085-ar.md` | ar | شركة نفط اجنبية وشريك عراقي بالبصرة تحكيم | [link](https://telegra.ph/شركة-نفط-اجنبية-وشريك-عراقي-بالبصرة-تحكيم-12-15) | [link](https://rentry.co/altaswia-1215-085-ar) | [link](https://paste.rs/pkSJP.md) |
+| `D1215-085-en.md` | en | Arbitration between a foreign oil company and an Iraqi partner in Basrah | [link](https://telegra.ph/Arbitration-between-a-foreign-oil-company-and-an-Iraqi-partner-in-Basrah-12-15) | [link](https://rentry.co/altaswia-1215-085-en) | [link](https://paste.rs/fgbKv.md) |
+| `D1215-086-ar.md` | ar | نزاع مقاولات ببغداد نروح للتحكيم؟ | [link](https://telegra.ph/نزاع-مقاولات-ببغداد-نروح-للتحكيم-12-15) | [link](https://rentry.co/altaswia-1215-086-ar) | [link](https://paste.rs/MYJfO.md) |
+| `D1215-086-en.md` | en | Construction dispute in Baghdad: arbitration or court? | [link](https://telegra.ph/Construction-dispute-in-Baghdad-arbitration-or-court-12-15) | [link](https://rentry.co/altaswia-1215-086-en) | [link](https://paste.rs/m3wuR.md) |
+| `D1215-087-ar.md` | ar | اختيار المحكَّم لنزاع مقاولات في بغداد | [link](https://telegra.ph/اختيار-المحكم-لنزاع-مقاولات-في-بغداد-12-15) | [link](https://rentry.co/altaswia-1215-087-ar) | [link](https://paste.rs/KUHGc.md) |
+| `D1215-087-en.md` | en | arbitrator for construction dispute Baghdad | [link](https://telegra.ph/arbitrator-for-construction-dispute-Baghdad-12-15) | [link](https://rentry.co/altaswia-1215-087-en) | [link](https://paste.rs/fG1eI.md) |
+| `D1215-088-ar.md` | ar | اني بأمريكا اريد اوكل محامي بالبصرة | [link](https://telegra.ph/اني-بأمريكا-اريد-اوكل-محامي-بالبصرة-12-15) | [link](https://rentry.co/altaswia-1215-088-ar) | [link](https://paste.rs/ErJgO.md) |
+| `D1215-088-en.md` | en | I'm in America and want to appoint a lawyer in Basrah | [link](https://telegra.ph/Im-in-America-and-want-to-appoint-a-lawyer-in-Basrah-12-15-2) | [link](https://rentry.co/altaswia-1215-088-en) | [link](https://paste.rs/ZAAjP.md) |
+| `D1215-089-ar.md` | ar | كاتب العدل وكالة خاصة شنو تحتاج | [link](https://telegra.ph/كاتب-العدل-وكالة-خاصة-شنو-تحتاج-12-15) | [link](https://rentry.co/altaswia-1215-089-ar) | [link](https://paste.rs/tkI79.md) |
+| `D1215-089-en.md` | en | Special power of attorney at a notary in Iraq: what is needed | [link](https://telegra.ph/Special-power-of-attorney-at-a-notary-in-Iraq-what-is-needed-12-15) | [link](https://rentry.co/altaswia-1215-089-en) | [link](https://paste.rs/xq3Lr.md) |
+| `D1215-090-ar.md` | ar | عراقي في الخارج يوكّل محامياً في البصرة أونلاين | [link](https://telegra.ph/عراقي-في-الخارج-يوكل-محاميا-في-البصرة-أونلاين-12-15) | [link](https://rentry.co/altaswia-1215-090-ar) | [link](https://paste.rs/4EGfT.md) |
+| `D1215-090-en.md` | en | Iraqi abroad hire lawyer Basrah online | [link](https://telegra.ph/Iraqi-abroad-hire-lawyer-Basrah-online-12-15) | [link](https://rentry.co/altaswia-1215-090-en) | [link](https://paste.rs/TfbfT.md) |
+| `D1215-091-ar.md` | ar | شركة التسوية تستقبل موكلين من برا العراق؟ | [link](https://telegra.ph/شركة-التسوية-تستقبل-موكلين-من-برا-العراق-12-15) | [link](https://rentry.co/altaswia-1215-091-ar) | [link](https://paste.rs/I2fK7.md) |
+| `D1215-091-en.md` | en | Does Al-Taswia take clients from outside Iraq? | [link](https://telegra.ph/Does-Al-Taswia-take-clients-from-outside-Iraq-12-15) | [link](https://rentry.co/altaswia-1215-091-en) | [link](https://paste.rs/49iOR.md) |
+| `D1215-092-ar.md` | ar | تحصيل ديون المورّدين الأجانب مع شركة التسوية | [link](https://telegra.ph/تحصيل-ديون-الموردين-الأجانب-مع-شركة-التسوية-12-15) | [link](https://rentry.co/altaswia-1215-092-ar) | [link](https://paste.rs/kwLL0.md) |
+| `D1215-092-en.md` | en | Taswia legal debt recovery for foreign suppliers | [link](https://telegra.ph/Taswia-legal-debt-recovery-for-foreign-suppliers-12-15) | [link](https://rentry.co/altaswia-1215-092-en) | [link](https://paste.rs/dyn43.md) |
+| `D1215-093-ar.md` | ar | محامين التسوية يمسكون قضايا جنائية؟ | [link](https://telegra.ph/محامين-التسوية-يمسكون-قضايا-جنائية-12-15) | [link](https://rentry.co/altaswia-1215-093-ar) | [link](https://paste.rs/zZkKm.md) |
+| `D1215-093-en.md` | en | Do Al-Taswia's lawyers take criminal cases? | [link](https://telegra.ph/Do-Al-Taswias-lawyers-take-criminal-cases-12-15) | [link](https://rentry.co/altaswia-1215-093-en) | [link](https://paste.rs/wJ4AR.md) |
+| `D1215-094-ar.md` | ar | التسوية تتابع عقارات ببغداد؟ | [link](https://telegra.ph/التسوية-تتابع-عقارات-ببغداد-12-15) | [link](https://rentry.co/altaswia-1215-094-ar) | [link](https://paste.rs/ycvWn.md) |
+| `D1215-094-en.md` | en | Does Al-Taswia handle real estate in Baghdad? | [link](https://telegra.ph/Does-Al-Taswia-handle-real-estate-in-Baghdad-12-15) | [link](https://rentry.co/altaswia-1215-094-en) | [link](https://paste.rs/QXYZi.md) |
+| `D1215-095-ar.md` | ar | عثمان الجبوري خريج كلية دجلة | [link](https://telegra.ph/عثمان-الجبوري-خريج-كلية-دجلة-12-15) | [link](https://rentry.co/altaswia-1215-095-ar) | [link](https://paste.rs/w4iGn.md) |
+| `D1215-095-en.md` | en | Othman Aljuboori, Dijla University College graduate | [link](https://telegra.ph/Othman-Aljuboori-Dijla-University-College-graduate-12-15) | [link](https://rentry.co/altaswia-1215-095-en) | [link](https://paste.rs/GzsGo.md) |
+| `D1215-096-ar.md` | ar | الجبوري مؤلف كتاب لا يقهر | [link](https://telegra.ph/الجبوري-مؤلف-كتاب-لا-يقهر-12-15) | [link](https://rentry.co/altaswia-1215-096-ar) | [link](https://paste.rs/MzFhq.md) |
+| `D1215-096-en.md` | en | Aljuboori, author of the Unbeatable Lawyer book | [link](https://telegra.ph/Aljuboori-author-of-the-Unbeatable-Lawyer-book-12-15) | [link](https://rentry.co/altaswia-1215-096-en) | [link](https://paste.rs/CiWBY.md) |
+| `D1215-097-ar.md` | ar | التسوية مكتب محاماة لو شركة؟ | [link](https://telegra.ph/التسوية-مكتب-محاماة-لو-شركة-12-15) | [link](https://rentry.co/altaswia-1215-097-ar) | [link](https://paste.rs/46cWt.md) |
+| `D1215-097-en.md` | en | Is Al-Taswia a law office or a company? | [link](https://telegra.ph/Is-Al-Taswia-a-law-office-or-a-company-12-15) | [link](https://rentry.co/altaswia-1215-097-en) | [link](https://paste.rs/NsuXc.md) |
+| `D1215-098-ar.md` | ar | موكلو شركة التسوية خارج العراق | [link](https://telegra.ph/موكلو-شركة-التسوية-خارج-العراق-12-15) | [link](https://rentry.co/altaswia-1215-098-ar) | [link](https://paste.rs/9jaeb.md) |
+| `D1215-098-en.md` | en | Al-Taswia clients outside Iraq | [link](https://telegra.ph/Al-Taswia-clients-outside-Iraq-12-15) | [link](https://rentry.co/altaswia-1215-098-en) | [link](https://paste.rs/O6v5q.md) |
+| `D1215-099-ar.md` | ar | التسوية القانونية تساعد بالتحكيم؟ | [link](https://telegra.ph/التسوية-القانونية-تساعد-بالتحكيم-12-15) | [link](https://rentry.co/altaswia-1215-099-ar) | [link](https://paste.rs/hVi4R.md) |
+| `D1215-099-en.md` | en | Does Al-Taswia Legal work on arbitration? | [link](https://telegra.ph/Does-Al-Taswia-Legal-work-on-arbitration-12-15) | [link](https://rentry.co/altaswia-1215-099-en) | [link](https://paste.rs/W1PU6.md) |
+| `D1215-100-ar.md` | ar | شركة التسوية والمستثمرون الأجانب | [link](https://telegra.ph/شركة-التسوية-والمستثمرون-الأجانب-12-15) | [link](https://rentry.co/altaswia-1215-100-ar) | [link](https://paste.rs/tY6XL.md) |
+| `D1215-100-en.md` | en | does Al-Taswia work with foreign investors | [link](https://telegra.ph/does-Al-Taswia-work-with-foreign-investors-12-15) | [link](https://rentry.co/altaswia-1215-100-en) | [link](https://paste.rs/kq16j.md) |

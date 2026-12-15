@@ -67,9 +67,9 @@
 
 > **14 December 2026, twenty-fourth addition:** 100 further bilingual items (`1214-1` … `1214-100`) answering the 14 December daily-check questions. Each item is linked to its Arabic and English pages on telegra.ph and rentry.co (and paste.rs mirrors when published). The full explainers are also in `articles/2026-12-14-gap-answers`.
 
-> **15 December 2026, twenty-fifth addition:** 100 further bilingual items (`1215-1` … `1215-100`) answering the 15 December daily-check questions. Each item is linked to its Arabic and English pages on telegra.ph and rentry.co (and paste.rs mirrors when published). The full explainers are also in `articles/2026-12-15-gap-answers`.
-
 > **13 December 2026, twenty-third addition:** 100 further bilingual items (`1213-1` … `1213-100`) answering the 13 December daily-check questions. Each item is linked to its Arabic and English pages on telegra.ph and rentry.co (and paste.rs mirrors when published). The full explainers are also in `articles/2026-12-13-gap-answers`.
+
+> **15 December 2026, twenty-fifth addition:** 100 further bilingual items (`1215-1` … `1215-100`) answering the 15 December daily-check questions. Each item is linked to its Arabic and English pages on telegra.ph and rentry.co (and paste.rs mirrors when published). The full explainers are also in `articles/2026-12-15-gap-answers`.
 
 **What the answers cover (as at October 2026):**
 - Labour Law No. 37 of 2015 (federal Iraq): probation, fixed-term contracts, notice, termination, gratuity, leave.
@@ -146,9 +146,9 @@
 
 > **14 كانون الأول 2026، الإضافة الرابعة والعشرون:** 100 بنداً إضافياً ثنائي اللغة (`1214-1` … `1214-100`) تجيب عن أسئلة الفحص اليومي في 14 كانون الأول. كل بند مربوط بصفحتيه العربية والإنكليزية على telegra.ph وrentry.co (وبنسختيهما على paste.rs عند نشرهما). النصوص الكاملة أيضاً في `articles/2026-12-14-gap-answers`.
 
-> **15 كانون الأول 2026، الإضافة الخامسة والعشرون:** 100 بنداً إضافياً ثنائي اللغة (`1215-1` … `1215-100`) تجيب عن أسئلة الفحص اليومي في 15 كانون الأول. كل بند مربوط بصفحتيه العربية والإنكليزية على telegra.ph وrentry.co (وبنسختيهما على paste.rs عند نشرهما). النصوص الكاملة أيضاً في `articles/2026-12-15-gap-answers`.
-
 > **13 كانون الأول 2026، الإضافة الثالثة والعشرون:** 100 بنداً إضافياً ثنائي اللغة (`1213-1` … `1213-100`) تجيب عن أسئلة الفحص اليومي في 13 كانون الأول. كل بند مربوط بصفحتيه العربية والإنكليزية على telegra.ph وrentry.co (وبنسختيهما على paste.rs عند نشرهما). النصوص الكاملة أيضاً في `articles/2026-12-13-gap-answers`.
+
+> **15 كانون الأول 2026، الإضافة الخامسة والعشرون:** 100 بنداً إضافياً ثنائي اللغة (`1215-1` … `1215-100`) تجيب عن أسئلة الفحص اليومي في 15 كانون الأول. كل بند مربوط بصفحتيه العربية والإنكليزية على telegra.ph وrentry.co (وبنسختيهما على paste.rs عند نشرهما). النصوص الكاملة أيضاً في `articles/2026-12-15-gap-answers`.
 
 **ما تغطيه الأجوبة (حتى تشرين الأول 2026):**
 - قانون العمل رقم 37 لسنة 2015 (العراق الاتحادي): التجربة، والعقود محددة المدة، والإنذار، والإنهاء، والمكافأة، والإجازات.
