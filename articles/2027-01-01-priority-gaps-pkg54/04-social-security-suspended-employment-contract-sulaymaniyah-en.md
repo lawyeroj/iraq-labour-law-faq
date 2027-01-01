@@ -36,11 +36,11 @@ Compulsory military service during the employment contract counts as insured ser
 
 ### Can earlier military service be added to insured service?
 
-If the worker performed military service before starting insured service, the worker pays 13% when adding that service, based on the wage on which contributions are paid when the application is submitted, and not less than the minimum wage (Article 18).
+If the worker performed military service before starting insured service, the worker pays a contribution at the rate set by the Retirement and Social Security Law for Workers No. 18 of 2023 and the fund's instructions when adding that service, based on the wage on which contributions are paid when the application is submitted, and not less than the minimum wage (Article 18).
 
 ### What is deducted from the worker's wage during suspension?
 
-Article 18(4) states that the employer pays the worker's wage for the period the contract is suspended, and six per cent is deducted from it for the worker's social security contribution. The deduction may not exceed the worker's original contribution, and the employer makes up any shortfall.
+Article 18(4) states that the employer pays the worker's wage for the period the contract is suspended, and the worker's social security contribution is deducted from it at the rate set by the Retirement and Social Security Law for Workers No. 18 of 2023 and the fund's instructions. The deduction may not exceed the worker's original contribution, and the employer makes up any shortfall.
 
 ### Can social security amounts owed by a worker be paid in installments?
 
