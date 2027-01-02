@@ -1,6 +1,6 @@
 # Investment in the Kurdistan Region Compared with Federal Iraq in Erbil
 
-An Iraqi legal services company in Baghdad. Kurdistan Region Investment Law No. 4 of 2006 applies to projects approved by the Region's investment board in the sectors listed in Article 2. The foreign investor is treated as the national investor, and may own the whole project established in the Region under this law, under Article 3.
+An Iraqi legal services company in Baghdad. Kurdistan Region Investment Law No. 4 of 2006 applies to projects approved by the Region's investment board in the sectors listed in Article 2. The foreign investor is treated as the national investor under Article 3 of this law. In companies in which foreigners participate, whether in the Kurdistan Region or in federal governorates, the Iraqi shareholding must not be less than 51% of the capital of a joint-stock or limited company, under Article 12/Second of Companies Law No. 21 of 1997, as amended.
 
 ## Key Legal Facts
 
@@ -32,9 +32,9 @@ Federal Investment Law No. 13 of 2006. The investment commission accepts licence
 
 Yes. The foreign investor and foreign capital are treated as the national investor and capital (Article 3 of the Region's law).
 
-### May a foreign investor own the whole project in the Region?
+### What is the minimum Iraqi shareholding in a company with a foreign investor in the Region?
 
-Yes. The foreign investor may own the whole project established in the Region under the Region's law (Article 3).
+A foreign investor may participate in a joint-stock or limited company that establishes its project in the Kurdistan Region or in a federal governorate, provided that the Iraqi shareholding is not less than 51% of the company's capital, under Article 12/Second of Companies Law No. 21 of 1997, as amended.
 
 ### Which sectors does the Region's law cover?
 
