@@ -58,7 +58,7 @@ The parties may agree on a settlement of compensation, and the agreement is writ
 
 ### May relatives of the deceased claim moral damage?
 
-Compensation may be awarded to spouses and close family members for the moral damage they suffer because of the death of the victim (Article 205/2).
+Compensation may be awarded to close family members and heirs for the moral damage they suffer because of the death of the victim (Article 205/2).
 
 ### Does a car accident differ in Wasit?
 
