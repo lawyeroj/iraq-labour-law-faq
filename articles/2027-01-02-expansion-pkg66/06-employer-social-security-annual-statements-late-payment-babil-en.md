@@ -4,8 +4,8 @@ An Iraqi legal services company in Baghdad. The employer must cover included wor
 
 ## Key Legal Facts
 
-- The employer must pay the contributions due from the employer and the workers within thirty days of the month following the due month (Article 17).
-- If payment is late by more than one hundred and twenty days, a delay amount is imposed for each month of delay, under Article 17.
+- The employer must pay the contributions due from the employer and the workers within the deadlines set by the Retirement and Social Security Law (Article 17).
+- If payment remains outstanding beyond the period set by the Retirement and Social Security Law, a delay amount is imposed for each month of delay, under Article 17.
 - If the employer fails to file the statements, the department determines the contributions from its own inquiries (Article 23).
 - The employer remains responsible for contributions during lawful absence such as illness, and does not recover from the worker what was paid for the worker share.
 - The inspection section follows the employer duty to register and file statements.
@@ -30,11 +30,11 @@ A statement filed by the employer at the start of each year, covering the projec
 
 ### When are contributions paid?
 
-Within thirty days of the month following the due month (Article 17).
+Within the deadlines set by the Retirement and Social Security Law (Article 17).
 
 ### What is imposed when social security payment is late?
 
-If delay exceeds one hundred and twenty days, an amount is imposed for each month of delay, and it does not exceed a set limit of the principal (Article 17).
+If the delay continues beyond the period set by the Retirement and Social Security Law, an amount is imposed for each month of delay, and it does not exceed a set limit of the principal (Article 17).
 
 ### May the employer be relieved of the delay amount?
 
